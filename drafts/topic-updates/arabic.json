@@ -1,0 +1,170 @@
+{
+  "_note": "Historical curation updates already merged into data/; archived so future merges do not replay stale overwrites.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bt_0zrpaUD86O",
+      "set": {
+        "drawnFrom": [
+          "yassarnal-quran-qaidah",
+          "nooraani-qaaidah-qsi",
+          "icm-weekend-school-maryland",
+          "alfurqan-part-time-school",
+          "haydari-madrasah-quran-reading",
+          "safar-learn-about-islam"
+        ]
+      },
+      "why": "Yassarnal 2, Nooraani 1, ICM KG and Grade 1 alphabet, Al-Furqan Level 1 names of letters, Haydari alphabet chart (Classes 3 and 4), Safar Textbook 1 alphabet. Haydari does not say 'names'; TQC teaches sounds, so it is left out."
+    },
+    {
+      "id": "bt_rR-B2L6sNo",
+      "set": {
+        "drawnFrom": [
+          "yassarnal-quran-qaidah",
+          "nooraani-qaaidah-qsi",
+          "iqra-reading-primer-analysis",
+          "haydari-madrasah-quran-reading",
+          "safar-learn-about-islam"
+        ]
+      },
+      "why": "Yassarnal 3, Nooraani 2, Iqra' vol. 2, Haydari Class 4 joined letters, Safar (letters joined in words)."
+    },
+    {
+      "id": "bt_JLnLEfn72d",
+      "set": {
+        "drawnFrom": [
+          "yassarnal-quran-qaidah",
+          "nooraani-qaaidah-qsi",
+          "iqra-reading-primer-analysis",
+          "wf-tqc",
+          "haydari-madrasah-quran-reading",
+          "icm-weekend-school-maryland",
+          "alfurqan-part-time-school",
+          "sbia-suffa-weekend-school",
+          "issv-weekend-school-2015"
+        ]
+      },
+      "why": "As the trace: Yassarnal 4 to 7, Nooraani 3, Iqra' vol. 1 to 3, TQC Level 2, Haydari Classes 2 and 3, ICM KG and Grade 1, Al-Furqan 1C, Suffa and ISSV Grade 1."
+    },
+    {
+      "id": "bt_29KhDJ21ct",
+      "set": {
+        "drawnFrom": [
+          "yassarnal-quran-qaidah",
+          "nooraani-qaaidah-qsi",
+          "iqra-reading-primer-analysis",
+          "wf-tqc",
+          "haydari-madrasah-quran-reading",
+          "icm-weekend-school-maryland",
+          "alfurqan-part-time-school"
+        ]
+      },
+      "why": "Yassarnal 10, Nooraani 7, Iqra' vol. 2 and 3, TQC Level 3, Haydari Class 5, ICM Special Grade (long vowels) and Grade 2, Al-Furqan Level 1 second semester."
+    },
+    {
+      "id": "bt_h20lhpmOUT",
+      "set": {
+        "drawnFrom": [
+          "yassarnal-quran-qaidah",
+          "iqra-reading-primer-analysis",
+          "haydari-madrasah-quran-reading",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "Yassarnal 7, Iqra' vol. 2, Haydari Class 4 (joined letters with vowels), ICM Grade 2 ('connect and read words'). TQC Level 2 and ISSV Grade 3 are left out: neither says words are read."
+    },
+    {
+      "id": "bt_AVlj74TxzR",
+      "set": {
+        "drawnFrom": [
+          "yassarnal-quran-qaidah",
+          "wf-tqc",
+          "haydari-madrasah-quran-reading",
+          "iqra-reading-primer-analysis",
+          "safar-learn-about-islam"
+        ]
+      },
+      "why": "Yassarnal 19, 20, 23, TQC Level 3 and 4, Haydari Classes 6 and 7, Iqra' vol. 5, Safar level 9 (silent letters and special joins)."
+    },
+    {
+      "id": "bt_TWFNthON19",
+      "set": {
+        "drawnFrom": [
+          "nooraani-qaaidah-qsi",
+          "yassarnal-quran-qaidah",
+          "wf-tqc",
+          "haydari-madrasah-quran-reading",
+          "alfurqan-part-time-school",
+          "safar-learn-about-islam"
+        ]
+      },
+      "why": "Nooraani 5, 7, 8, 12, 15, Yassarnal 10, 17, 18, TQC Levels 3 and 4, Haydari Class 7, Al-Furqan Level 2, Safar level 8 (lengths of stretching)."
+    },
+    {
+      "id": "bt_RYhEuLAXbo",
+      "set": {
+        "drawnFrom": [
+          "yassarnal-quran-qaidah",
+          "nooraani-qaaidah-qsi",
+          "iqra-reading-primer-analysis",
+          "wf-tqc",
+          "haydari-madrasah-quran-reading",
+          "icm-weekend-school-maryland",
+          "safar-learn-about-islam"
+        ]
+      },
+      "why": "Yassarnal 21 to 26, Nooraani 11 to 13, Iqra' vol. 5, TQC Level 4, Haydari Class 6, ICM Grade 2, Safar level 7."
+    },
+    {
+      "id": "bt_AQEoc6SxND",
+      "set": {
+        "drawnFrom": [
+          "yassarnal-quran-qaidah",
+          "wf-tqc",
+          "haydari-madrasah-quran-reading",
+          "icm-weekend-school-maryland",
+          "alfurqan-part-time-school",
+          "sbia-suffa-weekend-school",
+          "safar-learn-about-islam"
+        ]
+      },
+      "why": "Yassarnal 8, 9, TQC Level 3, Haydari Class 5, ICM Grade 1, Al-Furqan Level 1 second semester, Suffa Grade 2, Safar level 7."
+    },
+    {
+      "id": "bt_K2-wJdlb9v",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "nooraani-qaaidah-qsi",
+          "alfurqan-part-time-school",
+          "wf-tqc"
+        ]
+      },
+      "why": "Safar extra drills, Nooraani 3 to 5, Al-Furqan Level 2, TQC Level 5 Beginners (heavy letters)."
+    },
+    {
+      "id": "bl_xV8PEdZl6J",
+      "set": {
+        "strength": "soft",
+        "reason": "Reading a word with a long vowel in it needs the long vowels, but several courses teach words with short vowels first and the long vowels later."
+      },
+      "why": "Yassarnal reads words in lesson 7 and teaches long vowels in lesson 10; Haydari joins letters with vowels in Class 4 and teaches long vowels in Class 5; TQC Level 2 (short vowels) comes before Level 3 (long vowels). Hard contradicts these orders."
+    },
+    {
+      "id": "bl_HTvt7Al6LF",
+      "set": {
+        "strength": "soft",
+        "reason": "Knowing the letters helps a child join a letter to a vowel mark, but some courses teach letter sounds, or single letters with a vowel mark, from the start."
+      },
+      "why": "Iqra' vol. 1 starts single letters with a vowel mark and gives no letter names; TQC Level 1 teaches sounds, not names. Hard contradicts these courses."
+    },
+    {
+      "id": "bl_1h7zfoR98F",
+      "set": {
+        "strength": "soft",
+        "reason": "Reading the silence and doubling marks makes a line of the Qur'an easier, but one course has children read from the Qur'an before it teaches the doubling mark."
+      },
+      "why": "TQC lists reading practice from the Qur'an in Level 3, before shaddah in Level 4."
+    }
+  ]
+}

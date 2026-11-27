@@ -1,0 +1,4089 @@
+{
+  "version": "0.1.0",
+  "tradition": "shia",
+  "notice": "Informational mappings to public textbook catalogues; not endorsed by the respective publishers.",
+  "coverage": {
+    "mappedTopics": 159,
+    "totalNonLanguageTopics": 187,
+    "coveragePercent": 85
+  },
+  "series": [
+    {
+      "referenceSlug": "wf-tarbiyah",
+      "shortLabel": "MCE: Tarbiyah Curriculum",
+      "defaultGranularity": "unit",
+      "levels": [
+        "Band C (Ages 6-7)",
+        "Band D (Ages 8-9)",
+        "Band E (Ages 10-11)",
+        "Band F (Age 12)"
+      ],
+      "coverage": {
+        "mappedTopics": 159,
+        "totalNonLanguageTopics": 187,
+        "coveragePercent": 85
+      },
+      "entries": [
+        {
+          "code": "wf-tarbiyah:band-c-reciting",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Qur'an and Hadith: Reciting",
+          "granularity": "unit",
+          "topicIds": [
+            "bt__-PdDsFzUB"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-seerah",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "History: Seerah",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_-1KF-rr2fD",
+            "bt_17QLkll2LD",
+            "bt_cgKgaFvJgb",
+            "bt_EkWEF7Q9Y_",
+            "bt_I3Du7TLy31",
+            "bt_noBhwaxMBE",
+            "bt_okThb_67M-",
+            "bt_opwNnrX9SF",
+            "bt_p0kt6CkyBz",
+            "bt_Sgnp2nxQfw",
+            "bt_UpztRYpADC",
+            "bt_WOYtL5jQkx",
+            "bt_Wp8EoTZyJp",
+            "bt_yWYtntj0Ct"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-vocabulary",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Arabic: Vocabulary",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_-q4PfESF0B",
+            "bt_3tbKusRylR",
+            "bt_55s2ljQqGe",
+            "bt_FWwCFwinMf",
+            "bt_n908S-R-Ez",
+            "bt_Qrk-lcDS6d",
+            "bt_qUT6YGyHQs",
+            "bt_u3VZxCLR55",
+            "bt_WG1qdE6Eq8",
+            "bt_Wpxx4tSE2w"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-seerah",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "History: Seerah",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_-Ssk3bqLm1",
+            "bt_5jdYyWuKfh",
+            "bt_bEoXJhV9d1",
+            "bt_buqxX2AcSe",
+            "bt_rFDvfDauIt",
+            "bt_U7I5grfOJz",
+            "bt_XFjBjDV8ka",
+            "bt_XhtW2Eqqgg"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-later-history",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "History: Later history",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_-YHs9GzzrM",
+            "bt_fUwkZbGxzw",
+            "bt_l4xSHZHvZG",
+            "bt_NEV10VGLJ2",
+            "bt_U6UlSwr1Mz",
+            "bt_uABD_SNnqw",
+            "bt_UixAwzWXLk",
+            "bt_VxsEttksGf"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-dealing-with-others",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "Character: Dealing with others",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_-zYAB7cQiB",
+            "bt_dYqaQPXZj9",
+            "bt_JTG1ueclZQ",
+            "bt_M01IyA1yry",
+            "bt_prH7Xlt_-o",
+            "bt_qUEjnaTGTj"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-duas",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Worship and Rulings: Du'as",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_1rw0S4LNOD",
+            "bt_dhXS4nMiNo",
+            "bt_jE99c_FZKX",
+            "bt_Mv9WDqf5Vf",
+            "bt_VuP44ZR-Rf"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "History: Stories of the prophets",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_2ibNQQ1ftI",
+            "bt_CEjWKDjbGT",
+            "bt_Kg55ta6SQ2",
+            "bt_ntFvPgyka3",
+            "bt_qMG83GLslR",
+            "bt_TOhwXhIbST",
+            "bt_u7wXb5RqEf"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-distinctive-creed-and-pillars",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_2ZlwA9zKNi",
+            "bt_3TINb_Hgmd",
+            "bt_FxdFeY7oXa"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-classifying-acts-and-following-a-scholar",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "Worship and Rulings: Classifying acts and following a scholar",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_34B99x87q-",
+            "bt_b3VBIB_-VF"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-seerah",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "History: Seerah",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_4a5B-6AhvZ",
+            "bt_l-WfBklaYd",
+            "bt_P4aetjZI_Y",
+            "bt_zcaUKZTWXv"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-the-hereafter",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "Beliefs: The Hereafter",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_4jaoHBC1kA",
+            "bt_Q7zuM9U-F5"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "History: Stories of the prophets",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_54wcxTSDio",
+            "bt_k5LMZAQoVw",
+            "bt_kpYjBoHnMc",
+            "bt_lCGbZAOnZ1",
+            "bt_mnFm-TEH3S",
+            "bt_QlJcUroEUa",
+            "bt_rBN_cgFMiP",
+            "bt_t2gHzKjOUQ",
+            "bt_u909ssFFns",
+            "bt_Y5moU3b0Zh",
+            "bt_zEAZFjzWfp"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-coming-of-age",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "Worship and Rulings: Coming of age",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_5jbcdzvQZk"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-coming-of-age",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "Worship and Rulings: Coming of age",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_5JuRZtuNY3"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-dealing-with-others",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Character: Dealing with others",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_5mmsUHBJvy",
+            "bt_D8HT3khqqP",
+            "bt_jNDo9iM0qW",
+            "bt_lQf5VmnGkj",
+            "bt_qa33EbenJg"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-stories-of-the-prophets",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "History: Stories of the prophets",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_60c4pFuryV",
+            "bt_mB17g9Al0x",
+            "bt_pWHvJWHc7f",
+            "bt_R94AbNCOku",
+            "bt_W9y6tJiYp9"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_6z6JYyy1iV",
+            "bt_7Lvayy3Vsa",
+            "bt_8cNFURT8S5",
+            "bt_BLliYpwpdp",
+            "bt_IYvGb5SYEa",
+            "bt_NTVa6CGOx_",
+            "bt_QukLE7Mu5z",
+            "bt_SnfS49PR7u",
+            "bt_Wdaje75B7D",
+            "bt_YrUuF3k7eS",
+            "bt_ZjxUxEhpFe"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-later-history",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "History: Later history",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_717IXFsPxr",
+            "bt_Fohv9sa15K",
+            "bt_GKKmvYHr91",
+            "bt_JHKFu7D8GI",
+            "bt_pqYq3ypVsS",
+            "bt_PS7518v1rh",
+            "bt_y53SNWwIps",
+            "bt_ytzDwXV-jR"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-festivals-and-the-calendar",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Worship and Rulings: Festivals and the calendar",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_9wKsvsmAbU",
+            "bt_cIaRjhvcEP",
+            "bt_YUnCzSe12i"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-purification",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "Worship and Rulings: Purification",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_9XeV7vYBsz",
+            "bt_Yh-aaYoC0d"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-lawful-and-unlawful",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "Worship and Rulings: Lawful and unlawful",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_acien3AW-Y"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-classifying-acts-and-following-a-scholar",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "Worship and Rulings: Classifying acts and following a scholar",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_AmAICixqmU"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-god-and-his-oneness",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "Beliefs: God and His oneness",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_aqg_97CnUO",
+            "bt_uqEPhU5i3K"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-later-history",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "History: Later history",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_BGODoe9uWO"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-understanding-chosen-verses",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Qur'an and Hadith: Understanding chosen verses",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_BLclYoatxc"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-lawful-and-unlawful",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Worship and Rulings: Lawful and unlawful",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_BqSKpyqiI9"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-distinctive-creed-and-pillars",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_BvS_Xd6ZA_",
+            "bt_sEgo3I7hgy"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-following-the-prophets-example",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_c_uUMqPXKM",
+            "bt_haqfHilO3Z"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-manners",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Character: Manners",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_chER89zRdk"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-prayer",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "Worship and Rulings: Prayer",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_dwDMYygSn7"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-prayer",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "Worship and Rulings: Prayer",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_E3y6I7tRQV",
+            "bt_nO0M-TbYGy",
+            "bt_U-HnYxEhE6"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-f-later-history",
+          "level": "Band F (Age 12)",
+          "unitOrLesson": "History: Later history",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_e8RhMO1WY2"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-duas",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "Worship and Rulings: Du'as",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_EdD2axKbOO"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-prayer",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Worship and Rulings: Prayer",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_eouU_1sHNs",
+            "bt_i5NU33x8bq",
+            "bt_J0YtpMxQW3",
+            "bt_LugP0MmUET"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-distinctive-creed-and-pillars",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_eU7rbD_YNK"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-prophets-and-revelation",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Beliefs: Prophets and revelation",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_FaL918ldcD",
+            "bt_o99MJD6nEe"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-health-animals-and-the-environment",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Character: Health, animals and the environment",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_gnBPxsdXX2"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-the-hereafter",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Beliefs: The Hereafter",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_goCAvcLZO1",
+            "bt_lFRekCvqkt"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-fasting-charity-and-pilgrimage",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_HmRSMjJY5j",
+            "bt_RG3E7iI3P2",
+            "bt_sXHvjVWOSb"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-prophets-and-revelation",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "Beliefs: Prophets and revelation",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_I_mr0Pp2hn"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-prophets-and-revelation",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "Beliefs: Prophets and revelation",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_IlIxj9yfh4"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-knowing-and-bettering-oneself",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Character: Knowing and bettering oneself",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_k5cjuF0s5A"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-knowing-and-bettering-oneself",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "Character: Knowing and bettering oneself",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_KN75zQ4Rm1",
+            "bt_YGm07R6ytN"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-manners",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "Character: Manners",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_NlUk6oO3ja",
+            "bt_WtzE7wfe9L"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-festivals-and-the-calendar",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "Worship and Rulings: Festivals and the calendar",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_NNUkpeWhyL"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-f-stories-of-the-prophets",
+          "level": "Band F (Age 12)",
+          "unitOrLesson": "History: Stories of the prophets",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_Nwqp3RDxYB"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-duas",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "Worship and Rulings: Du'as",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_Q6_it0yl6E"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-fasting-charity-and-pilgrimage",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_QFI9ghTyUg",
+            "bt_ts_7HklrXF"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-god-and-his-oneness",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Beliefs: God and His oneness",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_R8SxkYkaQL",
+            "bt_V42AUJRngn"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-c-purification",
+          "level": "Band C (Ages 6-7)",
+          "unitOrLesson": "Worship and Rulings: Purification",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_rjyWZdNEUo",
+            "bt_xBYX3aJnZI"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-knowing-and-bettering-oneself",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "Character: Knowing and bettering oneself",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_RRZ-U_krUa"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-lawful-and-unlawful",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "Worship and Rulings: Lawful and unlawful",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_s-5FVFtjZQ"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-health-animals-and-the-environment",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "Character: Health, animals and the environment",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_SePGCLijf5"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-d-the-hereafter",
+          "level": "Band D (Ages 8-9)",
+          "unitOrLesson": "Beliefs: The Hereafter",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_w9Nik-I8sB"
+          ]
+        },
+        {
+          "code": "wf-tarbiyah:band-e-purification",
+          "level": "Band E (Ages 10-11)",
+          "unitOrLesson": "Worship and Rulings: Purification",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_YuOYwTXVDP"
+          ]
+        }
+      ],
+      "uncoveredByAgeBand": {
+        "6-7": [
+          "bt_Bv1MA6W10f",
+          "bt_1-FCge8An4"
+        ],
+        "8-9": [
+          "bt_bRFJFS8mEK",
+          "bt_5Th7z0KuTa",
+          "bt_FiOudAFQE3",
+          "bt_yfIsJFTFyE",
+          "bt_hExkZrd0oq",
+          "bt_Cj1TibGXAa",
+          "bt_bFfWtt8bev",
+          "bt_2yxbK39fP3",
+          "bt_5IfHszsK3X",
+          "bt_0d8BR0-OQ2"
+        ],
+        "10-12": [
+          "bt_ut-I4S9799",
+          "bt_DI3XTJ_6FJ",
+          "bt_69KSz5_w9t",
+          "bt_mXrCJ5OaZ6",
+          "bt__se5C5B9mE",
+          "bt_W2OXsBDKt5",
+          "bt_tl32iaKztE",
+          "bt_crGWEt_PB2",
+          "bt_r8apr8U4eB",
+          "bt_Fhrim0t8F0",
+          "bt_hOr7nsdJ84",
+          "bt_pRTleXK1HM",
+          "bt_z7bbGvw6IK",
+          "bt_T11Op8VHu-",
+          "bt_MQA2U-L1sG",
+          "bt_MxYdcMLnlI"
+        ]
+      }
+    },
+    {
+      "referenceSlug": "kisa-steps-to-perfection",
+      "shortLabel": "Al-Kisa: Steps to Perfection",
+      "defaultGranularity": "grade",
+      "levels": [
+        "Grade 1",
+        "Grade 2",
+        "Grade 3",
+        "Grade 4",
+        "Grade 5",
+        "Grade 6",
+        "Grade 7"
+      ],
+      "coverage": {
+        "mappedTopics": 123,
+        "totalNonLanguageTopics": 187,
+        "coveragePercent": 65.8
+      },
+      "entries": [
+        {
+          "code": "kisa-steps-to-perfection:g6-seerah",
+          "level": "Grade 6",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_-1KF-rr2fD",
+            "bt_cgKgaFvJgb",
+            "bt_I3Du7TLy31",
+            "bt_opwNnrX9SF",
+            "bt_p0kt6CkyBz",
+            "bt_UpztRYpADC",
+            "bt_Wp8EoTZyJp"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g1-vocabulary",
+          "level": "Grade 1",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_-q4PfESF0B",
+            "bt_3tbKusRylR",
+            "bt_55s2ljQqGe",
+            "bt_FWwCFwinMf",
+            "bt_n908S-R-Ez",
+            "bt_Qrk-lcDS6d",
+            "bt_qUT6YGyHQs",
+            "bt_u3VZxCLR55",
+            "bt_WG1qdE6Eq8",
+            "bt_Wpxx4tSE2w"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g4-seerah",
+          "level": "Grade 4",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_-Ssk3bqLm1",
+            "bt_bEoXJhV9d1",
+            "bt_buqxX2AcSe",
+            "bt_rFDvfDauIt",
+            "bt_XFjBjDV8ka",
+            "bt_XhtW2Eqqgg"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g1-later-history",
+          "level": "Grade 1",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_-YHs9GzzrM",
+            "bt_fUwkZbGxzw",
+            "bt_l4xSHZHvZG",
+            "bt_NEV10VGLJ2",
+            "bt_U6UlSwr1Mz",
+            "bt_uABD_SNnqw",
+            "bt_UixAwzWXLk",
+            "bt_VxsEttksGf"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g3-dealing-with-others",
+          "level": "Grade 3",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_-zYAB7cQiB",
+            "bt_dYqaQPXZj9",
+            "bt_JTG1ueclZQ",
+            "bt_M01IyA1yry",
+            "bt_qUEjnaTGTj"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g5-seerah",
+          "level": "Grade 5",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_17QLkll2LD",
+            "bt_EkWEF7Q9Y_",
+            "bt_noBhwaxMBE",
+            "bt_okThb_67M-",
+            "bt_Sgnp2nxQfw",
+            "bt_WOYtL5jQkx",
+            "bt_yWYtntj0Ct"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g6-stories-of-the-prophets",
+          "level": "Grade 6",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_2ibNQQ1ftI",
+            "bt_CEjWKDjbGT",
+            "bt_ntFvPgyka3",
+            "bt_u7wXb5RqEf"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g1-distinctive-creed-and-pillars",
+          "level": "Grade 1",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_2ZlwA9zKNi",
+            "bt_3TINb_Hgmd",
+            "bt_FxdFeY7oXa"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g5-classifying-acts-and-following-a-scholar",
+          "level": "Grade 5",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_34B99x87q-"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g2-seerah",
+          "level": "Grade 2",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_4a5B-6AhvZ",
+            "bt_l-WfBklaYd",
+            "bt_P4aetjZI_Y",
+            "bt_zcaUKZTWXv"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g5-the-hereafter",
+          "level": "Grade 5",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_4jaoHBC1kA",
+            "bt_Q7zuM9U-F5"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+          "level": "Grade 1",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_54wcxTSDio",
+            "bt_k5LMZAQoVw",
+            "bt_kpYjBoHnMc",
+            "bt_mnFm-TEH3S",
+            "bt_rBN_cgFMiP",
+            "bt_t2gHzKjOUQ",
+            "bt_u909ssFFns",
+            "bt_Y5moU3b0Zh"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g6-coming-of-age",
+          "level": "Grade 6",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_5jbcdzvQZk"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g3-seerah",
+          "level": "Grade 3",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_5jdYyWuKfh",
+            "bt_U7I5grfOJz"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g3-coming-of-age",
+          "level": "Grade 3",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_5JuRZtuNY3"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g1-dealing-with-others",
+          "level": "Grade 1",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_5mmsUHBJvy",
+            "bt_lQf5VmnGkj",
+            "bt_qa33EbenJg"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g4-stories-of-the-prophets",
+          "level": "Grade 4",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_60c4pFuryV",
+            "bt_mB17g9Al0x",
+            "bt_W9y6tJiYp9"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g4-later-history",
+          "level": "Grade 4",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_717IXFsPxr",
+            "bt_Fohv9sa15K"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g1-festivals-and-the-calendar",
+          "level": "Grade 1",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_9wKsvsmAbU",
+            "bt_cIaRjhvcEP",
+            "bt_YUnCzSe12i"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g3-purification",
+          "level": "Grade 3",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_9XeV7vYBsz",
+            "bt_Yh-aaYoC0d"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g3-classifying-acts-and-following-a-scholar",
+          "level": "Grade 3",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_AmAICixqmU"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g5-later-history",
+          "level": "Grade 5",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_BGODoe9uWO"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g5-distinctive-creed-and-pillars",
+          "level": "Grade 5",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_BvS_Xd6ZA_",
+            "bt_sEgo3I7hgy"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g1-manners",
+          "level": "Grade 1",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_chER89zRdk"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g2-dealing-with-others",
+          "level": "Grade 2",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_D8HT3khqqP",
+            "bt_jNDo9iM0qW"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g3-prayer",
+          "level": "Grade 3",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_dwDMYygSn7"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g5-prayer",
+          "level": "Grade 5",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_E3y6I7tRQV",
+            "bt_nO0M-TbYGy",
+            "bt_U-HnYxEhE6"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g7-later-history",
+          "level": "Grade 7",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_e8RhMO1WY2"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g1-prayer",
+          "level": "Grade 1",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_eouU_1sHNs",
+            "bt_i5NU33x8bq",
+            "bt_LugP0MmUET"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g3-distinctive-creed-and-pillars",
+          "level": "Grade 3",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_eU7rbD_YNK"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g3-later-history",
+          "level": "Grade 3",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_GKKmvYHr91",
+            "bt_JHKFu7D8GI",
+            "bt_pqYq3ypVsS",
+            "bt_PS7518v1rh",
+            "bt_y53SNWwIps",
+            "bt_ytzDwXV-jR"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g1-following-the-prophets-example",
+          "level": "Grade 1",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_haqfHilO3Z"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g3-prophets-and-revelation",
+          "level": "Grade 3",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_IlIxj9yfh4"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g2-prayer",
+          "level": "Grade 2",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_J0YtpMxQW3"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g1-knowing-and-bettering-oneself",
+          "level": "Grade 1",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_k5cjuF0s5A"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g5-stories-of-the-prophets",
+          "level": "Grade 5",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_Kg55ta6SQ2",
+            "bt_qMG83GLslR",
+            "bt_TOhwXhIbST"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g5-knowing-and-bettering-oneself",
+          "level": "Grade 5",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_KN75zQ4Rm1",
+            "bt_YGm07R6ytN"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g2-stories-of-the-prophets",
+          "level": "Grade 2",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_lCGbZAOnZ1",
+            "bt_QlJcUroEUa",
+            "bt_zEAZFjzWfp"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g1-the-hereafter",
+          "level": "Grade 1",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_lFRekCvqkt"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g6-manners",
+          "level": "Grade 6",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_NlUk6oO3ja",
+            "bt_WtzE7wfe9L"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g5-festivals-and-the-calendar",
+          "level": "Grade 5",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_NNUkpeWhyL"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g7-stories-of-the-prophets",
+          "level": "Grade 7",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_Nwqp3RDxYB"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g1-prophets-and-revelation",
+          "level": "Grade 1",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_o99MJD6nEe"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g4-dealing-with-others",
+          "level": "Grade 4",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_prH7Xlt_-o"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g3-stories-of-the-prophets",
+          "level": "Grade 3",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_pWHvJWHc7f",
+            "bt_R94AbNCOku"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g5-duas",
+          "level": "Grade 5",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_Q6_it0yl6E"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g1-purification",
+          "level": "Grade 1",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_rjyWZdNEUo"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g4-knowing-and-bettering-oneself",
+          "level": "Grade 4",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_RRZ-U_krUa"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g5-fasting-charity-and-pilgrimage",
+          "level": "Grade 5",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_ts_7HklrXF"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g5-god-and-his-oneness",
+          "level": "Grade 5",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_uqEPhU5i3K"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g3-the-hereafter",
+          "level": "Grade 3",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_w9Nik-I8sB"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g2-purification",
+          "level": "Grade 2",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_xBYX3aJnZI"
+          ]
+        },
+        {
+          "code": "kisa-steps-to-perfection:g5-purification",
+          "level": "Grade 5",
+          "unitOrLesson": null,
+          "granularity": "grade",
+          "topicIds": [
+            "bt_YuOYwTXVDP"
+          ]
+        }
+      ],
+      "uncoveredByAgeBand": {
+        "6-7": [
+          "bt__-PdDsFzUB",
+          "bt_Bv1MA6W10f",
+          "bt_1-FCge8An4",
+          "bt_7Lvayy3Vsa",
+          "bt_Wdaje75B7D",
+          "bt_BLliYpwpdp",
+          "bt_ZjxUxEhpFe",
+          "bt_6z6JYyy1iV",
+          "bt_NTVa6CGOx_",
+          "bt_YrUuF3k7eS",
+          "bt_IYvGb5SYEa",
+          "bt_SnfS49PR7u",
+          "bt_8cNFURT8S5",
+          "bt_QukLE7Mu5z",
+          "bt_BLclYoatxc",
+          "bt_R8SxkYkaQL",
+          "bt_V42AUJRngn",
+          "bt_FaL918ldcD",
+          "bt_goCAvcLZO1",
+          "bt_BqSKpyqiI9",
+          "bt_jE99c_FZKX",
+          "bt_dhXS4nMiNo",
+          "bt_1rw0S4LNOD",
+          "bt_Mv9WDqf5Vf",
+          "bt_VuP44ZR-Rf",
+          "bt_c_uUMqPXKM",
+          "bt_gnBPxsdXX2"
+        ],
+        "8-9": [
+          "bt_bRFJFS8mEK",
+          "bt_5Th7z0KuTa",
+          "bt_FiOudAFQE3",
+          "bt_yfIsJFTFyE",
+          "bt_hExkZrd0oq",
+          "bt_Cj1TibGXAa",
+          "bt_bFfWtt8bev",
+          "bt_2yxbK39fP3",
+          "bt_5IfHszsK3X",
+          "bt_0d8BR0-OQ2",
+          "bt_sXHvjVWOSb",
+          "bt_HmRSMjJY5j",
+          "bt_RG3E7iI3P2",
+          "bt_s-5FVFtjZQ",
+          "bt_EdD2axKbOO",
+          "bt_SePGCLijf5"
+        ],
+        "10-12": [
+          "bt_ut-I4S9799",
+          "bt_DI3XTJ_6FJ",
+          "bt_69KSz5_w9t",
+          "bt_mXrCJ5OaZ6",
+          "bt__se5C5B9mE",
+          "bt_W2OXsBDKt5",
+          "bt_tl32iaKztE",
+          "bt_crGWEt_PB2",
+          "bt_r8apr8U4eB",
+          "bt_Fhrim0t8F0",
+          "bt_hOr7nsdJ84",
+          "bt_pRTleXK1HM",
+          "bt_z7bbGvw6IK",
+          "bt_T11Op8VHu-",
+          "bt_MQA2U-L1sG",
+          "bt_MxYdcMLnlI",
+          "bt_aqg_97CnUO",
+          "bt_I_mr0Pp2hn",
+          "bt_QFI9ghTyUg",
+          "bt_acien3AW-Y",
+          "bt_b3VBIB_-VF"
+        ]
+      }
+    }
+  ],
+  "byTopicId": {
+    "bt__-PdDsFzUB": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-reciting",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Qur'an and Hadith: Reciting",
+        "granularity": "unit"
+      }
+    ],
+    "bt_-1KF-rr2fD": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-seerah",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g6-seerah",
+        "level": "Grade 6",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_-q4PfESF0B": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-vocabulary",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Arabic: Vocabulary",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-vocabulary",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_-Ssk3bqLm1": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-seerah",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g4-seerah",
+        "level": "Grade 4",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_-YHs9GzzrM": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-later-history",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-later-history",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_-zYAB7cQiB": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-dealing-with-others",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-dealing-with-others",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_17QLkll2LD": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-seerah",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-seerah",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_1rw0S4LNOD": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-duas",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_2ibNQQ1ftI": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g6-stories-of-the-prophets",
+        "level": "Grade 6",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_2ZlwA9zKNi": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-distinctive-creed-and-pillars",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-distinctive-creed-and-pillars",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_34B99x87q-": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-classifying-acts-and-following-a-scholar",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Worship and Rulings: Classifying acts and following a scholar",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-classifying-acts-and-following-a-scholar",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_3tbKusRylR": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-vocabulary",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Arabic: Vocabulary",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-vocabulary",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_3TINb_Hgmd": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-distinctive-creed-and-pillars",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-distinctive-creed-and-pillars",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_4a5B-6AhvZ": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-seerah",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g2-seerah",
+        "level": "Grade 2",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_4jaoHBC1kA": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-the-hereafter",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Beliefs: The Hereafter",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-the-hereafter",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_54wcxTSDio": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_55s2ljQqGe": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-vocabulary",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Arabic: Vocabulary",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-vocabulary",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_5jbcdzvQZk": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-coming-of-age",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Worship and Rulings: Coming of age",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g6-coming-of-age",
+        "level": "Grade 6",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_5jdYyWuKfh": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-seerah",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-seerah",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_5JuRZtuNY3": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-coming-of-age",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Worship and Rulings: Coming of age",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-coming-of-age",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_5mmsUHBJvy": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-dealing-with-others",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-dealing-with-others",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_60c4pFuryV": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-stories-of-the-prophets",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g4-stories-of-the-prophets",
+        "level": "Grade 4",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_6z6JYyy1iV": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_717IXFsPxr": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-later-history",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g4-later-history",
+        "level": "Grade 4",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_7Lvayy3Vsa": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_8cNFURT8S5": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_9wKsvsmAbU": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-festivals-and-the-calendar",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Festivals and the calendar",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-festivals-and-the-calendar",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_9XeV7vYBsz": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-purification",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Worship and Rulings: Purification",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-purification",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_acien3AW-Y": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-lawful-and-unlawful",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Worship and Rulings: Lawful and unlawful",
+        "granularity": "unit"
+      }
+    ],
+    "bt_AmAICixqmU": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-classifying-acts-and-following-a-scholar",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Worship and Rulings: Classifying acts and following a scholar",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-classifying-acts-and-following-a-scholar",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_aqg_97CnUO": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-god-and-his-oneness",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Beliefs: God and His oneness",
+        "granularity": "unit"
+      }
+    ],
+    "bt_b3VBIB_-VF": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-classifying-acts-and-following-a-scholar",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Worship and Rulings: Classifying acts and following a scholar",
+        "granularity": "unit"
+      }
+    ],
+    "bt_bEoXJhV9d1": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-seerah",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g4-seerah",
+        "level": "Grade 4",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_BGODoe9uWO": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-later-history",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-later-history",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_BLclYoatxc": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-understanding-chosen-verses",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Qur'an and Hadith: Understanding chosen verses",
+        "granularity": "unit"
+      }
+    ],
+    "bt_BLliYpwpdp": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_BqSKpyqiI9": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-lawful-and-unlawful",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Lawful and unlawful",
+        "granularity": "unit"
+      }
+    ],
+    "bt_buqxX2AcSe": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-seerah",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g4-seerah",
+        "level": "Grade 4",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_BvS_Xd6ZA_": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-distinctive-creed-and-pillars",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-distinctive-creed-and-pillars",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_c_uUMqPXKM": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-following-the-prophets-example",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+        "granularity": "unit"
+      }
+    ],
+    "bt_CEjWKDjbGT": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g6-stories-of-the-prophets",
+        "level": "Grade 6",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_cgKgaFvJgb": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-seerah",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g6-seerah",
+        "level": "Grade 6",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_chER89zRdk": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-manners",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Character: Manners",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-manners",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_cIaRjhvcEP": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-festivals-and-the-calendar",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Festivals and the calendar",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-festivals-and-the-calendar",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_D8HT3khqqP": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-dealing-with-others",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g2-dealing-with-others",
+        "level": "Grade 2",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_dhXS4nMiNo": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-duas",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_dwDMYygSn7": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-prayer",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Worship and Rulings: Prayer",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-prayer",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_dYqaQPXZj9": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-dealing-with-others",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-dealing-with-others",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_E3y6I7tRQV": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-prayer",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Worship and Rulings: Prayer",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-prayer",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_e8RhMO1WY2": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-f-later-history",
+        "level": "Band F (Age 12)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g7-later-history",
+        "level": "Grade 7",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_EdD2axKbOO": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-duas",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_EkWEF7Q9Y_": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-seerah",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-seerah",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_eouU_1sHNs": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-prayer",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Prayer",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-prayer",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_eU7rbD_YNK": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-distinctive-creed-and-pillars",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-distinctive-creed-and-pillars",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_FaL918ldcD": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-prophets-and-revelation",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Beliefs: Prophets and revelation",
+        "granularity": "unit"
+      }
+    ],
+    "bt_Fohv9sa15K": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-later-history",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g4-later-history",
+        "level": "Grade 4",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_fUwkZbGxzw": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-later-history",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-later-history",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_FWwCFwinMf": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-vocabulary",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Arabic: Vocabulary",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-vocabulary",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_FxdFeY7oXa": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-distinctive-creed-and-pillars",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-distinctive-creed-and-pillars",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_GKKmvYHr91": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-later-history",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-later-history",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_gnBPxsdXX2": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-health-animals-and-the-environment",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Character: Health, animals and the environment",
+        "granularity": "unit"
+      }
+    ],
+    "bt_goCAvcLZO1": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-the-hereafter",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Beliefs: The Hereafter",
+        "granularity": "unit"
+      }
+    ],
+    "bt_haqfHilO3Z": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-following-the-prophets-example",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-following-the-prophets-example",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_HmRSMjJY5j": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-fasting-charity-and-pilgrimage",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+        "granularity": "unit"
+      }
+    ],
+    "bt_I_mr0Pp2hn": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-prophets-and-revelation",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Beliefs: Prophets and revelation",
+        "granularity": "unit"
+      }
+    ],
+    "bt_I3Du7TLy31": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-seerah",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g6-seerah",
+        "level": "Grade 6",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_i5NU33x8bq": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-prayer",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Prayer",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-prayer",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_IlIxj9yfh4": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-prophets-and-revelation",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Beliefs: Prophets and revelation",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-prophets-and-revelation",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_IYvGb5SYEa": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_J0YtpMxQW3": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-prayer",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Prayer",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g2-prayer",
+        "level": "Grade 2",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_jE99c_FZKX": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-duas",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_JHKFu7D8GI": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-later-history",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-later-history",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_jNDo9iM0qW": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-dealing-with-others",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g2-dealing-with-others",
+        "level": "Grade 2",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_JTG1ueclZQ": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-dealing-with-others",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-dealing-with-others",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_k5cjuF0s5A": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-knowing-and-bettering-oneself",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Character: Knowing and bettering oneself",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-knowing-and-bettering-oneself",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_k5LMZAQoVw": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_Kg55ta6SQ2": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-stories-of-the-prophets",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_KN75zQ4Rm1": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-knowing-and-bettering-oneself",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Character: Knowing and bettering oneself",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-knowing-and-bettering-oneself",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_kpYjBoHnMc": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_l-WfBklaYd": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-seerah",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g2-seerah",
+        "level": "Grade 2",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_l4xSHZHvZG": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-later-history",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-later-history",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_lCGbZAOnZ1": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g2-stories-of-the-prophets",
+        "level": "Grade 2",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_lFRekCvqkt": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-the-hereafter",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Beliefs: The Hereafter",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-the-hereafter",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_lQf5VmnGkj": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-dealing-with-others",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-dealing-with-others",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_LugP0MmUET": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-prayer",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Prayer",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-prayer",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_M01IyA1yry": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-dealing-with-others",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-dealing-with-others",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_mB17g9Al0x": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-stories-of-the-prophets",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g4-stories-of-the-prophets",
+        "level": "Grade 4",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_mnFm-TEH3S": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_Mv9WDqf5Vf": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-duas",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_n908S-R-Ez": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-vocabulary",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Arabic: Vocabulary",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-vocabulary",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_NEV10VGLJ2": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-later-history",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-later-history",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_NlUk6oO3ja": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-manners",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Character: Manners",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g6-manners",
+        "level": "Grade 6",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_NNUkpeWhyL": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-festivals-and-the-calendar",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Worship and Rulings: Festivals and the calendar",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-festivals-and-the-calendar",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_nO0M-TbYGy": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-prayer",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Worship and Rulings: Prayer",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-prayer",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_noBhwaxMBE": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-seerah",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-seerah",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_ntFvPgyka3": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g6-stories-of-the-prophets",
+        "level": "Grade 6",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_NTVa6CGOx_": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_Nwqp3RDxYB": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-f-stories-of-the-prophets",
+        "level": "Band F (Age 12)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g7-stories-of-the-prophets",
+        "level": "Grade 7",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_o99MJD6nEe": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-prophets-and-revelation",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Beliefs: Prophets and revelation",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-prophets-and-revelation",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_okThb_67M-": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-seerah",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-seerah",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_opwNnrX9SF": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-seerah",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g6-seerah",
+        "level": "Grade 6",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_p0kt6CkyBz": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-seerah",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g6-seerah",
+        "level": "Grade 6",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_P4aetjZI_Y": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-seerah",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g2-seerah",
+        "level": "Grade 2",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_pqYq3ypVsS": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-later-history",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-later-history",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_prH7Xlt_-o": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-dealing-with-others",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g4-dealing-with-others",
+        "level": "Grade 4",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_PS7518v1rh": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-later-history",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-later-history",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_pWHvJWHc7f": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-stories-of-the-prophets",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-stories-of-the-prophets",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_Q6_it0yl6E": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-duas",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-duas",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_Q7zuM9U-F5": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-the-hereafter",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Beliefs: The Hereafter",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-the-hereafter",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_qa33EbenJg": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-dealing-with-others",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-dealing-with-others",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_QFI9ghTyUg": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-fasting-charity-and-pilgrimage",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+        "granularity": "unit"
+      }
+    ],
+    "bt_QlJcUroEUa": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g2-stories-of-the-prophets",
+        "level": "Grade 2",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_qMG83GLslR": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-stories-of-the-prophets",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_Qrk-lcDS6d": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-vocabulary",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Arabic: Vocabulary",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-vocabulary",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_qUEjnaTGTj": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-dealing-with-others",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-dealing-with-others",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_QukLE7Mu5z": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_qUT6YGyHQs": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-vocabulary",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Arabic: Vocabulary",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-vocabulary",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_R8SxkYkaQL": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-god-and-his-oneness",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Beliefs: God and His oneness",
+        "granularity": "unit"
+      }
+    ],
+    "bt_R94AbNCOku": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-stories-of-the-prophets",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-stories-of-the-prophets",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_rBN_cgFMiP": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_rFDvfDauIt": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-seerah",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g4-seerah",
+        "level": "Grade 4",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_RG3E7iI3P2": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-fasting-charity-and-pilgrimage",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+        "granularity": "unit"
+      }
+    ],
+    "bt_rjyWZdNEUo": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-purification",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Purification",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-purification",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_RRZ-U_krUa": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-knowing-and-bettering-oneself",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Character: Knowing and bettering oneself",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g4-knowing-and-bettering-oneself",
+        "level": "Grade 4",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_s-5FVFtjZQ": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-lawful-and-unlawful",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Worship and Rulings: Lawful and unlawful",
+        "granularity": "unit"
+      }
+    ],
+    "bt_sEgo3I7hgy": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-distinctive-creed-and-pillars",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-distinctive-creed-and-pillars",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_SePGCLijf5": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-health-animals-and-the-environment",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Character: Health, animals and the environment",
+        "granularity": "unit"
+      }
+    ],
+    "bt_Sgnp2nxQfw": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-seerah",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-seerah",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_SnfS49PR7u": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_sXHvjVWOSb": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-fasting-charity-and-pilgrimage",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+        "granularity": "unit"
+      }
+    ],
+    "bt_t2gHzKjOUQ": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_TOhwXhIbST": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-stories-of-the-prophets",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_ts_7HklrXF": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-fasting-charity-and-pilgrimage",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-fasting-charity-and-pilgrimage",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_U-HnYxEhE6": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-prayer",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Worship and Rulings: Prayer",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-prayer",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_u3VZxCLR55": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-vocabulary",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Arabic: Vocabulary",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-vocabulary",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_U6UlSwr1Mz": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-later-history",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-later-history",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_U7I5grfOJz": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-seerah",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-seerah",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_u7wXb5RqEf": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g6-stories-of-the-prophets",
+        "level": "Grade 6",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_u909ssFFns": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_uABD_SNnqw": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-later-history",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-later-history",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_UixAwzWXLk": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-later-history",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-later-history",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_UpztRYpADC": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-seerah",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g6-seerah",
+        "level": "Grade 6",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_uqEPhU5i3K": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-god-and-his-oneness",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Beliefs: God and His oneness",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-god-and-his-oneness",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_V42AUJRngn": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-god-and-his-oneness",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Beliefs: God and His oneness",
+        "granularity": "unit"
+      }
+    ],
+    "bt_VuP44ZR-Rf": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-duas",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_VxsEttksGf": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-later-history",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-later-history",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_w9Nik-I8sB": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-the-hereafter",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Beliefs: The Hereafter",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-the-hereafter",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_W9y6tJiYp9": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-stories-of-the-prophets",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g4-stories-of-the-prophets",
+        "level": "Grade 4",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_Wdaje75B7D": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_WG1qdE6Eq8": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-vocabulary",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Arabic: Vocabulary",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-vocabulary",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_WOYtL5jQkx": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-seerah",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-seerah",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_Wp8EoTZyJp": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-seerah",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g6-seerah",
+        "level": "Grade 6",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_Wpxx4tSE2w": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-vocabulary",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Arabic: Vocabulary",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-vocabulary",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_WtzE7wfe9L": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-manners",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Character: Manners",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g6-manners",
+        "level": "Grade 6",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_xBYX3aJnZI": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-purification",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Purification",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g2-purification",
+        "level": "Grade 2",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_XFjBjDV8ka": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-seerah",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g4-seerah",
+        "level": "Grade 4",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_XhtW2Eqqgg": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-seerah",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g4-seerah",
+        "level": "Grade 4",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_y53SNWwIps": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-later-history",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-later-history",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_Y5moU3b0Zh": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_YGm07R6ytN": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-knowing-and-bettering-oneself",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Character: Knowing and bettering oneself",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-knowing-and-bettering-oneself",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_Yh-aaYoC0d": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-purification",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "Worship and Rulings: Purification",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-purification",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_YrUuF3k7eS": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_ytzDwXV-jR": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-d-later-history",
+        "level": "Band D (Ages 8-9)",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g3-later-history",
+        "level": "Grade 3",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_YUnCzSe12i": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-festivals-and-the-calendar",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Worship and Rulings: Festivals and the calendar",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g1-festivals-and-the-calendar",
+        "level": "Grade 1",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_YuOYwTXVDP": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-purification",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "Worship and Rulings: Purification",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-purification",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_yWYtntj0Ct": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-e-seerah",
+        "level": "Band E (Ages 10-11)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g5-seerah",
+        "level": "Grade 5",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_zcaUKZTWXv": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-seerah",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g2-seerah",
+        "level": "Grade 2",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_zEAZFjzWfp": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "kisa-steps-to-perfection",
+        "shortLabel": "Al-Kisa: Steps to Perfection",
+        "code": "kisa-steps-to-perfection:g2-stories-of-the-prophets",
+        "level": "Grade 2",
+        "unitOrLesson": null,
+        "granularity": "grade"
+      }
+    ],
+    "bt_ZjxUxEhpFe": [
+      {
+        "referenceSlug": "wf-tarbiyah",
+        "shortLabel": "MCE: Tarbiyah Curriculum",
+        "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+        "level": "Band C (Ages 6-7)",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ]
+  }
+}

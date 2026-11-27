@@ -1,0 +1,85 @@
+{
+  "_note": "Draft outline statements for Character (example, self, health). Not reviewed. Not published.",
+  "subject": "Character",
+  "statements": [
+    {
+      "id": "bo_0Jo7NTSlbP",
+      "subject": "Character",
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child can also say that Prophet Muhammad ﷺ is the example to follow and give examples of tolerance as taught from his example.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "safar-learn-about-islam",
+        "pakistan-snc-islamiyat"
+      ],
+      "claims": [],
+      "difference": "Adds that he is the example to follow, and tolerance, to the shared statement.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_L3A8kL73gm",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "By the end of ages 6 to 7, a child can give examples of working hard, as taught at this age.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_joOzRJEiKB",
+      "subject": "Character",
+      "domain": "Health, animals and the environment",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can say how to be kind to animals, as taught at this age.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "an-nasihah-syllabus-chart",
+        "kenya-kicd-ire",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_LRgvF_cbC2",
+      "subject": "Character",
+      "domain": "Health, animals and the environment",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can give examples of looking after the body, as taught at this age.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "weekend-learning-publishers",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

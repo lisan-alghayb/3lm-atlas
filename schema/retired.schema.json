@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bearwitness.fyi/schema/retired.schema.json",
+  "title": "Retired ids",
+  "description": "Tombstone registry of permanently retired statement, topic, and link IDs and their replacements.",
+  "type": "object",
+  "required": [
+    "version",
+    "retired"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retired": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "retiredIn",
+          "reason",
+          "replacedBy"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^b[tlo]_[A-Za-z0-9_-]{10}$"
+          },
+          "retiredIn": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "replacedBy": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^b[tlo]_[A-Za-z0-9_-]{10}$"
+            }
+          },
+          "replacedByTradition": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "additionalProperties": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^b[tlo]_[A-Za-z0-9_-]{10}$"
+              }
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,69 @@
+{
+  "_note": "Draft outline statements for Beliefs, Angels, jinn and Shaytan. Not reviewed. Not published.",
+  "subject": "Beliefs",
+  "statements": [
+    {
+      "id": "bo_uicqyxJCVm",
+      "subject": "Beliefs",
+      "domain": "Angels, jinn and Shaytan",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can say that Allah made angels, as their lessons teach it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "pakistan-snc-islamiyat",
+        "weekend-learning-publishers",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_i7R8el6wS9",
+      "subject": "Beliefs",
+      "domain": "Angels, jinn and Shaytan",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can speak about angels, as their lessons teach it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "pakistan-snc-islamiyat",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_o-GOhfTNP3",
+      "subject": "Beliefs",
+      "domain": "Angels, jinn and Shaytan",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can speak about angels, as their lessons teach them.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "weekend-learning-publishers",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

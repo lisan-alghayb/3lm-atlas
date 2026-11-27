@@ -1,0 +1,20 @@
+{
+  "_note": "First-round draft items superseded by consolidated second-round drafts.",
+  "superseded": [
+    {
+      "id": "bo_-lgssUPpcf",
+      "by": "bo_rimzBq7DOs",
+      "why": "Replaced by second-round Arabic Vocabulary 6-7 statement."
+    },
+    {
+      "id": "bo_h071tKZNCj",
+      "by": "bo_rGPpNobIti",
+      "why": "Replaced by second-round Arabic Vocabulary 8-9 statement."
+    },
+    {
+      "id": "bo_-qoqNgYhe5",
+      "by": "bo_A7Md-9Hs0O",
+      "why": "Replaced by second-round Arabic Vocabulary 10-12 statement."
+    }
+  ]
+}

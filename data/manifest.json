@@ -1,0 +1,151 @@
+{
+  "hasReviewer": {
+    "sunni": true,
+    "shia": true
+  },
+  "files": {
+    "data/age-bands.json": {
+      "bytes": 179,
+      "sha256": "1c57c36d82f1e60a264eac11b4bfd4876b17341e5075d39d9c744218a3b1ed1c",
+      "counts": {
+        "bands": 3
+      }
+    },
+    "data/crosswalks.json": {
+      "bytes": 156295,
+      "sha256": "27c5a7f4c0f2db8afbc577da3b2b6d9a958b84520591f2a5a304af8142c8f162",
+      "counts": {
+        "anchorSeries": 4,
+        "mappings": 595
+      }
+    },
+    "data/dependencies.json": {
+      "bytes": 130656,
+      "sha256": "d1b4249977bd77e453e21fb749e9358c7f6c6a383ec50599c0022eb1ccab704f",
+      "counts": {
+        "dependencies": 249
+      }
+    },
+    "data/languages.json": {
+      "bytes": 386,
+      "sha256": "817977a33f89ad48057fdf235a8193caf14bfb5aa019b966ee4d34a4ba0ac72b",
+      "counts": {
+        "languages": 2
+      }
+    },
+    "data/outline.json": {
+      "bytes": 185787,
+      "sha256": "0034b2166a5159344bad07af66fdd897729903d0704233855f23b55d2d65c458",
+      "counts": {
+        "statements": 195
+      }
+    },
+    "data/references.json": {
+      "bytes": 42535,
+      "sha256": "b12ef8e19ab9208c6f2c178b5e499a9910f4c7871e8a35fd0444cd86aa5e3ad2",
+      "counts": {
+        "references": 54
+      }
+    },
+    "data/retired.json": {
+      "bytes": 39,
+      "sha256": "41cd8e6fbbc21ad0f5d934d9f490373d7c3c39298178fc8630a8b3d1cf1ab988",
+      "counts": {
+        "retired": 0
+      }
+    },
+    "data/reviewers.json": {
+      "bytes": 315,
+      "sha256": "72421e87a531505c0f123485bb488eaca4163dcf0159b30fd2f7ee4a571832e3",
+      "counts": {
+        "reviewers": 2
+      }
+    },
+    "data/subjects.json": {
+      "bytes": 5563,
+      "sha256": "97c221e2875b78729721b3f8dc62ad40e6e25e83fc34381268bf818cd9045832",
+      "counts": {
+        "subjects": 6
+      }
+    },
+    "data/topics.json": {
+      "bytes": 657742,
+      "sha256": "38d539108819f51da47ac8794c9b91e63721be0f29222b51b2555ba74541e563",
+      "counts": {
+        "topics": 328
+      }
+    },
+    "data/traditions.json": {
+      "bytes": 593,
+      "sha256": "d9b672970472f57566ff03a94d4b0928a7162c35c11ebf0999bcbeba2692b682",
+      "counts": {
+        "traditions": 2
+      }
+    },
+    "data/translations/ar.json": {
+      "bytes": 784466,
+      "sha256": "8477c9891e5f66c9b06bdb2d73c9aa3efdf6e6105660997c319d4628361fb123"
+    },
+    "data/works.json": {
+      "bytes": 11553,
+      "sha256": "364f4b3a26a98a1dc9f7da5c2348f602239ff0ff56804512abd1bcf602097fdc",
+      "counts": {
+        "works": 24
+      }
+    },
+    "published/ar/shia.json": {
+      "bytes": 748212,
+      "sha256": "11c9777b70b6ca7bb4693dd207146eaebc4195b67382d2b3fb54df5a67ed3a21",
+      "counts": {
+        "retired": 0,
+        "statements": 132,
+        "topics": 241,
+        "dependencies": 189
+      }
+    },
+    "published/ar/sunni.json": {
+      "bytes": 761538,
+      "sha256": "3596f5bc9300db1a69031f5ecde2df907a010dbba8c998e18d9f76cc2bfb5310",
+      "counts": {
+        "retired": 0,
+        "statements": 135,
+        "topics": 254,
+        "dependencies": 177
+      }
+    },
+    "published/shia-crosswalks.json": {
+      "bytes": 128948,
+      "sha256": "a115b3bc808790d07c3c31682b3bfbfff00286a98ff2539261bd23b0c45693ef",
+      "counts": {
+        "series": 2
+      }
+    },
+    "published/shia.json": {
+      "bytes": 617492,
+      "sha256": "d0b7e1f64e93bc2af5e235ae6eaf8a3a89e509c5c7960d9415378b8589b4a6f2",
+      "counts": {
+        "retired": 0,
+        "statements": 132,
+        "topics": 241,
+        "dependencies": 189
+      }
+    },
+    "published/sunni-crosswalks.json": {
+      "bytes": 129412,
+      "sha256": "5876076425dc4319f87f8d616706f4c6b3bd997c4b941fa356d681d9ad94ea3f",
+      "counts": {
+        "series": 2
+      }
+    },
+    "published/sunni.json": {
+      "bytes": 634270,
+      "sha256": "e775c61ca640360c8d71cce63d959c143f5523e7e44033c254f522e28c9e195e",
+      "counts": {
+        "retired": 0,
+        "statements": 135,
+        "topics": 254,
+        "dependencies": 177
+      }
+    }
+  }
+}

@@ -1,0 +1,668 @@
+{
+  "_note": "Draft outline statements for Beliefs. Not reviewed. Not published.",
+  "subject": "Beliefs",
+  "statements": [
+    {
+      "id": "bo_pAmpwbnRlq",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can say that God is one and is the Creator, and can name some of God's names, as their lessons teach it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "iqra-weekend-catalogue",
+        "pakistan-snc-islamiyat",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_aLmAIXtVbC",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "A child can say the testimony of faith (the shahada) aloud, as it is taught in the first lessons on belief in God.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "kenya-kicd-ire",
+        "indonesia-pai-2022"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes also teach the testimony of faith at this age; the Shia notes show nothing like it in this strand at this age.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_h48cawuoho",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "A child can say that God is everywhere, as the first module of lessons on God and His creation teaches it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "The Shia notes add that God is everywhere; the Sunni notes do not show this at this age.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_71rRTgpPMS",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can say who God is, as their lessons teach it, and can speak of God as one.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "singapore-muis-alive",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_cQjSZTWkFd",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child keeps learning more names of God, book by book, as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "iqra-weekend-catalogue"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes add a steady run of names of God at this age; the Shia notes show a lesson on who God is, with no named run of names.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_pb4lp0iLzs",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child can say why people were created, as the lessons on who God is teach it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "The Shia notes add the question of why we were created; the Sunni notes do not show it at this age.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_pMgDacL1mJ",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can speak about knowing God through His names and attributes, as their lessons teach it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "indonesia-pai-2022",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_jy4clTsrqb",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "A child can say what tawhid (God's oneness) and shirk are, as the lessons on who God is and why He made us teach them.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes name tawhid and shirk together in this strand; the Shia notes do not show that pairing here.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_RdpqtpYT5D",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "A child can speak of God as Creator of the universe, and of faith and certainty, as the lessons for age 12 teach them.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "The Shia notes add God as Creator of the universe, with faith and certainty, at age 12; the Sunni notes do not show these here.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_CEO2GxqPq9",
+      "subject": "Beliefs",
+      "domain": "Prophets and revelation",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can say that God guides people through prophets and holy books, as their lessons teach it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "safar-learn-about-islam",
+        "pakistan-snc-islamiyat",
+        "iqra-weekend-catalogue"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_ZJMqjtLTLD",
+      "subject": "Beliefs",
+      "domain": "Prophets and revelation",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "A child can name the six articles of faith, as the first two textbooks teach them.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes teach the six articles of faith as a set at this age; the Shia notes show no such set in this strand.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_bj__xc6RSD",
+      "subject": "Beliefs",
+      "domain": "Prophets and revelation",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can say how God guides people, through prophets and books, as their lessons teach it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "safar-learn-about-islam",
+        "indonesia-pai-2022"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_PQBidxrj2_",
+      "subject": "Beliefs",
+      "domain": "Prophets and revelation",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child can name angels, books and messengers as parts of faith, and can speak of the miracles and duties of prophets, as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes add angels as a named part of faith, and the miracles and duties of prophets; the Shia notes show neither here.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_m4-0c0qQ8y",
+      "subject": "Beliefs",
+      "domain": "Prophets and revelation",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can speak about the messages of the prophets and the books sent with them, as their lessons teach it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_pxmfSaXNLV",
+      "subject": "Beliefs",
+      "domain": "Prophets and revelation",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "A child can speak again of angels, books and messengers, as the fifth textbook teaches them.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes return to angels as a named part of faith; the Shia notes pair prophets with the topic of sin.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_9YbYgm7d2C",
+      "subject": "Beliefs",
+      "domain": "Prophets and revelation",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "A child can speak about prophets together with the topic of sin, and about guidance and grace, as the lessons teach them.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "The Shia notes pair prophets with sin and add guidance and grace; the Sunni notes name no such pairing.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_k-bOJgXmCy",
+      "subject": "Beliefs",
+      "domain": "The Hereafter",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can name the Day of Judgement and Paradise, as their lessons teach them.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "safar-learn-about-islam",
+        "iqra-weekend-catalogue",
+        "singapore-muis-alive"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_ecvuN9tD4y",
+      "subject": "Beliefs",
+      "domain": "The Hereafter",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "A child can also name Hell, as the first textbooks teach it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes name Hell alongside Paradise from the first books; the Shia notes at this age name Judgement, repentance and Paradise.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_SLl-Ag6xgs",
+      "subject": "Beliefs",
+      "domain": "The Hereafter",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "A child can also speak of repentance, as the short run of lessons on the Hereafter teaches it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "The Shia notes add repentance in this strand; the Sunni notes do not show it here.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_LmlHjIIDB5",
+      "subject": "Beliefs",
+      "domain": "The Hereafter",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can speak about life after death and the Day of Judgement, as their lessons teach it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8",
+        "kenya-kicd-ire"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_GeynkU00UT",
+      "subject": "Beliefs",
+      "domain": "The Hereafter",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child can also name signs of the Last Day, as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes add the signs of the Last Day at this age; the Shia notes show other themes here.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_n2Ohiju2jU",
+      "subject": "Beliefs",
+      "domain": "The Hereafter",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child can also speak of how actions have consequences and of remembering the dead, as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "The Shia notes add the consequences of actions and remembering the dead; the Sunni notes do not show them here.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_CMBkWcN27S",
+      "subject": "Beliefs",
+      "domain": "The Hereafter",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can speak about death, the Day of Judgement, Paradise and Hell, as their lessons teach them.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_C1Dkmf_aW9",
+      "subject": "Beliefs",
+      "domain": "The Hereafter",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "A child can also speak of fate or decree, as taught in the later lessons on the Last Day.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "canada-school-grade-1-8",
+        "indonesia-pai-2022",
+        "pakistan-snc-islamiyat"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes add fate or decree beside the Hereafter; the Shia notes list other themes here.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_A21qAiCvnI",
+      "subject": "Beliefs",
+      "domain": "The Hereafter",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "A child can speak of questioning in the grave, the in-between world (barzakh), the gathering, the Sirat and the soul, as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "The Shia notes add questioning in the grave, barzakh, the gathering, the Sirat and the soul; the Sunni notes do not name these.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_8HuXp-XVJQ",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "A child can name the four angels and what each does, and can say that good and bad both come from God, as the first textbook teaches.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_Rq5dW36AT7",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "A child can name the Imams one by one with a virtue for each, and can say that this tradition teaches them as divinely appointed. The child meets the idea of the twelfth Imam in occultation, as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_F-dLA1YfFa",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child can speak of love for Prophet Muhammad ﷺ, and of sins and shirk, as the fourth textbook teaches them.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_HmpcoEQO4f",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child can say that this tradition teaches Imamah as a belief, as it is first taught, and can speak of the twelfth Imam in occultation.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_nP9W8aQm8c",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "A child can speak of seeing God in Paradise, as the sixth textbook teaches it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_W0RB24SGs4",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "A child can speak of divine justice (adalah), intercession, and the role of the awaited Mahdi, as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    }
+  ],
+  "gaps": [
+    {
+      "domain": "God and His oneness",
+      "ages": "10 to 12",
+      "graph": "sunni",
+      "problem": "The tawhid and shirk statement rests on one Sunni document (Safar, sixth textbook); no second Sunni document shows it."
+    },
+    {
+      "domain": "God and His oneness",
+      "ages": "6 to 7",
+      "graph": "shia",
+      "problem": "God as everywhere comes from one lesson title in the Shia notes; lesson contents were not read."
+    },
+    {
+      "domain": "Prophets and revelation",
+      "ages": "10 to 12",
+      "graph": "sunni",
+      "problem": "The angels, books and messengers statement rests on the Safar notes only."
+    },
+    {
+      "domain": "The Hereafter",
+      "ages": "6 to 7",
+      "graph": "sunni",
+      "problem": "Hell at this age rests on the Safar notes only."
+    },
+    {
+      "domain": "Distinctive creed and pillars",
+      "ages": "6 to 7",
+      "graph": "sunni",
+      "problem": "The four angels, and good and bad coming from God, rest on the Safar notes only."
+    },
+    {
+      "domain": "Distinctive creed and pillars",
+      "ages": "8 to 9",
+      "graph": "sunni",
+      "problem": "Love for the Prophet and sins and shirk rest on the Safar notes only."
+    },
+    {
+      "domain": "Distinctive creed and pillars",
+      "ages": "10 to 12",
+      "graph": "sunni",
+      "problem": "Seeing God in Paradise rests on the Safar notes only, and book ages are inferred."
+    },
+    {
+      "domain": "Distinctive creed and pillars",
+      "ages": "10 to 12",
+      "graph": "shia",
+      "problem": "The Shia notes list tawalla and tabarra, tawassul, taqiyyah, and Imam Ali (as) as rightful successor under belief, but with no age (the early caliphs only in band F), so none is placed."
+    },
+    {
+      "domain": "Distinctive creed and pillars",
+      "ages": "6 to 7",
+      "graph": "shia",
+      "problem": "Shia notes say Imamah is introduced as a belief at ages 8 to 9; at 6 to 7 only the Imams and their virtues are shown, so the statement avoids calling it a belief."
+    },
+    {
+      "domain": "all",
+      "ages": "all",
+      "graph": "sunni",
+      "problem": "Other Sunni documents give only topic lists (Talimi Board gives book names only), and the Sunni 'own framing' themes may not be shared by other Sunni syllabuses."
+    },
+    {
+      "domain": "all",
+      "ages": "all",
+      "graph": "shia",
+      "problem": "Shia themes come from lesson titles only; lesson contents were not read, so depth is inferred."
+    }
+  ],
+  "proposals": [
+    "Name for the fourth strand, one shared name: 'Further beliefs in each tradition', or 'Beliefs beyond the shared three'.",
+    "The two traditions may need differently named strands. The Shia notes show a tight set (Imams, the twelfth Imam in occultation, divine justice, intercession) that could carry its own name, while the Sunni items (angels, love for the Prophet, sins and shirk, seeing God in Paradise) are a loose set that reviewers may prefer to fold into the three shared strands. The owner and reviewers should decide.",
+    "Angels sit in no strand of their own in subjects.json. I placed them in Prophets and revelation (Sunni, as part of the articles of faith) and in the fourth strand (the four angels). Reviewers may want a different home.",
+    "Base statements are deliberately general. A reviewer from either tradition may prefer to move any of them into that tradition's own statement.",
+    "Imamah is named in Shia statements as a belief, in this tradition's own terms, with no history of succession. The Shia reviewer should say whether to call it a root of religion, which the notes do not state.",
+    "No Companion is named in any Sunni statement, so no honorific form is needed here."
+  ]
+}

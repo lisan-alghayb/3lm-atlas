@@ -1,0 +1,42 @@
+{
+  "_note": "Historical curation updates already merged into data/; archived so future merges do not replay stale overwrites.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bt_w9Nik-I8sB",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "talimi-board-kzn",
+          "wf-tarbiyah",
+          "alkutab-programs"
+        ]
+      },
+      "why": "Religion R2 (ages 7 to 8): 'Introduced to ... After-life'. Overlap with 8 to 9: age 8. It does not mention a word the class learns."
+    },
+    {
+      "id": "bt_tl32iaKztE",
+      "set": {
+        "drawnFrom": [
+          "alfurqan-part-time-school",
+          "wf-tqc",
+          "haydari-madrasah-quran-reading",
+          "alkutab-programs"
+        ]
+      },
+      "why": "Qur'an Q5: 'rules of the silent (sakin) nun and mim' (ahkam al-nun wa-l-mim al-sakinah) (no age printed). The mim half is this topic. Order only."
+    },
+    {
+      "id": "bt_W2OXsBDKt5",
+      "set": {
+        "drawnFrom": [
+          "alfurqan-part-time-school",
+          "haydari-madrasah-quran-reading",
+          "wf-tqc",
+          "alkutab-programs"
+        ]
+      },
+      "why": "Qur'an Q6: 'rules of lengthening' (ahkam al-mudud) (no age printed). The same named rules. Order only."
+    }
+  ]
+}

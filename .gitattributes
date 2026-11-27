@@ -1,0 +1,7 @@
+# Keep checksums and byte counts the same on every platform.
+data/*.json text eol=lf
+published/*.json text eol=lf
+review/*.json text eol=lf
+releases/*.json text eol=lf
+drafts/**/*.json text eol=lf
+schema/*.json text eol=lf

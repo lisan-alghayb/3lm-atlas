@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bearwitness.fyi/schema/works.schema.json",
+  "title": "Works a claim may cite",
+  "description": "Primary scripture, hadith, history, and tafsir/study works registered for citation, with edition and locator-scheme metadata.",
+  "type": "object",
+  "required": [
+    "version",
+    "works"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "works": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "author",
+          "tradition",
+          "kind",
+          "registeredBy",
+          "registeredOn"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "author": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tradition": {
+            "anyOf": [
+              {
+                "const": "shared"
+              },
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              }
+            ]
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "scripture",
+              "hadith",
+              "history",
+              "study"
+            ]
+          },
+          "edition": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "locatorScheme": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "registeredBy": {
+            "type": "string",
+            "minLength": 1
+          },
+          "registeredOn": {
+            "type": "string",
+            "format": "date"
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

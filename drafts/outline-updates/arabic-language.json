@@ -1,0 +1,40 @@
+{
+  "_note": "Historical curation updates already merged into data/; archived so future merges do not replay stale overwrites.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bo_rimzBq7DOs",
+      "set": {
+        "summary": "By the end of ages 6 to 7, a child can say some common Arabic phrases used every day, such as a greeting and its reply, words of thanks and phrases of praise, and say what they mean. They can also name everyday things in Arabic by theme, such as members of the family, animals, colours, food and things at home and at school.",
+        "drawnFrom": [
+          "fianz-islamic-studies-books-1-2",
+          "pakistan-snc-islamiyat",
+          "icm-weekend-school-maryland",
+          "talimi-board-kzn",
+          "haydari-madrasah-quran-reading",
+          "wf-taleem-guidelines-2026",
+          "sim-stanmore-teachers-notes-2017",
+          "alameen-arabic-scheme-of-work",
+          "stmarys-dubai-arabic-b-non-arabs-2025-26",
+          "darul-arqam-arabic-scope-sequence"
+        ]
+      },
+      "why": "Widened (a second Vocabulary statement at 6 to 7 would fail O-01): Al Ameen Year 2 (6 to 7) names family members, animals, objects in the home and school; St Mary's Years 1 and 2 (5 to 7) teach family, animals, colours and food; Darul Arqam has the same themes with no age. See the topics for family, animals, colours, things at home and school, and food."
+    },
+    {
+      "id": "bo_FSO--2rRPw",
+      "set": {
+        "summary": "By the end of ages 6 to 7, a child can write the Arabic letters and begin to write letters joined within a word, and write a short simple sentence.",
+        "drawnFrom": [
+          "icm-weekend-school-maryland",
+          "haydari-madrasah-quran-reading",
+          "alameen-arabic-scheme-of-work",
+          "stmarys-dubai-arabic-b-non-arabs-2025-26",
+          "darul-arqam-arabic-scope-sequence",
+          "madinatul-ilm-arabic-calgary"
+        ]
+      },
+      "why": "Widened (a second Writing statement at 6 to 7 would fail O-01): Al Ameen Year 2 (6 to 7) 'Writing simple sentences'; St Mary's Year 2 (6 to 7) write short simple sentences; Darul Arqam copies classroom sentences and Madinatul Ilm teaches writing from single words (no age)."
+    }
+  ]
+}

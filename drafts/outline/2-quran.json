@@ -1,0 +1,252 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Qur'an and Hadith, unit quran. Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; most ages are inferred from grades, and the trace file says which.",
+  "subject": "Qur'an and Hadith",
+  "statements": [
+    {
+      "id": "bo_yddhCIjIiO",
+      "subject": "Qur'an and Hadith",
+      "domain": "Reciting",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child begins Qur'an reading lessons, reading Arabic letters with their short vowel marks.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "alfurqan-part-time-school",
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland",
+        "haydari-madrasah-quran-reading",
+        "wf-tqc"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_9fUpKHhE4z",
+      "subject": "Qur'an and Hadith",
+      "domain": "Rules of recitation",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child learns the places the sounds of the Arabic letters come from.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "alfurqan-part-time-school",
+        "pakistan-snc-islamiyat",
+        "haydari-madrasah-quran-reading",
+        "wf-tqc"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_X4eHPjcwAF",
+      "subject": "Qur'an and Hadith",
+      "domain": "Rules of recitation",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child meets the first named rules of recitation, such as the echo on certain letters (qalqalah).",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "alfurqan-part-time-school",
+        "icm-weekend-school-maryland",
+        "mecca-center-quran-curriculum",
+        "haydari-madrasah-quran-reading",
+        "wf-tqc"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_eGvnC4NKz1",
+      "subject": "Qur'an and Hadith",
+      "domain": "Rules of recitation",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child learns the named rules for the noon, tanwin and meem sounds and the kinds of stretching (madd), and what tajweed is for.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "alfurqan-part-time-school",
+        "mecca-center-quran-curriculum",
+        "icm-weekend-school-maryland",
+        "haydari-madrasah-quran-reading",
+        "wf-tqc"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_Gjj_tChCOs",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child learns short surahs from the last part of the Qur'an by heart and says them aloud, a few at a time.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland",
+        "alfurqan-part-time-school",
+        "pakistan-snc-islamiyat",
+        "singapore-muis-alive",
+        "haydari-madrasah-quran-reading",
+        "wf-taleem-guidelines-2026"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_GvFHSYGfHu",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child learns a further set of short surahs from the last part of the Qur'an by heart and says them aloud.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland",
+        "alfurqan-part-time-school",
+        "mecca-center-quran-curriculum",
+        "haydari-madrasah-quran-reading"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_JYhW0PA4lr",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child learns further surahs by heart and says them aloud.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland",
+        "alfurqan-part-time-school",
+        "mecca-center-quran-curriculum",
+        "haydari-madrasah-quran-reading"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_z3A3KwGyRV",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "By the end of ages 6 to 7, a child also learns by heart Surahs al-'Asr, al-Falaq, al-Masad, an-Nasr, al-Fil and Quraysh.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ],
+      "claims": [],
+      "difference": "Sunni lists differ from one another on which surahs come at which age. This statement follows one list, the Ta'limi Board's. The Shia list (Haydari Madrasah) teaches most of these surahs below age 6.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_jTc3hfbL2n",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "By the end of ages 8 to 9, a child also learns by heart Surah al-Qadr.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ],
+      "claims": [],
+      "difference": "Sunni lists differ from one another on which surahs come at which age. This statement follows one list, the Ta'limi Board's. The Shia list (Haydari Madrasah) has Surah al-Qadr first at age 5 and again at 7.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_5uvNHIML0N",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "By the end of ages 10 to 12, a child also learns by heart Surah Ya-Sin and Surah al-Mulk.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ],
+      "claims": [],
+      "difference": "Sunni lists differ from one another on which surahs come at which age. This statement follows one list, the Ta'limi Board's. The Shia statement for the same ages follows the Haydari Madrasah list, which names different surahs.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_KVFZONT7Lu",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "By the end of ages 8 to 9, a child also learns by heart Surah ash-Shams.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "haydari-madrasah-quran-reading"
+      ],
+      "claims": [],
+      "difference": "This statement follows the Haydari Madrasah list, the only Shia list that gives surahs by age in the notes. Sunni weekend programmes that list Surah ash-Shams place it earlier, at about age 7.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_PzB_reY5sH",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "By the end of ages 10 to 12, a child also learns by heart Surahs at-Tariq, al-A'la, al-Infitar, al-Layl, al-Bayyinah, al-'Alaq, al-Ghashiyah, al-Buruj and al-Balad.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "haydari-madrasah-quran-reading"
+      ],
+      "claims": [],
+      "difference": "This statement follows the Haydari Madrasah list, the only Shia list that gives surahs by age in the notes. Ages for classes 8 and 9 are worked out from the one-year step between classes, not printed. Sunni weekend programmes that list these surahs place them earlier, at about ages 6 to 9.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

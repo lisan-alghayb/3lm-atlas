@@ -1,0 +1,1449 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Qur'an and Hadith, unit quran. Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; most ages are inferred from grades, and the trace file says which.",
+  "topics": [
+    {
+      "id": "bt__-PdDsFzUB",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Reciting",
+      "name": "Handles the Qur'an with care",
+      "description": "The child treats a copy of the Qur'an with respect, as a special book.",
+      "evidence": [
+        "Says that the Qur'an is a special book",
+        "Says one way to show respect for the Qur'an",
+        "Handles a copy of the Qur'an with care when picking it up or putting it away"
+      ],
+      "assessmentPrompt": "Hand {{name}} a copy of the Qur'an. Ask how it should be treated and why it is special. Do they handle it with care?",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "kenya-kicd-ire",
+        "talimi-board-kzn",
+        "haydari-madrasah-quran-reading",
+        "wf-tarbiyah"
+      ]
+    },
+    {
+      "id": "bt_Bv1MA6W10f",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Reciting",
+      "name": "Names the parts of the Qur'an",
+      "description": "The child names the parts of the Qur'an, which are the part (juz), the surah and the verse (ayah), and says how many parts it has.",
+      "evidence": [
+        "Says that the Qur'an is divided into parts, surahs and verses",
+        "Says that the Qur'an has thirty parts",
+        "Shows a part, a surah and a verse on a printed page of the Qur'an",
+        "Tells a part, a surah and a verse apart when asked"
+      ],
+      "assessmentPrompt": "Open a printed Qur'an and ask {{name}} to show you a surah and a verse, and to tell you how many parts the Qur'an has. Can they name each one correctly?",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 7
+        },
+        "shia": {
+          "start": 7,
+          "end": 9
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_bRFJFS8mEK",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Reciting",
+      "name": "Finds a surah and verse in the Qur'an",
+      "description": "The child finds a surah in a printed Qur'an, and a verse in it from its number.",
+      "evidence": [
+        "Finds a surah in a printed Qur'an",
+        "Finds a verse when told its surah and its verse number",
+        "Reads the number of a surah or verse from the page"
+      ],
+      "assessmentPrompt": "Give {{name}} a printed Qur'an and name a surah and a verse number. Can they find the verse by themselves?",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 10,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 7
+        },
+        "shia": {
+          "start": 8,
+          "end": 10
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "wf-tqc"
+      ]
+    },
+    {
+      "id": "bt_1-FCge8An4",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Rules of recitation",
+      "name": "Says letters from the right place in the mouth",
+      "description": "The child says each Arabic letter from the place in the mouth or throat that it comes from (makhraj), and names those places as their book lists them.",
+      "evidence": [
+        "Says a letter the way the teacher shows, from its own place",
+        "Tells where a letter comes from when asked",
+        "Names the places in the mouth and throat as their book lists them",
+        "Says the same letter from the same place each time"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say a few letters and tell you where each one comes from. Does each sound come from its proper place, and can they name the places? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "alfurqan-part-time-school",
+        "pakistan-snc-islamiyat",
+        "haydari-madrasah-quran-reading",
+        "wf-tqc"
+      ]
+    },
+    {
+      "id": "bt_yfIsJFTFyE",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Rules of recitation",
+      "name": "Gives the echo on qalqalah letters",
+      "description": "The child gives the echo (qalqalah) to the letters that carry it when reading aloud.",
+      "evidence": [
+        "Names the letters that carry the echo, as their book lists them",
+        "Reads a word with one of these letters and gives it the echo",
+        "Reads a line with several of these letters and gives each one the echo",
+        "Hears when the teacher leaves the echo out"
+      ],
+      "assessmentPrompt": "Ask {{name}} to read a few words that carry the echo. Do they give it each time? Then read one without it. Can they tell? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "alfurqan-part-time-school",
+        "haydari-madrasah-quran-reading",
+        "wf-tqc"
+      ]
+    },
+    {
+      "id": "bt_69KSz5_w9t",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Rules of recitation",
+      "name": "Gives the nasal sound (ghunnah)",
+      "description": "The child gives the nasal sound (ghunnah) where their class teaches it when reading aloud.",
+      "evidence": [
+        "Says in their own words what the nasal sound is",
+        "Reads a word that calls for it with the nasal sound",
+        "Reads a word that does not call for it without the nasal sound",
+        "Hears when the teacher leaves it out"
+      ],
+      "assessmentPrompt": "Ask {{name}} to read a few words, some that call for the nasal sound and some that do not. Do they give it in the right words only? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 9
+        },
+        "shia": {
+          "start": 10,
+          "end": 12
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "alfurqan-part-time-school",
+        "haydari-madrasah-quran-reading",
+        "wf-tqc"
+      ]
+    },
+    {
+      "id": "bt_mXrCJ5OaZ6",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Rules of recitation",
+      "name": "Reads noon and tanwin by their rules",
+      "description": "The child reads a noon that carries the mark for silence (sukun), or the double-vowel mark (tanwin), by the rule that fits what follows it: clear sounding (izhar), merging (idgham), changing (iqlab) or hiding (ikhfa').",
+      "evidence": [
+        "Names the rules for the noon sound as their book lists them",
+        "Says which rule applies to a noon in a word they are shown",
+        "Reads each kind aloud as the rule asks",
+        "Reads a short passage with a mix of these noons and applies the right rule to each"
+      ],
+      "assessmentPrompt": "Show {{name}} a few words with a silent noon or a doubled-vowel mark. Can they say which rule applies to each and read it that way? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 12
+        },
+        "shia": {
+          "start": 10,
+          "end": 12
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "alfurqan-part-time-school",
+        "haydari-madrasah-quran-reading",
+        "wf-tqc"
+      ]
+    },
+    {
+      "id": "bt_tl32iaKztE",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Rules of recitation",
+      "name": "Reads the meem sound by its rules",
+      "description": "The child reads a meem that carries the mark for silence (sukun) by the rule that fits what follows it, as their class teaches.",
+      "evidence": [
+        "Names the rules for the meem sound as their book lists them",
+        "Says which rule applies to a meem in a word they are shown",
+        "Reads each kind aloud as the rule asks",
+        "Tells the meem rules from the noon rules when both are in one line"
+      ],
+      "assessmentPrompt": "Show {{name}} a few words with a silent meem. Can they say which rule applies to each and read it that way? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "alfurqan-part-time-school",
+        "wf-tqc",
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_W2OXsBDKt5",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Rules of recitation",
+      "name": "Names the kinds of madd and holds each at its length",
+      "description": "The child tells the kinds of stretching (madd) apart in words, and holds each as long as the rule for that kind asks.",
+      "evidence": [
+        "Names the kinds of stretching their class teaches",
+        "Says which kind a stretched sound in a word belongs to",
+        "Holds each kind for the length their book gives",
+        "Reads a line with several kinds, giving each its own length"
+      ],
+      "assessmentPrompt": "Show {{name}} a few words with stretched sounds. Can they name the kind of stretching in each and hold it for the right length? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "alfurqan-part-time-school",
+        "haydari-madrasah-quran-reading",
+        "wf-tqc"
+      ]
+    },
+    {
+      "id": "bt__se5C5B9mE",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Rules of recitation",
+      "name": "Says what tajweed is for",
+      "description": "The child says in their own words what tajweed is and why it is learned.",
+      "evidence": [
+        "Says what the word tajweed means",
+        "Gives one reason their class gives for learning it",
+        "Names a rule they have learned that is part of it"
+      ],
+      "assessmentPrompt": "Ask {{name}} what tajweed is and why they learn it. Can they say it in their own words and name one rule?",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 12
+        },
+        "shia": {
+          "start": 10,
+          "end": 12
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "alfurqan-part-time-school",
+        "mecca-center-quran-curriculum",
+        "icm-weekend-school-maryland",
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_FiOudAFQE3",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Rules of recitation",
+      "name": "Reads words that begin with hamzat al-wasl",
+      "description": "The child reads hamzat al-wasl as their class teaches, whether it comes at the start of a reading or in the middle of one.",
+      "evidence": [
+        "Finds hamzat al-wasl in a word they are shown",
+        "Reads it as the rule asks when starting on that word",
+        "Reads it as the rule asks when it comes in the middle of a reading"
+      ],
+      "assessmentPrompt": "Show {{name}} a few words that begin with hamzat al-wasl. Can they point to it and read it the way their class teaches, at the start and in the middle? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 7
+        },
+        "shia": {
+          "start": 8,
+          "end": 9
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "alfurqan-part-time-school",
+        "haydari-madrasah-quran-reading",
+        "wf-tqc"
+      ]
+    },
+    {
+      "id": "bt_BLliYpwpdp",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Ikhlas from memory",
+      "description": "The child says Surah al-Ikhlas aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Ikhlas from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "kenya-kicd-ire",
+        "wf-taleem-guidelines-2026",
+        "wf-tarbiyah"
+      ]
+    },
+    {
+      "id": "bt_ZjxUxEhpFe",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Kafirun from memory",
+      "description": "The child says Surah al-Kafirun aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Kafirun from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "talimi-board-kzn",
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_NTVa6CGOx_",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Ma'un from memory",
+      "description": "The child says Surah al-Ma'un aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Ma'un from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "talimi-board-kzn",
+        "alfurqan-part-time-school",
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_8cNFURT8S5",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah at-Takathur from memory",
+      "description": "The child says Surah at-Takathur aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah at-Takathur from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 9
+        },
+        "shia": {
+          "start": 6,
+          "end": 7
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "talimi-board-kzn",
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_bFfWtt8bev",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Humazah from memory",
+      "description": "The child says Surah al-Humazah aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Humazah from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "talimi-board-kzn",
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_2yxbK39fP3",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Qari'ah from memory",
+      "description": "The child says Surah al-Qari'ah aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Qari'ah from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "talimi-board-kzn",
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_0d8BR0-OQ2",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah az-Zalzalah from memory",
+      "description": "The child says Surah az-Zalzalah aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah az-Zalzalah from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "talimi-board-kzn",
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_Cj1TibGXAa",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-'Adiyat from memory",
+      "description": "The child says Surah al-'Adiyat aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-'Adiyat from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "talimi-board-kzn",
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_ojxfQvdadv",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-'Asr from memory",
+      "description": "The child says Surah al-'Asr aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-'Asr from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_7Lvayy3Vsa",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Falaq from memory",
+      "description": "The child says Surah al-Falaq aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Falaq from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_foaR60YNkJ",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Masad from memory",
+      "description": "The child says Surah al-Masad aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Masad from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_t4Igb5kU7p",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah an-Nasr from memory",
+      "description": "The child says Surah an-Nasr aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah an-Nasr from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_13TMpOIdM8",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Fil from memory",
+      "description": "The child says Surah al-Fil aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Fil from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_LpRaXBhGlW",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah Quraysh from memory",
+      "description": "The child says Surah Quraysh aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah Quraysh from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_SnfS49PR7u",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah ash-Sharh from memory",
+      "description": "The child says Surah ash-Sharh aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah ash-Sharh from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 9
+        },
+        "shia": {
+          "start": 6,
+          "end": 7
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_YrUuF3k7eS",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Qadr from memory",
+      "description": "The child says Surah al-Qadr aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Qadr from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Al-Qadr is also on the Shia list (Haydari Madrasah), first at age 5 and again at age 7. It is not drafted as a shared topic because its first age on that list is below 6. Sunni lists differ on the age: the Ta'limi Board has it at grade 4, the Islamic Center of Maryland at grade 5.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland"
+      ]
+    },
+    {
+      "id": "bt_QukLE7Mu5z",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah at-Tin from memory",
+      "description": "The child says Surah at-Tin aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah at-Tin from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 10,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 10
+        },
+        "shia": {
+          "start": 6,
+          "end": 7
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland",
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_hExkZrd0oq",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah ad-Duha from memory",
+      "description": "The child says Surah ad-Duha aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah ad-Duha from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 12
+        },
+        "shia": {
+          "start": 8,
+          "end": 9
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_634dqaZ-2d",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites the first part of Surah Ya-Sin from memory",
+      "description": "The child says the first part of Surah Ya-Sin aloud from memory, from the first verse to verse 32.",
+      "evidence": [
+        "Recites the first part of the surah without looking at the text",
+        "Goes from the first verse to verse 32 without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite the first part of Surah Ya-Sin, up to verse 32, from memory, with the book closed. Did they reach verse 32 without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_WFzaBsMk5Z",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites the next part of Surah Ya-Sin from memory",
+      "description": "The child says the next part of Surah Ya-Sin aloud from memory, continuing on from the first part up to verse 83.",
+      "evidence": [
+        "Recites the next part of the surah without looking at the text",
+        "Carries on from the end of the first part up to verse 83 without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah Ya-Sin from memory, from the end of the first part to verse 83, with the book closed. Did they reach verse 83 without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_MIdSlTSplw",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Mulk from memory",
+      "description": "The child says Surah al-Mulk aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Mulk from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_5IfHszsK3X",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah ash-Shams from memory",
+      "description": "The child says Surah ash-Shams aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah ash-Shams from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Haydari Madrasah has this surah at class 6, age 9 (printed age). Sunni weekend programmes that list it place it earlier: Al-Furqan puts it at level 2 and MECCA at 2nd grade, about age 7 (ages worked out from grades). Not drafted as a shared topic because the ages are too far apart.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_MxYdcMLnlI",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah at-Tariq from memory",
+      "description": "The child says Surah at-Tariq aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah at-Tariq from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Haydari Madrasah has this surah at class 7, age 10 (printed age). Sunni weekend programmes that list it place it earlier: MECCA puts it at 3rd grade, about age 8 (ages worked out from grades). Not drafted as a shared topic because the ages are too far apart.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_r8apr8U4eB",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-A'la from memory",
+      "description": "The child says Surah al-A'la aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-A'la from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Haydari Madrasah has this surah at class 7, age 10 (printed age). Sunni weekend programmes that list it place it earlier: MECCA puts it at 3rd grade, and Al-Furqan at level 3, about age 8 (ages worked out from grades). Not drafted as a shared topic because the ages are too far apart.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_T11Op8VHu-",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Infitar from memory",
+      "description": "The child says Surah al-Infitar aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Infitar from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Haydari Madrasah has this surah at class 7, age 10 (printed age). Sunni weekend programmes that list it place it earlier: MECCA puts it at 4th grade, about age 9 (ages worked out from grades). Not drafted as a shared topic because the ages are too far apart.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_MQA2U-L1sG",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Layl from memory",
+      "description": "The child says Surah al-Layl aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Layl from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Haydari Madrasah has this surah in class 8 or 9; the ages 11 and 12 are worked out from the one-year step between classes, not printed. Sunni weekend programmes that list it place it earlier: Al-Furqan puts it at level 2 and MECCA at 2nd grade, about age 7 (ages worked out from grades). Not drafted as a shared topic because the ages are too far apart.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_hOr7nsdJ84",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Bayyinah from memory",
+      "description": "The child says Surah al-Bayyinah aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Bayyinah from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Haydari Madrasah has this surah in class 8 or 9; the ages 11 and 12 are worked out from the one-year step between classes, not printed. Sunni weekend programmes that list it place it earlier: the Islamic Center of Maryland puts it at grade 4, MECCA at 1st grade and Al-Furqan at level 2 (ages worked out from grades). Not drafted as a shared topic because the ages are too far apart.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_crGWEt_PB2",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-'Alaq from memory",
+      "description": "The child says Surah al-'Alaq aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-'Alaq from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Haydari Madrasah has this surah in class 8 or 9; the ages 11 and 12 are worked out from the one-year step between classes, not printed. Sunni weekend programmes that list it place it earlier: MECCA puts it at 1st grade and Al-Furqan at level 2, about ages 6 to 7 (ages worked out from grades). Not drafted as a shared topic because the ages are too far apart.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_z7bbGvw6IK",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Ghashiyah from memory",
+      "description": "The child says Surah al-Ghashiyah aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Ghashiyah from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Haydari Madrasah has this surah in class 8 or 9; the ages 11 and 12 are worked out from the one-year step between classes, not printed. Sunni weekend programmes that list it place it earlier: Al-Furqan puts it at level 2 and MECCA at 3rd grade (ages worked out from grades). Not drafted as a shared topic because the ages are too far apart.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_pRTleXK1HM",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Buruj from memory",
+      "description": "The child says Surah al-Buruj aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Buruj from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Haydari Madrasah has this surah in class 8 or 9; the ages 11 and 12 are worked out from the one-year step between classes, not printed. Sunni weekend programmes that list it place it earlier: MECCA puts it at 3rd grade, about age 8 (ages worked out from grades). Not drafted as a shared topic because the ages are too far apart.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_Fhrim0t8F0",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Balad from memory",
+      "description": "The child says Surah al-Balad aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Balad from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Haydari Madrasah has this surah in class 8 or 9; the ages 11 and 12 are worked out from the one-year step between classes, not printed. Sunni weekend programmes that list it place it earlier: Al-Furqan puts it at level 2 and MECCA at 2nd grade, about age 7 (ages worked out from grades). Not drafted as a shared topic because the ages are too far apart.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_BLclYoatxc",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Understanding chosen verses",
+      "name": "Says what Surah al-Ikhlas means",
+      "description": "The child says what Surah al-Ikhlas means, using the translation they were taught.",
+      "evidence": [
+        "Says the meaning of the surah in their own words",
+        "Gives the meaning from the translation they learned",
+        "Tells what the surah is about when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say what Surah al-Ikhlas means, in their own words. Can they give the meaning, not just the sounds?",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 9
+        },
+        "shia": {
+          "start": 6,
+          "end": 7
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "wf-taleem-guidelines-2026",
+        "wf-tarbiyah"
+      ]
+    },
+    {
+      "id": "bt_fxkFTQX6Xt",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Understanding chosen verses",
+      "name": "Says what other short surahs they know mean",
+      "description": "The child says in simple words what a short surah they know, other than al-Ikhlas, means.",
+      "evidence": [
+        "Says in simple words what the surah means",
+        "Gives a brief explanation of it",
+        "Does the same for each short surah they study this year"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite a short surah they have learned and then say what it means. Can they explain it briefly in their own words?",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "indonesia-pai-2022"
+      ]
+    },
+    {
+      "id": "bt_AG7GN9eJvJ",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Understanding chosen verses",
+      "name": "Tells what Surah al-'Asr means and how to act on it",
+      "description": "The child tells what Surah al-'Asr means and says how they can act on it.",
+      "evidence": [
+        "Tells what the surah means",
+        "Says one way to act on it in daily life",
+        "Recites the surah and gives its meaning"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-'Asr, say what it means, and say one way to act on it. Do they give both the meaning and the action?",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "malaysia-kssr-pendidikan-islam-y5-y6",
+        "icm-weekend-school-maryland"
+      ]
+    },
+    {
+      "id": "bt_cc5dPBywcv",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Understanding chosen verses",
+      "name": "Reads verses of a surah with their meanings",
+      "description": "The child reads a few verses of a surah the class is studying, and says what each one means.",
+      "evidence": [
+        "Says which surah they are reading from",
+        "Reads a few verses from the surah the class is studying",
+        "Says the meaning of each verse they read"
+      ],
+      "assessmentPrompt": "Open the surah {{name}} is studying and ask them to read a few verses and say what each one means. Can they do both? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland"
+      ]
+    }
+  ]
+}

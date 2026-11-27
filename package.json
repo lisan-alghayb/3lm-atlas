@@ -1,0 +1,24 @@
+{
+  "name": "3lm-atlas",
+  "version": "0.1.0",
+  "description": "3lm Atlas: an Islamic learning map for ages 6 to 12, with a shared base and one graph for each tradition.",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://bearwitness.fyi",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test scripts/*.test.mjs",
+    "publish:build": "node scripts/publish.mjs build",
+    "publish:check": "node scripts/publish.mjs check",
+    "publish:educator": "node scripts/export-educator.mjs",
+    "release:check": "node scripts/publish.mjs release-check",
+    "release:bundle": "node scripts/export-release-bundle.mjs",
+    "review:audit": "node scripts/audit-slice.mjs",
+    "review:export": "node scripts/review-export.mjs",
+    "review:apply": "node scripts/review-apply.mjs",
+    "merge:drafts": "node scripts/merge-drafts.mjs",
+    "check:arabic": "node scripts/check-arabic.mjs",
+    "new-id": "node scripts/new-id.mjs"
+  }
+}

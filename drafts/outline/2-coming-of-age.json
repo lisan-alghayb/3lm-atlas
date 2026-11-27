@@ -1,0 +1,122 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Worship and Rulings, strand Coming of age. Held back as sensitive until the owner said to draft it. Not reviewed, not published. Human reviewers of each tradition must accept or reject every item. Drawn only from docs/syllabus-notes; ages are mostly inferred from grades and marked in the trace.",
+  "subject": "Worship and Rulings",
+  "statements": [
+    {
+      "id": "bo_KpOgcXq2Mh",
+      "subject": "Worship and Rulings",
+      "domain": "Coming of age",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": null,
+      "notTaught": true,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes show nothing on coming of age before 10 to 12 (An Nasihah chart columns C1 and C2; Safar books 1 and 2); the Shia notes name it from 8 to 9.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_Ywnd7aYJdr",
+      "subject": "Worship and Rulings",
+      "domain": "Coming of age",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "By the end of ages 8 to 9, a child has lessons that name the duties of adulthood.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "indonesia-pai-2022"
+      ],
+      "claims": [],
+      "difference": "Only the Indonesian curriculum notes name adulthood duties at about 8 to 10, by heading only, with the age inferred from grades. An Nasihah and Safar begin maturity at 10 to 12. The Shia notes teach bulugh and when duties begin from 8 to 9.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_vcGe4j206F",
+      "subject": "Worship and Rulings",
+      "domain": "Coming of age",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "By the end of ages 10 to 12, a child has lessons on coming of age (maturity), in separate books for boys and for girls, along with personal hygiene; girls also have lessons on the monthly period (hayd) and the rulings that go with it.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "safar-learn-about-islam",
+        "talimi-board-kzn"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes carry lesson titles only here (An Nasihah C6 at 11 to 12; Safar book 6; Ta'limi Board adolescent-matters books in grades 6 and 7, contents unread). The Shia notes teach the same subject two years earlier and give outcomes.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_mH-P58F-g_",
+      "subject": "Worship and Rulings",
+      "domain": "Coming of age",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": null,
+      "notTaught": true,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026"
+      ],
+      "claims": [],
+      "difference": "The Shia notes show no lesson on coming of age at 6 to 7; it first appears at 7 to 8 (SIM Class 4) and 8 to 9 (SIM Class 5, Tarbiyah band C).",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_zrTDGf8kAo",
+      "subject": "Worship and Rulings",
+      "domain": "Coming of age",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "By the end of ages 8 to 9, a child can say what coming of age (bulugh) is and that required acts of worship, such as the daily prayers and fasting, begin with it, and knows that the class book gives one age for boys and another for girls.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "claims": [],
+      "difference": "The Shia notes teach this from 8 to 9 (SIM Class 5; Tarbiyah band C lesson on bulugh, age inferred). The Sunni notes name maturity only from 10 to 12.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_ia0Q35BM7H",
+      "subject": "Worship and Rulings",
+      "domain": "Coming of age",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "By the end of ages 10 to 12, a child has lessons on coming of age (bulugh), with separate lessons for boys and for girls; girls also learn about the monthly period (haydh) and the three types of istihadha, as their lessons teach them.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "claims": [],
+      "difference": "The Shia notes give outcomes for girls at 11 to 12 (Ta'leem) and lesson titles on bulugh for boys and girls at 11 to 12 (Tarbiyah, SIM Class 8). Boys' janabah rules appear only at 12 to 13 and are left out. The Sunni notes carry titles only, at 11 to 12 or later.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

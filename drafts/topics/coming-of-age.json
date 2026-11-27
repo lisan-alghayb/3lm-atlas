@@ -1,0 +1,65 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: strand Coming of age. Not reviewed, not published. Human reviewers must accept or reject every item.",
+  "topics": [
+    {
+      "id": "bt_5JuRZtuNY3",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Coming of age",
+      "name": "Says what coming of age is and what begins with it",
+      "description": "The child can say what coming of age (bulugh) means and which duties of worship begin with it, as their lessons teach it.",
+      "evidence": [
+        "Names coming of age as bulugh",
+        "Says that required acts of worship, such as the five daily prayers and fasting, begin when a person comes of age",
+        "Says that the class book gives different ages for boys and for girls",
+        "Says that a child is encouraged to practise before then, for example by fasting as much as they can"
+      ],
+      "assessmentPrompt": "Ask {{name}}: What does it mean to come of age, and what becomes required then? Listen for the answer in their class book, including its ages for boys and for girls.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes name maturity only from 10 to 12 and give no outcomes; the Indonesian curriculum names adulthood duties by heading only.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_5jbcdzvQZk",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Coming of age",
+      "name": "Explains what the lessons teach about haydh and istihadha",
+      "description": "The girl can say what her lessons teach about the monthly period (haydh): what is and is not allowed during it and how its days are counted. She can also name the three types of istihadha.",
+      "evidence": [
+        "Says what a woman can and cannot do during haydh",
+        "Says how the days of the period are counted",
+        "Names the three types of istihadha"
+      ],
+      "assessmentPrompt": "Ask {{name}} to explain, with her class book open, what the lessons say about haydh and about the three types of istihadha. Someone who knows the class book should check the answers against it.",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes give these as outcomes for girls at 11 to 12 (Ta'leem D year 2). The Sunni notes name hayd, nifas and istihadah for girls at 11 to 12 by title only, so no Sunni topic is drafted.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-taleem-guidelines-2026",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

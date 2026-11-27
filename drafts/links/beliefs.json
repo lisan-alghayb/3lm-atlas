@@ -1,0 +1,15 @@
+{
+  "_note": "Draft links for Beliefs. Not reviewed, not published.",
+  "dependencies": [
+    {
+      "id": "bl_47uQSl90T-",
+      "topicId": "bt_BvS_Xd6ZA_",
+      "prerequisiteId": "bt_eU7rbD_YNK",
+      "graph": "shia",
+      "strength": "hard",
+      "reason": "A child cannot say what believers do while Imam al-Mahdi (as) is in ghaybah before they know that he is in ghaybah.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

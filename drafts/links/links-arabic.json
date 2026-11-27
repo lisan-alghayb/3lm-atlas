@@ -1,0 +1,225 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-22: links for the Arabic subject (all six strands). Not reviewed, not published. Human reviewers must accept or reject every item.",
+  "dependencies": [
+    {
+      "id": "bl_OV2L2tW9VK",
+      "topicId": "bt_nyRopkaqaU",
+      "prerequisiteId": "bt_xqIiHYj3g8",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can say who does what, and to what, has a sentence ready to write down.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_ZxDG4Z92Bc",
+      "topicId": "bt_xHxQ7PSEc9",
+      "prerequisiteId": "bt_3GiY_CbE6V",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can join two ideas in one sentence can write a few sentences that follow on from one another.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_rwoewE4Srg",
+      "topicId": "bt_MhpJYVPCfC",
+      "prerequisiteId": "bt_xHxQ7PSEc9",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who already writes a few sentences has something of their own to apply spelling and punctuation rules to.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_UFrVWl8W7x",
+      "topicId": "bt_VTl-ACWO48",
+      "prerequisiteId": "bt_k0wqf_KqMf",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can answer questions about a short text is nearer to telling in their own words what it is about.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_jAd2jfMU0a",
+      "topicId": "bt_5z8XZ2_nR4",
+      "prerequisiteId": "bt_55s2ljQqGe",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot greet someone in Arabic before they know the greeting and how to answer it.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_F0n-Ygpnui",
+      "topicId": "bt_ZJLlhvvUYc",
+      "prerequisiteId": "bt_WG1qdE6Eq8",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the words for things around them has something to ask about and to answer about.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_-GCWd7Zw7j",
+      "topicId": "bt_-OKI8nGWfL",
+      "prerequisiteId": "bt_55s2ljQqGe",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can give and answer a greeting can play a part in a short greeting between two people.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_khPRIma0b9",
+      "topicId": "bt_-OKI8nGWfL",
+      "prerequisiteId": "bt_ZJLlhvvUYc",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can ask and answer a question can keep up their part in a short made-up conversation.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_HOD2exXaG6",
+      "topicId": "bt_QR7fNF2emH",
+      "prerequisiteId": "bt_ZJLlhvvUYc",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot hold a back-and-forth talk in Arabic before they can ask a simple question and answer one.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_Bgc3aqDii4",
+      "topicId": "bt_QR7fNF2emH",
+      "prerequisiteId": "bt_FWwCFwinMf",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the words for the family has something to say when the talk is about family.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_r-8QZ8qn0C",
+      "topicId": "bt_QR7fNF2emH",
+      "prerequisiteId": "bt_-q4PfESF0B",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the words for foods has something to say when the talk is about food.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_hzcH-HzeWJ",
+      "topicId": "bt_QYEaplWNV6",
+      "prerequisiteId": "bt_QR7fNF2emH",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can hold a short talk with a classmate is ready to speak in a wider discussion.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_6WBt2se_br",
+      "topicId": "bt_QYEaplWNV6",
+      "prerequisiteId": "bt_3GiY_CbE6V",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can join ideas with \"because\" can give a reason for what they think in connected sentences.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_fztDpdszuj",
+      "topicId": "bt_ZyuQLpW3nC",
+      "prerequisiteId": "bt_n908S-R-Ez",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot describe a piece of clothing with a colour before they know the Arabic words for colours.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_qaxOfhhwBk",
+      "topicId": "bt_3GiY_CbE6V",
+      "prerequisiteId": "bt_xqIiHYj3g8",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can make one whole sentence is ready to join two ideas into one longer sentence.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_2ou4uVRNFf",
+      "topicId": "bt_YcvoYoF351",
+      "prerequisiteId": "bt_xqIiHYj3g8",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can make a simple sentence is ready to use pronouns, such as the word for \"I\", in simple sentences.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_s9zYoArKOm",
+      "topicId": "bt_0KHy0pZysD",
+      "prerequisiteId": "bt_YcvoYoF351",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who uses pronouns such as \"I\" in sentences can more easily say that a thing belongs to someone.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_NvAXfTh0bR",
+      "topicId": "bt_5AC2nJlA2z",
+      "prerequisiteId": "bt_WG1qdE6Eq8",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the names of everyday objects has things to point to and name.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_JXqe8bna2u",
+      "topicId": "bt_pHkeP-Y8fX",
+      "prerequisiteId": "bt_xqIiHYj3g8",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can make a simple sentence has a sentence to which a small word such as a preposition can be added.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_EjuDhPxNhH",
+      "topicId": "bt_Cec6SGUCGo",
+      "prerequisiteId": "bt_xqIiHYj3g8",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can put an action into a sentence is ready to change the action word for past and present.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_PDWuwNfjZd",
+      "topicId": "bt_-1PG2kpw5B",
+      "prerequisiteId": "bt_Cec6SGUCGo",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can use action words in the past and the present can add a word that says when or where it happens.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_WWJaMtfeE7",
+      "topicId": "bt_-1PG2kpw5B",
+      "prerequisiteId": "bt_i_e9CS-G2G",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the Arabic words for days and parts of the day already has words that say when.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please credit it as 3lm Atlas (https://bearwitness.fyi), and say which version you used."
+type: dataset
+title: "3lm Atlas: an Islamic learning map for ages 6 to 12"
+authors:
+  - name: "3lm Atlas maintainers"
+license: CC-BY-NC-SA-4.0
+url: "https://bearwitness.fyi"
+version: 0.1.0

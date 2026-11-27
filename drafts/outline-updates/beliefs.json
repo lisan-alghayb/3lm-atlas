@@ -1,0 +1,194 @@
+{
+  "_note": "Historical curation updates already merged into data/; archived so future merges do not replay stale overwrites.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bo_8HuXp-XVJQ",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "talimi-board-kzn"
+        ]
+      },
+      "why": "Talimi Aqaaid grade 2 (about 6 to 7, inferred) has a lesson on the four main angels, so the statement no longer rests on one syllabus. Decree is not in Talimi until grade 4, so only the angels part gains a second source. Source: talimi-board-kzn-textbooks.md, Beliefs, Prophets and revelation, G2."
+    },
+    {
+      "id": "bo_jy4clTsrqb",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "talimi-board-kzn",
+          "icm-weekend-school-maryland"
+        ],
+        "difference": "The Sunni notes name tawhid and shirk together at 10 to 12 (Safar book 6) and teach shirk from about 8 to 9 beside kufr (Talimi grade 3, ICM grade 3). The Shia notes name one lesson on tawhid and shirk at age 10 to 11 (SIM Class 7, lesson 7.1) and give no detail of what it teaches."
+      },
+      "why": "The old difference line said the Shia notes do not show the pairing here; SIM Class 7 does name a lesson on tawhid and shirk (sim-stanmore-2017-teachers-notes.md, Beliefs, God and His oneness). Talimi (G3 shirk, kufr) and ICM (Gr 3 shirk, kufr; Gr 7/8 review) add Sunni-side sources. Reviewers should say whether this stays Sunni-only or becomes shared."
+    },
+    {
+      "id": "bo_9YbYgm7d2C",
+      "set": {
+        "summary": "A child can speak about divine guidance, where it comes from and how it goes with divine justice, and about the guidance and grace of Allah, as the lessons teach them.",
+        "difference": "The Shia notes add the sources of divine guidance and its link to divine justice (Tarbiyah 2D01, age 10) and the guidance and grace (lutf) of Allah (2E01, age 12). The Sunni notes name no such link."
+      },
+      "why": "The old statement pairs prophets with sin. The notes list 2D02 'We must keep away from sins' as a lesson on sins and 2D04 'The prophets and divine messages' as a separate lesson, so the pairing goes. Prophets and divine messages are already in the shared 10 to 12 statement. Grace stays: 2E01 'Guidance and grace (lutf) of Allah' is taught at age 12. Source: wf-tarbiyah-lessons.md, Beliefs, Prophets and revelation, ages 10 and 12. (Checker: the drafter's version dropped grace; 2E01 shows it is taught at 12.)"
+    },
+    {
+      "id": "bo_Rq5dW36AT7",
+      "set": {
+        "summary": "By the end of ages 6 to 7, a child can name the roots of religion and the branches of the faith, can say that Allah chooses the Imams, can name the Imams one by one with a virtue for each, and meets Imam al-Mahdi (as), as taught.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "wf-taleem-guidelines-2026",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "Widens the statement to the roots and branches of the faith (Ta'leem band B year 1, 6B02; SIM Class 3 lessons 3 to 6) and to the Imams being chosen by Allah (SIM Class 3). Takes out the wording that names the tradition. The old text also had the child meeting the twelfth Imam in occultation; at 6 to 7 the Tarbiyah lessons are his birth and mission (5B01 to 5B06), and ghaybah is taught from age 8 (5C). Naming the Imams and their virtues (4B02 to 4B08, Ta'leem B year 2) may belong to the History strand 'Later history'; reviewers should decide where it sits."
+    },
+    {
+      "id": "bo_HmpcoEQO4f",
+      "set": {
+        "summary": "By the end of ages 8 to 9, a child can say what Imamah is, as the lessons at this age teach it, and can say that Imam al-Mahdi (as) is in ghaybah."
+      },
+      "why": "Takes out the wording that names the tradition and 'as it is first taught' (Imamah is taught from age 4 to 5, 4A01). At 8 to 9 the notes show 4C01 'Imamah' and 5C01 to 5C11 on ghaybah. Source: wf-tarbiyah-lessons.md, Taught here but fitting none, Imam of the time."
+    },
+    {
+      "id": "bo_W0RB24SGs4",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "SIM names divine justice (Class 6, 6.1, age 9 to 10, overlaps age 10) and intercession (Class 7, 7.3, age 10 to 11). Source: sim-stanmore-2017-teachers-notes.md, Beliefs, What each tradition adds."
+    },
+    {
+      "id": "bo_A21qAiCvnI",
+      "set": {
+        "summary": "A child can speak of the gathering, the Sirat and the soul, as taught.",
+        "difference": "The Shia notes add the gathering, the Sirat and the soul (Tarbiyah 8D05, 8D06, 8E02). The Sunni notes name the bridge and the weighing of deeds (Talimi grade 4) and the notes do not say whether the bridge and the Sirat are the same teaching."
+      },
+      "why": "Questioning in the grave and barzakh are also named by Talimi (grades 4 and 6), so they are no longer Shia-only; they move to the shared statement (see bo_CMBkWcN27S and the barzakh topic). The old difference line said the Sunni notes do not name them."
+    },
+    {
+      "id": "bo_CMBkWcN27S",
+      "set": {
+        "summary": "By the end of ages 10 to 12, a child can speak about death, questioning in the grave, barzakh, the Day of Judgement, Paradise and Hell, as their lessons teach them.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "talimi-board-kzn",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "Barzakh is taught on both sides at this age: Talimi grades 4 and 6, Tarbiyah 8D04 (age 10) and 8E06 (age 12), SIM Class 8 lesson 8.4. SIM also has the experience of death (7.5, age 10 to 11). Source: talimi-board-kzn-textbooks.md, The Hereafter; sim-stanmore-2017-teachers-notes.md, The Hereafter. Questioning in the grave is added (checker) because the update to bo_A21qAiCvnI takes it out of the Shia-only statement and both sides name it: Talimi grades 4 and 6, Tarbiyah 8D03 (age 10)."
+    },
+    {
+      "id": "bo_GeynkU00UT",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "an-nasihah-syllabus-chart"
+        ]
+      },
+      "why": "An Nasihah C3 (guide age 8 to 9) lists Qiyamah, minor signs and a list of the major signs. Source: an-nasihah-syllabus-chart.md, Beliefs, The Hereafter."
+    },
+    {
+      "id": "bo_pxmfSaXNLV",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "talimi-board-kzn",
+          "an-nasihah-syllabus-chart",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "Talimi grade 6 (belief two angels, belief three divine books, belief four the prophets), An Nasihah C5 to C6 (beliefs with regard to the Prophets), and ICM grade 6 (Allah's books; prophets and messengers: definitions, mission, qualities, duty) teach this at 10 to 12 (ICM grade 6 is 11 to 12). Sources: talimi-board-kzn-textbooks.md; an-nasihah-syllabus-chart.md; icm-weekend-school-maryland.md."
+    },
+    {
+      "id": "bo_C1Dkmf_aW9",
+      "set": {
+        "drawnFrom": [
+          "canada-school-grade-1-8",
+          "indonesia-pai-2022",
+          "talimi-board-kzn",
+          "an-nasihah-syllabus-chart",
+          "malaysia-kssr-pendidikan-islam-y5-y6",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "Decree is also taught in Talimi (grade 4 two lessons, grade 6), An Nasihah (C5 introduction to taqdir, C7), Malaysia Year 6 (qada' and qadar) and ICM grade 7 (qadr: its components, human will, fruits). Talimi shows it from grade 4, about ages 8 to 9, earlier than this statement's band. Pakistan is dropped (checker): only Pakistan was cited before, but its notes say decree was 'not found in grades 1 to 5'; reviewers may drop it from this list."
+    },
+    {
+      "id": "bo_nP9W8aQm8c",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "an-nasihah-syllabus-chart"
+        ]
+      },
+      "why": "An Nasihah C5 (guide age 10 to 11) lists Jannah with its description, seeing Allah, and the actions that lead to it. Source: an-nasihah-syllabus-chart.md, Beliefs, The Hereafter."
+    },
+    {
+      "id": "bo_aLmAIXtVbC",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "kenya-kicd-ire",
+          "indonesia-pai-2022",
+          "talimi-board-kzn",
+          "weekend-learning-publishers"
+        ]
+      },
+      "why": "Talimi lists the Shahaadah among the five kalimahs taught first (Duas page, G1; Aqaaid G1 and G3), and Weekend Learning has a Shahadah lesson in Levels 1 to 3 (L1 lesson 7, L2 lesson 7, L3 lesson 8). Pakistan is not added: it has the kalimah tayyibah, which the notes do not equate with the testimony of faith. Sources: talimi-board-kzn-textbooks.md; weekend-learning-publishers.md."
+    },
+    {
+      "id": "bo_LmlHjIIDB5",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "kenya-kicd-ire",
+          "talimi-board-kzn",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "Talimi grade 4 (death, journey after death, life after death) and SIM Class 5 lesson 5.4 on Qiyamah (age 8 to 9) teach this on both sides. Sources: talimi-board-kzn-textbooks.md; sim-stanmore-2017-teachers-notes.md, The Hereafter."
+    },
+    {
+      "id": "bo_pMgDacL1mJ",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "indonesia-pai-2022",
+          "wf-tarbiyah",
+          "talimi-board-kzn",
+          "malaysia-kssr-pendidikan-islam-y5-y6"
+        ]
+      },
+      "why": "Talimi grade 6 (Allah's attributes; names of Allah) and Malaysia Year 5 (3.3 names of God, al-Malik and al-Hasib, with their meaning and effect on faith, about age 11) teach this at 10 to 12. Sources: talimi-board-kzn-textbooks.md; malaysia-kssr-pendidikan-islam-y5-y6.md."
+    },
+    {
+      "id": "bo_cQjSZTWkFd",
+      "set": {
+        "difference": "The Sunni notes add a steady run of names of God, book by book; the Shia notes name one name at this age (al-Hadi, Tarbiyah 2C01) and carry a names-of-Allah box in each text-book lesson (bands C to F)."
+      },
+      "why": "The old difference line said the Shia notes show no named names at this age; 2C01 'Allah is al-Hadi' (age 8) and the 'Al-Asma al-Husna' box in every text-book lesson are in the notes. Source: wf-tarbiyah-lessons.md, How a lesson is built; Beliefs, Prophets and revelation, age 8."
+    },
+    {
+      "id": "bo_ZJMqjtLTLD",
+      "set": {
+        "summary": "A child can name the articles of faith, as the first textbooks list them.",
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "an-nasihah-syllabus-chart"
+        ],
+        "difference": "The Sunni notes teach a list of articles of faith at this age (six in Safar). The Shia notes teach the roots of religion and the branches of the faith instead."
+      },
+      "why": "The list differs by syllabus: six (Safar books 1 and 2), five basic beliefs (Pakistan grades 3 to 5), seven numbered beliefs (Talimi grade 6). 'The six' is only Safar's count. An Nasihah C1 (6 to 7) also has 'articles of faith'. The draft topic for this sits in the strand 'Distinctive creed and pillars' (see trace, structure); reviewers should decide which strand holds the statement."
+    }
+  ]
+}

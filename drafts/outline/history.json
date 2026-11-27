@@ -1,0 +1,488 @@
+{
+  "_note": "Draft outline statements for History. Not reviewed. Not published.",
+  "subject": "History",
+  "statements": [
+    {
+      "id": "bo_5waWgL-I_d",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can retell, as they are taught, the stories of Prophet Adam, Prophet Nuh, Prophet Ibrahim, Prophet Musa, Prophet Isa, Prophet Yunus and Prophet Salih.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "iqra-weekend-catalogue",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_3phHRimIbD",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "A child also meets, as taught, the time before Prophet Adam, a longer telling of Prophet Nuh, and a story of a boy and a king.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": "Adds the time before Prophet Adam, a fuller Prophet Nuh, and a boy and a king to the base list.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_KkmyJwQuWM",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "A child also learns, as taught, about Hawwa, about Iblis, about Maryam, and about Prophet Ibrahim and the Ka'bah.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds Hawwa, Iblis, Maryam, and Prophet Ibrahim with the Ka'bah to the base list.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_mBaQIxm8LK",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child can retell, as taught, the story of Prophet Ibrahim and the stories of Prophet Hud, Prophet Salih and Prophet Shu'ayb. They also meet the first two sons of Prophet Adam, the sleepers in the cave and Dhul Qarnayn.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8",
+        "iqra-weekend-catalogue"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_1m9eLXhiEf",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child can retell, as taught, the story of Prophet Ibrahim and his dream, the Eid of sacrifice (Eid al-Adha), and how Prophet Ibrahim and Prophet Isma'il built the Ka'bah.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_pN-ymmCwCh",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can retell, as they are taught, the stories of Prophet Musa, Prophet Isa, Prophet Zakariyya and Prophet Yahya.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "canada-school-grade-1-8",
+        "iqra-weekend-catalogue"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_FVCaD2ARI-",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "A child also learns, as taught, the stories of Prophet Ayyub, Prophet Dawud (with Jalut), Prophet Sulayman, Prophet Ishaq, Prophet Ya'qub and Prophet Yusuf.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8",
+        "iqra-weekend-catalogue",
+        "kenya-kicd-ire"
+      ],
+      "claims": [],
+      "difference": "Adds further prophets, such as Prophet Ayyub, Prophet Dawud and Prophet Sulayman, to the base list.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_wl2ec3wL91",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "A child also studies prophets as leaders and role models, and learns, as taught, about Prophet Musa and Banu Isra'il, Prophet Musa and Khidr, and Maryam.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds prophets as leaders and role models, Prophet Musa with Khidr, and Maryam to the base list.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_FEviar78N6",
+      "subject": "History",
+      "domain": "Seerah",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can tell, as taught, the story of the birth and early life of Prophet Muhammad ﷺ.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8",
+        "iqra-weekend-catalogue",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_zxyzW-p3VW",
+      "subject": "History",
+      "domain": "Seerah",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "A child also follows, as taught, a longer run of the life of Prophet Muhammad ﷺ, from his grandfather up to the Hijrah and Madinah.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "iqra-weekend-catalogue"
+      ],
+      "claims": [],
+      "difference": "Adds a longer telling of his life, from his grandfather to the Hijrah and Madinah.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_oPiew-Y7hZ",
+      "subject": "History",
+      "domain": "Seerah",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "A child also learns, as taught, about Khadija and Abu Talib in the life of Prophet Muhammad ﷺ, the first call, and the early companions.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds Khadija, Abu Talib, the first call and the early companions.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_7INrF8aTso",
+      "subject": "History",
+      "domain": "Seerah",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can talk, as taught, about the hardships of the first Muslims in Makkah.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_dQGLgRNYPW",
+      "subject": "History",
+      "domain": "Seerah",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child also learns, as taught, about the public invitation, Abyssinia, the Night Journey, Badr, Uhud, the Trench and Hudaybiyyah.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8"
+      ],
+      "claims": [],
+      "difference": "Adds the public invitation, Abyssinia, the Night Journey, and the battles and treaty named, taught at this age.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_RkM-Z7aey6",
+      "subject": "History",
+      "domain": "Seerah",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child also learns, as taught, about the mercy, the ancestry and the persistence of Prophet Muhammad ﷺ.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds the mercy, ancestry and persistence of Prophet Muhammad ﷺ.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo__5YCC8ih4R",
+      "subject": "History",
+      "domain": "Seerah",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can tell, as taught, the story of the Hijrah to Madinah, and of Uhud and Hudaybiyyah in the life of Prophet Muhammad ﷺ.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "canada-school-grade-1-8",
+        "iqra-weekend-catalogue",
+        "singapore-muis-alive"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_Qs4ptjGBmc",
+      "subject": "History",
+      "domain": "Seerah",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "A child also learns, as taught, about the letter to Heraclius, the conquest of Makkah, Hunayn and Ta'if, and the last days of Prophet Muhammad ﷺ.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8",
+        "iqra-weekend-catalogue"
+      ],
+      "claims": [],
+      "difference": "Adds the letter to Heraclius, the conquest of Makkah, Hunayn, Ta'if and his last days.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_D_YbohCQjJ",
+      "subject": "History",
+      "domain": "Seerah",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "A child also learns, as taught, about intercession, the year of grief, the Night Journey, the Ansar and Muhajirin, Imam Ali (as) as the brother of Prophet Muhammad ﷺ, and the Trench (Khandaq).",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds intercession, the year of grief, the Night Journey, the Ansar and Muhajirin, Imam Ali (as) as his brother and the Trench.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_4rOWUaBOid",
+      "subject": "History",
+      "domain": "Later history",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": null,
+      "notTaught": true,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_4LHlv0mUrl",
+      "subject": "History",
+      "domain": "Later history",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "By the end of ages 6 to 7, a child learns about the Imams one by one, each tied to one virtue as taught, and learns about Sayeda Fatima al-Zahra (as) and the people of the cloak.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_MelyKfr7s6",
+      "subject": "History",
+      "domain": "Later history",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "By the end of ages 8 to 9, a child learns about the Companions, as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_yrrZ9_h-Vh",
+      "subject": "History",
+      "domain": "Later history",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "By the end of ages 8 to 9, a child can explain what Imamah means as taught, name the fifth to the eleventh Imams, and say who the twelfth Imam is, in occultation, as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_LPsrnf_rhw",
+      "subject": "History",
+      "domain": "Later history",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "By the end of ages 10 to 12, a child learns about the four rightly guided caliphs and the Companions, and about the Umayyads and the Abbasids, as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "indonesia-pai-2022",
+        "singapore-muis-alive",
+        "canada-school-grade-1-8",
+        "iqra-weekend-catalogue"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_Sv4Ji5RoBu",
+      "subject": "History",
+      "domain": "Later history",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "By the end of ages 10 to 12, a child learns, as taught, about the first three Imams, Karbala and what followed, Imam Zayn al-Abidin (as), the Umayyads, the Imams' shrines, the peace treaty, Sayeda Zaynab, and the role of the Mahdi.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    }
+  ],
+  "gaps": [
+    {
+      "domain": "Stories of the prophets",
+      "ages": "6 to 7",
+      "graph": "sunni",
+      "problem": "The time before Prophet Adam and the boy and the king are shown only by Safar; one Sunni source."
+    },
+    {
+      "domain": "Stories of the prophets",
+      "ages": "10 to 12",
+      "graph": "shia",
+      "problem": "The Shia notes list named prophet stories only for age 12; for 10 to 11 they say only prophets as leaders and role models."
+    },
+    {
+      "domain": "Later history",
+      "ages": "6 to 7",
+      "graph": "sunni",
+      "problem": "Safar says nothing found for 6 to 7 in its primary books; the other Sunni documents start later, so notTaught rests on one document."
+    },
+    {
+      "domain": "Later history",
+      "ages": "8 to 9",
+      "graph": "sunni",
+      "problem": "Only Safar shows a Companions unit at 8 to 9; one Sunni source."
+    },
+    {
+      "domain": "Seerah",
+      "ages": "8 to 9",
+      "graph": "shia",
+      "problem": "The Shia notes for 8 to 9 name only mercy, ancestry, persistence and early hardships; the Night Journey and Hijrah wait until 10 to 11."
+    },
+    {
+      "domain": "Seerah",
+      "ages": "10 to 12",
+      "graph": "shia",
+      "problem": "The Shia notes do not show Badr or the conquest of Makkah, so the base statement leans on Uhud and Hudaybiyyah only."
+    }
+  ],
+  "proposals": [
+    "Sunni reviewer: which form do you want for Companions' names (plain, or with an honorific)? The draft names them only as a group and writes no individual names.",
+    "Shia reviewer: should Sayeda Zaynab carry (as) in the statement? The notes name her without it, so the draft leaves it off.",
+    "Sunni reviewer: the Sunni documents spread the Seerah over more episodes than the Shia notes do; should they stay in the Sunni statements or move into the base?",
+    "Reviewers: Prophet Salih and Prophet Yunus are in the base at 6 to 7 on the strength of IQRA' (Salih) and Safar (Yunus) against the Shia list. Please confirm."
+  ]
+}

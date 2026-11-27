@@ -1,0 +1,647 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bearwitness.fyi/schema/published.schema.json",
+  "title": "Published file for one tradition",
+  "description": "Self-contained published curriculum graph for one tradition, projected from the shared base and that tradition's overlay.",
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "graph": {
+      "anyOf": [
+        {
+          "const": "base"
+        },
+        {
+          "$ref": "#/$defs/slug"
+        }
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "accepted",
+        "partially-accepted",
+        "draft, not yet reviewed"
+      ]
+    },
+    "acceptedMark": {
+      "type": "object",
+      "required": [
+        "by",
+        "on"
+      ],
+      "properties": {
+        "by": {
+          "type": "string",
+          "minLength": 1
+        },
+        "on": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "additionalProperties": false
+    },
+    "acceptedMap": {
+      "type": "object",
+      "propertyNames": {
+        "$ref": "#/$defs/slug"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/acceptedMark"
+      }
+    },
+    "claimRef": {
+      "anyOf": [
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "ref"
+          ],
+          "properties": {
+            "kind": {
+              "const": "quran"
+            },
+            "ref": {
+              "type": "string",
+              "pattern": "^([1-9]|[1-9][0-9]|10[0-9]|11[0-4]):([1-9][0-9]*)(?:-([1-9][0-9]*))?$"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "work",
+            "number"
+          ],
+          "properties": {
+            "kind": {
+              "const": "hadith"
+            },
+            "work": {
+              "$ref": "#/$defs/slug"
+            },
+            "number": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "claim": {
+      "type": "object",
+      "required": [
+        "text",
+        "source",
+        "grade"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "work",
+            "locator"
+          ],
+          "properties": {
+            "work": {
+              "type": "string",
+              "minLength": 1
+            },
+            "locator": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "grade": {
+          "type": "string",
+          "enum": [
+            "firm",
+            "narrated",
+            "varies",
+            "context"
+          ]
+        },
+        "refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/claimRef"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "required": [
+    "version",
+    "language",
+    "tradition",
+    "hasReviewer",
+    "counts",
+    "notice",
+    "authority",
+    "reference",
+    "retired",
+    "statements",
+    "topics",
+    "dependencies"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-[0-9A-Za-z.-]+)?$"
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[a-z0-9]{2,8})*$"
+    },
+    "dir": {
+      "type": "string",
+      "enum": [
+        "ltr",
+        "rtl"
+      ]
+    },
+    "tradition": {
+      "$ref": "#/$defs/slug"
+    },
+    "traditionLabel": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "hasReviewer": {
+      "type": "boolean"
+    },
+    "counts": {
+      "type": "object",
+      "required": [
+        "accepted",
+        "awaiting",
+        "draft"
+      ],
+      "properties": {
+        "accepted": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "awaiting": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "draft": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "notice": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "authority": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/slug"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "authorityLabel": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reference": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/slug"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "retired": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "retiredIn",
+          "reason",
+          "replacedBy"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^b[tlo]_[A-Za-z0-9_-]{10}$"
+          },
+          "retiredIn": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "replacedBy": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^b[tlo]_[A-Za-z0-9_-]{10}$"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "statements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "subject",
+          "domain",
+          "ageRangeStart",
+          "ageRangeEnd",
+          "graph",
+          "summary",
+          "notTaught",
+          "drawnFrom",
+          "status",
+          "shared"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^bo_[A-Za-z0-9_-]{10}$"
+          },
+          "subject": {
+            "type": "string",
+            "minLength": 1
+          },
+          "domain": {
+            "type": "string",
+            "minLength": 1
+          },
+          "subjectSlug": {
+            "$ref": "#/$defs/slug"
+          },
+          "domainSlug": {
+            "$ref": "#/$defs/slug"
+          },
+          "ageRangeStart": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "ageRangeEnd": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "graph": {
+            "$ref": "#/$defs/graph"
+          },
+          "summary": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "notTaught": {
+            "type": "boolean"
+          },
+          "authority": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/slug"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "drawnFrom": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "claims": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/claim"
+            }
+          },
+          "difference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "replaces": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^bo_[A-Za-z0-9_-]{10}$"
+            }
+          },
+          "status": {
+            "$ref": "#/$defs/status"
+          },
+          "awaitingReviewFrom": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "$ref": "#/$defs/slug"
+            }
+          },
+          "shared": {
+            "type": "boolean"
+          },
+          "untranslated": {
+            "type": "boolean"
+          },
+          "accepted": {
+            "$ref": "#/$defs/acceptedMap"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "type",
+          "subject",
+          "domain",
+          "name",
+          "description",
+          "evidence",
+          "assessmentPrompt",
+          "selfContainedAssessment",
+          "ageRangeStart",
+          "ageRangeEnd",
+          "standards",
+          "graph",
+          "drawnFrom",
+          "status",
+          "shared"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^bt_[A-Za-z0-9_-]{10}$"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "CONCEPTUAL",
+              "PROCEDURAL",
+              "REPRESENTATIONAL",
+              "LANGUAGE",
+              "META"
+            ]
+          },
+          "subject": {
+            "type": "string",
+            "minLength": 1
+          },
+          "domain": {
+            "type": "string",
+            "minLength": 1
+          },
+          "subjectSlug": {
+            "$ref": "#/$defs/slug"
+          },
+          "domainSlug": {
+            "$ref": "#/$defs/slug"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ageRangeStart": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "ageRangeEnd": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "centrality": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 5,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "assessmentPrompt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "selfContainedAssessment": {
+            "type": "boolean"
+          },
+          "applicability": {
+            "type": "string",
+            "enum": [
+              "all",
+              "female",
+              "male"
+            ]
+          },
+          "unlinkedReason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "standards": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*:\\S+$"
+            }
+          },
+          "graph": {
+            "$ref": "#/$defs/graph"
+          },
+          "authority": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/slug"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "drawnFrom": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "claims": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/claim"
+            }
+          },
+          "difference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "replaces": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^bt_[A-Za-z0-9_-]{10}$"
+            }
+          },
+          "status": {
+            "$ref": "#/$defs/status"
+          },
+          "awaitingReviewFrom": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "$ref": "#/$defs/slug"
+            }
+          },
+          "shared": {
+            "type": "boolean"
+          },
+          "untranslated": {
+            "type": "boolean"
+          },
+          "accepted": {
+            "$ref": "#/$defs/acceptedMap"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "topicId",
+          "prerequisiteId",
+          "strength",
+          "reason",
+          "graph",
+          "status",
+          "shared"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^bl_[A-Za-z0-9_-]{10}$"
+          },
+          "topicId": {
+            "type": "string",
+            "pattern": "^bt_[A-Za-z0-9_-]{10}$"
+          },
+          "prerequisiteId": {
+            "type": "string",
+            "pattern": "^bt_[A-Za-z0-9_-]{10}$"
+          },
+          "strength": {
+            "type": "string",
+            "enum": [
+              "hard",
+              "soft"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "graph": {
+            "$ref": "#/$defs/graph"
+          },
+          "status": {
+            "$ref": "#/$defs/status"
+          },
+          "awaitingReviewFrom": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "$ref": "#/$defs/slug"
+            }
+          },
+          "shared": {
+            "type": "boolean"
+          },
+          "untranslated": {
+            "type": "boolean"
+          },
+          "accepted": {
+            "$ref": "#/$defs/acceptedMap"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

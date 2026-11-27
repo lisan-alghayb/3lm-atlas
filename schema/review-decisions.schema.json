@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bearwitness.fyi/schema/review-decisions.schema.json",
+  "title": "Scholar review portal decisions",
+  "description": "Batch of review decisions returned by the review portal for ingestion by review-apply.mjs.",
+  "type": "object",
+  "required": [
+    "decisions"
+  ],
+  "properties": {
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[a-z0-9]{2,8})*$"
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "tradition",
+          "decision",
+          "by",
+          "on",
+          "hash"
+        ],
+        "properties": {
+          "language": {
+            "type": "string",
+            "pattern": "^[a-z]{2,3}(-[a-z0-9]{2,8})*$"
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^b[tlo]_[A-Za-z0-9_-]{10}$"
+          },
+          "kind": {
+            "type": "string",
+            "enum": ["statement", "topic", "link"]
+          },
+          "tradition": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "decision": {
+            "type": "string",
+            "enum": ["accept", "object", "withdraw"]
+          },
+          "checks": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "enum": ["teaching", "placement", "sources", "order"]
+            }
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "by": {
+            "type": "string",
+            "minLength": 1
+          },
+          "on": {
+            "type": "string",
+            "format": "date"
+          },
+          "hash": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

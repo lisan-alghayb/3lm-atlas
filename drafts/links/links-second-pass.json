@@ -1,0 +1,125 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-22: second pass. Links from the checkers' \"missed\" lists and from a sweep of topics with no link. Not reviewed, not published. Human reviewers must accept or reject every item.",
+  "dependencies": [
+    {
+      "id": "bl_jNR8Rcte5R",
+      "topicId": "bt_-cP4_COHEO",
+      "prerequisiteId": "bt_cVzdckIwQh",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who already offers and answers a greeting as a habit can follow the hadith on greeting others, which is about the same thing.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_LLanIFzSqX",
+      "topicId": "bt_MQzgk-FU2u",
+      "prerequisiteId": "bt_lQf5VmnGkj",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who already helps other people at home and school can follow the hadith on helping others.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_tpBZ1-V1A0",
+      "topicId": "bt_BXCoP6Zeri",
+      "prerequisiteId": "bt_k5cjuF0s5A",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who can give examples of telling the truth can follow the hadith on telling the truth and say what it means.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_L2qtrkh-4k",
+      "topicId": "bt__se5C5B9mE",
+      "prerequisiteId": "bt_yfIsJFTFyE",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has learned the echo on qalqalah letters has a rule they can name when they say what tajweed is for.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_EpfFHRHCrQ",
+      "topicId": "bt__se5C5B9mE",
+      "prerequisiteId": "bt_69KSz5_w9t",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has learned the nasal sound (ghunnah) has a rule they can name when they say what tajweed is for.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_T_nGLz-icD",
+      "topicId": "bt_Y5moU3b0Zh",
+      "prerequisiteId": "bt_o99MJD6nEe",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows that Allah sent prophets to people can follow that Prophet Isa was sent to the Children of Israel.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_FJMCSTDzK4",
+      "topicId": "bt_ntFvPgyka3",
+      "prerequisiteId": "bt_o99MJD6nEe",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows that Allah sent prophets to people can follow the part of the story that names Prophet Isma'il as a messenger and prophet.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_QKVT0DUIRp",
+      "topicId": "bt_W9y6tJiYp9",
+      "prerequisiteId": "bt_o99MJD6nEe",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows that Allah sent prophets to people can follow that Prophet Hud was sent to the people of Aad.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_Q9hk4Nf6qY",
+      "topicId": "bt_QlJcUroEUa",
+      "prerequisiteId": "bt_o99MJD6nEe",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows that Allah sent prophets to people can follow that Prophet Salih was sent to Thamud.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_16mmB6vMxu",
+      "topicId": "bt_bNm4o3Q4sM",
+      "prerequisiteId": "bt_o99MJD6nEe",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows that Allah sent prophets to people can follow that Prophet Shu'ayb was sent to Madyan.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_9o4Yi6Il9V",
+      "topicId": "bt_Sgnp2nxQfw",
+      "prerequisiteId": "bt_LugP0MmUET",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who already faces the qiblah before praying knows what the direction of prayer is, and can follow the telling of how it was changed.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_hCP2Ch1JHT",
+      "topicId": "bt_p0kt6CkyBz",
+      "prerequisiteId": "bt_GKKmvYHr91",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the story of Imam Ali (as) knows who he was, and can follow the telling of Ghadir Khumm, where Prophet Muhammad ﷺ spoke of him.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

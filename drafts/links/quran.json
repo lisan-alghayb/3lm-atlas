@@ -1,0 +1,75 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Qur'an and Hadith, unit quran. Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; most ages are inferred from grades, and the trace file says which.",
+  "dependencies": [
+    {
+      "id": "bl_D9vTsi6xaP",
+      "topicId": "bt_bRFJFS8mEK",
+      "prerequisiteId": "bt_Bv1MA6W10f",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot find a surah or a verse in the Qur'an until they know what a surah and a verse are.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_Cu-lh2sxmn",
+      "topicId": "bt_1-FCge8An4",
+      "prerequisiteId": "bt_0zrpaUD86O",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "Letters are taught by name or sound before the places they come from, in the courses that teach both.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_xggtxQB3iu",
+      "topicId": "bt_yfIsJFTFyE",
+      "prerequisiteId": "bt_AQEoc6SxND",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "The echo is taught on letters after the child has met the mark for silence.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_6lC29k1zWn",
+      "topicId": "bt_mXrCJ5OaZ6",
+      "prerequisiteId": "bt_AQEoc6SxND",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "The noon rules apply to a noon that carries the mark for silence, so the mark has to be read first.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_jX0EXdubdC",
+      "topicId": "bt_tl32iaKztE",
+      "prerequisiteId": "bt_mXrCJ5OaZ6",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "The courses that teach both sets of rules teach the noon rules before the meem rules.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_6V8rNt8s5N",
+      "topicId": "bt_W2OXsBDKt5",
+      "prerequisiteId": "bt_TWFNthON19",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "The kinds of stretching are rules for how long to hold a sound, so a child has to be able to hold sounds for different lengths first.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_0elnEA_3jO",
+      "topicId": "bt_WFzaBsMk5Z",
+      "prerequisiteId": "bt_634dqaZ-2d",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "The next part of Surah Ya-Sin continues from where the first part stops.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

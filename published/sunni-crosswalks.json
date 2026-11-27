@@ -1,0 +1,3922 @@
+{
+  "version": "0.1.0",
+  "tradition": "sunni",
+  "notice": "Informational mappings to public textbook catalogues; not endorsed by the respective publishers.",
+  "coverage": {
+    "mappedTopics": 172,
+    "totalNonLanguageTopics": 200,
+    "coveragePercent": 86
+  },
+  "series": [
+    {
+      "referenceSlug": "safar-learn-about-islam",
+      "shortLabel": "Safar: Learn about Islam",
+      "defaultGranularity": "unit",
+      "levels": [
+        "Book 1",
+        "Book 2",
+        "Book 3",
+        "Book 4",
+        "Book 5",
+        "Book 6",
+        "Book 7"
+      ],
+      "coverage": {
+        "mappedTopics": 152,
+        "totalNonLanguageTopics": 200,
+        "coveragePercent": 76
+      },
+      "entries": [
+        {
+          "code": "safar-learn-about-islam:b2-fasting-charity-and-pilgrimage",
+          "level": "Book 2",
+          "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+          "granularity": "unit",
+          "topicIds": [
+            "bt__RVBHpq8xJ"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b6-seerah",
+          "level": "Book 6",
+          "unitOrLesson": "History: Seerah",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_-1KF-rr2fD",
+            "bt_17QLkll2LD",
+            "bt_9slndsxjQW",
+            "bt_ba__HmCpyE",
+            "bt_buqxX2AcSe",
+            "bt_cgKgaFvJgb",
+            "bt_h5WJJncoLM",
+            "bt_HmmdnSvsRb",
+            "bt_I3Du7TLy31",
+            "bt_RyQOrFMEvO",
+            "bt_UpztRYpADC",
+            "bt_WLu4DXp4py",
+            "bt_XhtW2Eqqgg",
+            "bt_yWYtntj0Ct",
+            "bt_zZs5bK7C-c"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-seerah",
+          "level": "Book 4",
+          "unitOrLesson": "History: Seerah",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_-Ssk3bqLm1",
+            "bt_5jdYyWuKfh",
+            "bt_bEoXJhV9d1",
+            "bt_EkWEF7Q9Y_",
+            "bt_faAxKERKf4",
+            "bt_noBhwaxMBE",
+            "bt_okThb_67M-",
+            "bt_P4aetjZI_Y",
+            "bt_rFDvfDauIt",
+            "bt_U7I5grfOJz",
+            "bt_WOYtL5jQkx"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-hadith",
+          "level": "Book 2",
+          "unitOrLesson": "Qur'an and Hadith: Hadith",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_0b6pWJbuhP"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-reading-the-script",
+          "level": "Book 2",
+          "unitOrLesson": "Arabic: Reading the script",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_0we7KSSj07",
+            "bt_0zrpaUD86O",
+            "bt_29KhDJ21ct",
+            "bt_7DBw6EY4ks",
+            "bt_h20lhpmOUT",
+            "bt_JLnLEfn72d",
+            "bt_Klc8UetI7O",
+            "bt_nAUxe-Zh6f",
+            "bt_O6TygPrKCH",
+            "bt_rR-B2L6sNo",
+            "bt_sLIPBbzc2T"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+          "level": "Book 2",
+          "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_13TMpOIdM8",
+            "bt_6z6JYyy1iV",
+            "bt_7Lvayy3Vsa",
+            "bt_BLliYpwpdp",
+            "bt_foaR60YNkJ",
+            "bt_IYvGb5SYEa",
+            "bt_LpRaXBhGlW",
+            "bt_NTVa6CGOx_",
+            "bt_ojxfQvdadv",
+            "bt_t4Igb5kU7p",
+            "bt_Wdaje75B7D",
+            "bt_ZjxUxEhpFe"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b6-fasting-charity-and-pilgrimage",
+          "level": "Book 6",
+          "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_1g7sdsgNlZ"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-duas",
+          "level": "Book 2",
+          "unitOrLesson": "Worship and Rulings: Du'as",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_1rw0S4LNOD",
+            "bt_dhXS4nMiNo",
+            "bt_jA5i7Cg5-v",
+            "bt_LEMv4BsdEB",
+            "bt_LRgU2zRzGJ"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b6-reading-the-script",
+          "level": "Book 6",
+          "unitOrLesson": "Arabic: Reading the script",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_1uJBbIRuxK",
+            "bt_IqmXFtjAES",
+            "bt_K2-wJdlb9v"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-prayer",
+          "level": "Book 2",
+          "unitOrLesson": "Worship and Rulings: Prayer",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_2gnUrF4Kym",
+            "bt_i5NU33x8bq",
+            "bt_MI9wz6TFoe"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+          "level": "Book 4",
+          "unitOrLesson": "History: Stories of the prophets",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_2ibNQQ1ftI",
+            "bt_5klewrFrZO",
+            "bt_bNm4o3Q4sM",
+            "bt_i_0g5o3vj-",
+            "bt_ntFvPgyka3",
+            "bt_u7wXb5RqEf",
+            "bt_W9y6tJiYp9",
+            "bt_zEAZFjzWfp"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b6-purification",
+          "level": "Book 6",
+          "unitOrLesson": "Worship and Rulings: Purification",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_3mrP-_sikB"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-the-hereafter",
+          "level": "Book 2",
+          "unitOrLesson": "Beliefs: The Hereafter",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_4jaoHBC1kA",
+            "bt_goCAvcLZO1",
+            "bt_lFRekCvqkt"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+          "level": "Book 2",
+          "unitOrLesson": "History: Stories of the prophets",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_54wcxTSDio",
+            "bt_CEjWKDjbGT",
+            "bt_k5LMZAQoVw",
+            "bt_Kg55ta6SQ2",
+            "bt_kpYjBoHnMc",
+            "bt_lCGbZAOnZ1",
+            "bt_QlJcUroEUa",
+            "bt_R94AbNCOku",
+            "bt_rBN_cgFMiP",
+            "bt_t2gHzKjOUQ",
+            "bt_u909ssFFns",
+            "bt_Y5moU3b0Zh"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-dealing-with-others",
+          "level": "Book 2",
+          "unitOrLesson": "Character: Dealing with others",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_5mmsUHBJvy",
+            "bt_lQf5VmnGkj",
+            "bt_qa33EbenJg",
+            "bt_QnRnpiwiix"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-dealing-with-others",
+          "level": "Book 4",
+          "unitOrLesson": "Character: Dealing with others",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_5SH99AI8Ju",
+            "bt_D8HT3khqqP",
+            "bt_dYqaQPXZj9",
+            "bt_jNDo9iM0qW",
+            "bt_JTG1ueclZQ",
+            "bt_r7ia3ooq-V"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-reciting",
+          "level": "Book 4",
+          "unitOrLesson": "Qur'an and Hadith: Reciting",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_5Th7z0KuTa"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-distinctive-creed-and-pillars",
+          "level": "Book 2",
+          "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_6072bfIyUD",
+            "bt_Ll_uKyZ48D",
+            "bt_yqTjcsrQ_t"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b6-stories-of-the-prophets",
+          "level": "Book 6",
+          "unitOrLesson": "History: Stories of the prophets",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_60c4pFuryV",
+            "bt_mB17g9Al0x",
+            "bt_mnFm-TEH3S",
+            "bt_pWHvJWHc7f",
+            "bt_qMG83GLslR",
+            "bt_TOhwXhIbST"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b6-classifying-acts-and-following-a-scholar",
+          "level": "Book 6",
+          "unitOrLesson": "Worship and Rulings: Classifying acts and following a scholar",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_7h1ikCv1Si"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-purification",
+          "level": "Book 4",
+          "unitOrLesson": "Worship and Rulings: Purification",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_8kzQ3BJumC"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-manners",
+          "level": "Book 2",
+          "unitOrLesson": "Character: Manners",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_9lX6N5YnCn",
+            "bt_chER89zRdk",
+            "bt_cVzdckIwQh"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b6-understanding-chosen-verses",
+          "level": "Book 6",
+          "unitOrLesson": "Qur'an and Hadith: Understanding chosen verses",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_AG7GN9eJvJ",
+            "bt_cc5dPBywcv"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-reading-the-script",
+          "level": "Book 4",
+          "unitOrLesson": "Arabic: Reading the script",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_AQEoc6SxND",
+            "bt_AVlj74TxzR",
+            "bt_KzZ6QJ0DhU",
+            "bt_RYhEuLAXbo",
+            "bt_TWFNthON19"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-lawful-and-unlawful",
+          "level": "Book 2",
+          "unitOrLesson": "Worship and Rulings: Lawful and unlawful",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_BqSKpyqiI9"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-festivals-and-the-calendar",
+          "level": "Book 2",
+          "unitOrLesson": "Worship and Rulings: Festivals and the calendar",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_cIaRjhvcEP"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b6-duas",
+          "level": "Book 6",
+          "unitOrLesson": "Worship and Rulings: Du'as",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_cRl1DI0fmu",
+            "bt_Q6_it0yl6E"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-following-the-prophets-example",
+          "level": "Book 4",
+          "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_dfpd8lQVhv",
+            "bt_Osjz9PkfJg"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-prophets-and-revelation",
+          "level": "Book 2",
+          "unitOrLesson": "Beliefs: Prophets and revelation",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_FaL918ldcD",
+            "bt_o99MJD6nEe",
+            "bt_yRCqopH4oc"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b6-knowing-and-bettering-oneself",
+          "level": "Book 6",
+          "unitOrLesson": "Character: Knowing and bettering oneself",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_HR8ZCzqjUq",
+            "bt_KDejV6n_oN",
+            "bt_YGm07R6ytN"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b3-seerah",
+          "level": "Book 3",
+          "unitOrLesson": "History: Seerah",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_hsugIKWtrS",
+            "bt_u0s0d_l494"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-god-and-his-oneness",
+          "level": "Book 4",
+          "unitOrLesson": "Beliefs: God and His oneness",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_hy9Lj-bUWh"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-prophets-and-revelation",
+          "level": "Book 4",
+          "unitOrLesson": "Beliefs: Prophets and revelation",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_IlIxj9yfh4"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-seerah",
+          "level": "Book 2",
+          "unitOrLesson": "History: Seerah",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_jpIJ3gGapu",
+            "bt_wLwkbGiZ-6",
+            "bt_XFjBjDV8ka",
+            "bt_XqFNFpLzEB",
+            "bt_zcaUKZTWXv"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b6-following-the-prophets-example",
+          "level": "Book 6",
+          "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_Js9vx59J_0",
+            "bt_wOcaZ3r8Ix"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-duas",
+          "level": "Book 4",
+          "unitOrLesson": "Worship and Rulings: Du'as",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_lQlvRElEGy",
+            "bt_oU8oy3VLsd",
+            "bt_pbl7lvQon_",
+            "bt_tY6StBdAiD",
+            "bt_w9ScEkDdhP",
+            "bt_yj9T3JMMkt"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-later-history",
+          "level": "Book 4",
+          "unitOrLesson": "History: Later history",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_lvcu84Ftx5",
+            "bt_mKIVOvC7Mn",
+            "bt_qMyEVC-HVQ",
+            "bt_T3jALO-pVX"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b5-manners",
+          "level": "Book 5",
+          "unitOrLesson": "Character: Manners",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_NlUk6oO3ja"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b5-stories-of-the-prophets",
+          "level": "Book 5",
+          "unitOrLesson": "History: Stories of the prophets",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_Nwqp3RDxYB"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-prayer",
+          "level": "Book 4",
+          "unitOrLesson": "Worship and Rulings: Prayer",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_p9OJ9cFR3v"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b5-dealing-with-others",
+          "level": "Book 5",
+          "unitOrLesson": "Character: Dealing with others",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_prH7Xlt_-o"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-the-hereafter",
+          "level": "Book 4",
+          "unitOrLesson": "Beliefs: The Hereafter",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_Q7zuM9U-F5",
+            "bt_w9Nik-I8sB"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-distinctive-creed-and-pillars",
+          "level": "Book 4",
+          "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_qaBzPRZWxH",
+            "bt_sBotrxBi--"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-god-and-his-oneness",
+          "level": "Book 2",
+          "unitOrLesson": "Beliefs: God and His oneness",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_R8SxkYkaQL",
+            "bt_V42AUJRngn",
+            "bt_vGqO4td5QH"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-fasting-charity-and-pilgrimage",
+          "level": "Book 4",
+          "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_RG3E7iI3P2"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b4-knowing-and-bettering-oneself",
+          "level": "Book 4",
+          "unitOrLesson": "Character: Knowing and bettering oneself",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_RRZ-U_krUa"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b6-reciting",
+          "level": "Book 6",
+          "unitOrLesson": "Qur'an and Hadith: Reciting",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_ShN5_7uPE9",
+            "bt_ut-I4S9799",
+            "bt_wE-Ec99UmZ"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b2-purification",
+          "level": "Book 2",
+          "unitOrLesson": "Worship and Rulings: Purification",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_TdgKKAgnVX"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b6-god-and-his-oneness",
+          "level": "Book 6",
+          "unitOrLesson": "Beliefs: God and His oneness",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_uqEPhU5i3K"
+          ]
+        },
+        {
+          "code": "safar-learn-about-islam:b6-manners",
+          "level": "Book 6",
+          "unitOrLesson": "Character: Manners",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_WtzE7wfe9L"
+          ]
+        }
+      ],
+      "uncoveredByAgeBand": {
+        "6-7": [
+          "bt_bRFJFS8mEK",
+          "bt__-PdDsFzUB",
+          "bt_Bv1MA6W10f",
+          "bt_FiOudAFQE3",
+          "bt_1-FCge8An4",
+          "bt_fxkFTQX6Xt",
+          "bt_wULrJy3hVG",
+          "bt_-cP4_COHEO",
+          "bt_MQzgk-FU2u",
+          "bt_nEE4uTLWt0",
+          "bt_79xGn4xp6J",
+          "bt_BXCoP6Zeri",
+          "bt_haqfHilO3Z",
+          "bt_k5cjuF0s5A",
+          "bt_WT-Y-_uBir",
+          "bt_gnBPxsdXX2"
+        ],
+        "8-9": [
+          "bt_yfIsJFTFyE",
+          "bt_69KSz5_w9t",
+          "bt_mXrCJ5OaZ6",
+          "bt__se5C5B9mE",
+          "bt_YrUuF3k7eS",
+          "bt_SnfS49PR7u",
+          "bt_8cNFURT8S5",
+          "bt_QukLE7Mu5z",
+          "bt_Cj1TibGXAa",
+          "bt_bFfWtt8bev",
+          "bt_2yxbK39fP3",
+          "bt_0d8BR0-OQ2",
+          "bt_BLclYoatxc",
+          "bt_qnNfNWB-oh",
+          "bt_vUuPl04tRu",
+          "bt_3GRYLaxhAl",
+          "bt_jrEwjU80LT",
+          "bt_kGezRt4z0f",
+          "bt_jlJ9oTIuQF",
+          "bt_RGAkTKWsRH",
+          "bt_SePGCLijf5"
+        ],
+        "10-12": [
+          "bt_DI3XTJ_6FJ",
+          "bt_W2OXsBDKt5",
+          "bt_tl32iaKztE",
+          "bt_hExkZrd0oq",
+          "bt_MIdSlTSplw",
+          "bt_634dqaZ-2d",
+          "bt_WFzaBsMk5Z",
+          "bt_jkt_VlEyk3",
+          "bt_M01IyA1yry",
+          "bt_qUEjnaTGTj",
+          "bt_-zYAB7cQiB"
+        ]
+      }
+    },
+    {
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "shortLabel": "An Nasihah: Islamic Curriculum",
+      "defaultGranularity": "unit",
+      "levels": [
+        "Coursebook 1",
+        "Coursebook 2",
+        "Coursebook 3",
+        "Coursebook 4",
+        "Coursebook 5",
+        "Coursebook 6",
+        "Coursebook 7",
+        "Coursebook 8"
+      ],
+      "coverage": {
+        "mappedTopics": 122,
+        "totalNonLanguageTopics": 200,
+        "coveragePercent": 61
+      },
+      "entries": [
+        {
+          "code": "an-nasihah-syllabus-chart:c2-fasting-charity-and-pilgrimage",
+          "level": "Coursebook 2",
+          "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+          "granularity": "unit",
+          "topicIds": [
+            "bt__RVBHpq8xJ"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c6-seerah",
+          "level": "Coursebook 6",
+          "unitOrLesson": "History: Seerah",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_-1KF-rr2fD",
+            "bt_17QLkll2LD",
+            "bt_9slndsxjQW",
+            "bt_ba__HmCpyE",
+            "bt_buqxX2AcSe",
+            "bt_cgKgaFvJgb",
+            "bt_h5WJJncoLM",
+            "bt_HmmdnSvsRb",
+            "bt_I3Du7TLy31",
+            "bt_RyQOrFMEvO",
+            "bt_UpztRYpADC",
+            "bt_WLu4DXp4py",
+            "bt_XhtW2Eqqgg",
+            "bt_yWYtntj0Ct",
+            "bt_zZs5bK7C-c"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c2-hadith",
+          "level": "Coursebook 2",
+          "unitOrLesson": "Qur'an and Hadith: Hadith",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_-cP4_COHEO",
+            "bt_0b6pWJbuhP",
+            "bt_79xGn4xp6J",
+            "bt_BXCoP6Zeri",
+            "bt_MQzgk-FU2u",
+            "bt_nEE4uTLWt0",
+            "bt_wULrJy3hVG"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c4-seerah",
+          "level": "Coursebook 4",
+          "unitOrLesson": "History: Seerah",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_-Ssk3bqLm1",
+            "bt_5jdYyWuKfh",
+            "bt_bEoXJhV9d1",
+            "bt_EkWEF7Q9Y_",
+            "bt_faAxKERKf4",
+            "bt_noBhwaxMBE",
+            "bt_okThb_67M-",
+            "bt_P4aetjZI_Y",
+            "bt_rFDvfDauIt",
+            "bt_U7I5grfOJz",
+            "bt_WOYtL5jQkx"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c6-dealing-with-others",
+          "level": "Coursebook 6",
+          "unitOrLesson": "Character: Dealing with others",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_-zYAB7cQiB",
+            "bt_M01IyA1yry",
+            "bt_qUEjnaTGTj"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c6-fasting-charity-and-pilgrimage",
+          "level": "Coursebook 6",
+          "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_1g7sdsgNlZ"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+          "level": "Coursebook 4",
+          "unitOrLesson": "History: Stories of the prophets",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_2ibNQQ1ftI",
+            "bt_5klewrFrZO",
+            "bt_bNm4o3Q4sM",
+            "bt_i_0g5o3vj-",
+            "bt_ntFvPgyka3",
+            "bt_u7wXb5RqEf",
+            "bt_W9y6tJiYp9",
+            "bt_zEAZFjzWfp"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c4-hadith",
+          "level": "Coursebook 4",
+          "unitOrLesson": "Qur'an and Hadith: Hadith",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_3GRYLaxhAl",
+            "bt_jlJ9oTIuQF",
+            "bt_jrEwjU80LT",
+            "bt_kGezRt4z0f",
+            "bt_qnNfNWB-oh",
+            "bt_RGAkTKWsRH",
+            "bt_vUuPl04tRu"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c6-purification",
+          "level": "Coursebook 6",
+          "unitOrLesson": "Worship and Rulings: Purification",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_3mrP-_sikB"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c2-the-hereafter",
+          "level": "Coursebook 2",
+          "unitOrLesson": "Beliefs: The Hereafter",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_4jaoHBC1kA"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+          "level": "Coursebook 2",
+          "unitOrLesson": "History: Stories of the prophets",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_54wcxTSDio",
+            "bt_CEjWKDjbGT",
+            "bt_Kg55ta6SQ2",
+            "bt_QlJcUroEUa",
+            "bt_R94AbNCOku",
+            "bt_rBN_cgFMiP",
+            "bt_t2gHzKjOUQ",
+            "bt_u909ssFFns",
+            "bt_Y5moU3b0Zh"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c2-dealing-with-others",
+          "level": "Coursebook 2",
+          "unitOrLesson": "Character: Dealing with others",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_5mmsUHBJvy",
+            "bt_lQf5VmnGkj",
+            "bt_qa33EbenJg",
+            "bt_QnRnpiwiix"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c4-dealing-with-others",
+          "level": "Coursebook 4",
+          "unitOrLesson": "Character: Dealing with others",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_5SH99AI8Ju",
+            "bt_D8HT3khqqP",
+            "bt_dYqaQPXZj9",
+            "bt_jNDo9iM0qW",
+            "bt_JTG1ueclZQ",
+            "bt_r7ia3ooq-V"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c2-distinctive-creed-and-pillars",
+          "level": "Coursebook 2",
+          "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_6072bfIyUD",
+            "bt_Ll_uKyZ48D"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c6-stories-of-the-prophets",
+          "level": "Coursebook 6",
+          "unitOrLesson": "History: Stories of the prophets",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_60c4pFuryV",
+            "bt_mB17g9Al0x",
+            "bt_mnFm-TEH3S",
+            "bt_pWHvJWHc7f",
+            "bt_qMG83GLslR",
+            "bt_TOhwXhIbST"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c6-classifying-acts-and-following-a-scholar",
+          "level": "Coursebook 6",
+          "unitOrLesson": "Worship and Rulings: Classifying acts and following a scholar",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_7h1ikCv1Si"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c4-purification",
+          "level": "Coursebook 4",
+          "unitOrLesson": "Worship and Rulings: Purification",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_8kzQ3BJumC"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c2-manners",
+          "level": "Coursebook 2",
+          "unitOrLesson": "Character: Manners",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_9lX6N5YnCn",
+            "bt_chER89zRdk",
+            "bt_cVzdckIwQh"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c2-prophets-and-revelation",
+          "level": "Coursebook 2",
+          "unitOrLesson": "Beliefs: Prophets and revelation",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_FaL918ldcD",
+            "bt_o99MJD6nEe",
+            "bt_yRCqopH4oc"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c2-health-animals-and-the-environment",
+          "level": "Coursebook 2",
+          "unitOrLesson": "Character: Health, animals and the environment",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_gnBPxsdXX2"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c6-knowing-and-bettering-oneself",
+          "level": "Coursebook 6",
+          "unitOrLesson": "Character: Knowing and bettering oneself",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_HR8ZCzqjUq",
+            "bt_KDejV6n_oN",
+            "bt_YGm07R6ytN"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c3-seerah",
+          "level": "Coursebook 3",
+          "unitOrLesson": "History: Seerah",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_hsugIKWtrS",
+            "bt_u0s0d_l494"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c8-hadith",
+          "level": "Coursebook 8",
+          "unitOrLesson": "Qur'an and Hadith: Hadith",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_jkt_VlEyk3"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c2-seerah",
+          "level": "Coursebook 2",
+          "unitOrLesson": "History: Seerah",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_jpIJ3gGapu",
+            "bt_wLwkbGiZ-6",
+            "bt_XFjBjDV8ka",
+            "bt_XqFNFpLzEB",
+            "bt_zcaUKZTWXv"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c6-following-the-prophets-example",
+          "level": "Coursebook 6",
+          "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_Js9vx59J_0",
+            "bt_wOcaZ3r8Ix"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c2-knowing-and-bettering-oneself",
+          "level": "Coursebook 2",
+          "unitOrLesson": "Character: Knowing and bettering oneself",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_k5cjuF0s5A",
+            "bt_WT-Y-_uBir"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c4-later-history",
+          "level": "Coursebook 4",
+          "unitOrLesson": "History: Later history",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_lvcu84Ftx5",
+            "bt_qMyEVC-HVQ",
+            "bt_T3jALO-pVX"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c2-prayer",
+          "level": "Coursebook 2",
+          "unitOrLesson": "Worship and Rulings: Prayer",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_MI9wz6TFoe"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c5-manners",
+          "level": "Coursebook 5",
+          "unitOrLesson": "Character: Manners",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_NlUk6oO3ja"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c5-stories-of-the-prophets",
+          "level": "Coursebook 5",
+          "unitOrLesson": "History: Stories of the prophets",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_Nwqp3RDxYB"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c4-prayer",
+          "level": "Coursebook 4",
+          "unitOrLesson": "Worship and Rulings: Prayer",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_p9OJ9cFR3v"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c5-dealing-with-others",
+          "level": "Coursebook 5",
+          "unitOrLesson": "Character: Dealing with others",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_prH7Xlt_-o"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c4-the-hereafter",
+          "level": "Coursebook 4",
+          "unitOrLesson": "Beliefs: The Hereafter",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_Q7zuM9U-F5",
+            "bt_w9Nik-I8sB"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c4-distinctive-creed-and-pillars",
+          "level": "Coursebook 4",
+          "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_qaBzPRZWxH",
+            "bt_sBotrxBi--"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c4-fasting-charity-and-pilgrimage",
+          "level": "Coursebook 4",
+          "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_RG3E7iI3P2"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c4-knowing-and-bettering-oneself",
+          "level": "Coursebook 4",
+          "unitOrLesson": "Character: Knowing and bettering oneself",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_RRZ-U_krUa"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c2-purification",
+          "level": "Coursebook 2",
+          "unitOrLesson": "Worship and Rulings: Purification",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_TdgKKAgnVX"
+          ]
+        },
+        {
+          "code": "an-nasihah-syllabus-chart:c6-manners",
+          "level": "Coursebook 6",
+          "unitOrLesson": "Character: Manners",
+          "granularity": "unit",
+          "topicIds": [
+            "bt_WtzE7wfe9L"
+          ]
+        }
+      ],
+      "uncoveredByAgeBand": {
+        "6-7": [
+          "bt_kpYjBoHnMc",
+          "bt_k5LMZAQoVw",
+          "bt_lCGbZAOnZ1",
+          "bt_bRFJFS8mEK",
+          "bt__-PdDsFzUB",
+          "bt_Bv1MA6W10f",
+          "bt_FiOudAFQE3",
+          "bt_1-FCge8An4",
+          "bt_LpRaXBhGlW",
+          "bt_ojxfQvdadv",
+          "bt_7Lvayy3Vsa",
+          "bt_Wdaje75B7D",
+          "bt_13TMpOIdM8",
+          "bt_BLliYpwpdp",
+          "bt_ZjxUxEhpFe",
+          "bt_6z6JYyy1iV",
+          "bt_NTVa6CGOx_",
+          "bt_foaR60YNkJ",
+          "bt_IYvGb5SYEa",
+          "bt_t4Igb5kU7p",
+          "bt_fxkFTQX6Xt",
+          "bt_R8SxkYkaQL",
+          "bt_V42AUJRngn",
+          "bt_vGqO4td5QH",
+          "bt_lFRekCvqkt",
+          "bt_goCAvcLZO1",
+          "bt_yqTjcsrQ_t",
+          "bt_i5NU33x8bq",
+          "bt_2gnUrF4Kym",
+          "bt_BqSKpyqiI9",
+          "bt_dhXS4nMiNo",
+          "bt_1rw0S4LNOD",
+          "bt_jA5i7Cg5-v",
+          "bt_LEMv4BsdEB",
+          "bt_LRgU2zRzGJ",
+          "bt_cIaRjhvcEP",
+          "bt_haqfHilO3Z"
+        ],
+        "8-9": [
+          "bt_mKIVOvC7Mn",
+          "bt_5Th7z0KuTa",
+          "bt_yfIsJFTFyE",
+          "bt_69KSz5_w9t",
+          "bt_mXrCJ5OaZ6",
+          "bt__se5C5B9mE",
+          "bt_YrUuF3k7eS",
+          "bt_SnfS49PR7u",
+          "bt_8cNFURT8S5",
+          "bt_QukLE7Mu5z",
+          "bt_Cj1TibGXAa",
+          "bt_bFfWtt8bev",
+          "bt_2yxbK39fP3",
+          "bt_0d8BR0-OQ2",
+          "bt_BLclYoatxc",
+          "bt_hy9Lj-bUWh",
+          "bt_IlIxj9yfh4",
+          "bt_yj9T3JMMkt",
+          "bt_tY6StBdAiD",
+          "bt_w9ScEkDdhP",
+          "bt_oU8oy3VLsd",
+          "bt_pbl7lvQon_",
+          "bt_lQlvRElEGy",
+          "bt_Osjz9PkfJg",
+          "bt_dfpd8lQVhv",
+          "bt_SePGCLijf5"
+        ],
+        "10-12": [
+          "bt_wE-Ec99UmZ",
+          "bt_ut-I4S9799",
+          "bt_DI3XTJ_6FJ",
+          "bt_ShN5_7uPE9",
+          "bt_W2OXsBDKt5",
+          "bt_tl32iaKztE",
+          "bt_hExkZrd0oq",
+          "bt_MIdSlTSplw",
+          "bt_634dqaZ-2d",
+          "bt_WFzaBsMk5Z",
+          "bt_cc5dPBywcv",
+          "bt_AG7GN9eJvJ",
+          "bt_uqEPhU5i3K",
+          "bt_Q6_it0yl6E",
+          "bt_cRl1DI0fmu"
+        ]
+      }
+    }
+  ],
+  "byTopicId": {
+    "bt__RVBHpq8xJ": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-fasting-charity-and-pilgrimage",
+        "level": "Book 2",
+        "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-fasting-charity-and-pilgrimage",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+        "granularity": "unit"
+      }
+    ],
+    "bt_-1KF-rr2fD": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_-Ssk3bqLm1": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-seerah",
+        "level": "Book 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-seerah",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_0b6pWJbuhP": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-hadith",
+        "level": "Book 2",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-hadith",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ],
+    "bt_0we7KSSj07": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-reading-the-script",
+        "level": "Book 2",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_0zrpaUD86O": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-reading-the-script",
+        "level": "Book 2",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_13TMpOIdM8": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+        "level": "Book 2",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_17QLkll2LD": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_1g7sdsgNlZ": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-fasting-charity-and-pilgrimage",
+        "level": "Book 6",
+        "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-fasting-charity-and-pilgrimage",
+        "level": "Coursebook 6",
+        "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+        "granularity": "unit"
+      }
+    ],
+    "bt_1rw0S4LNOD": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-duas",
+        "level": "Book 2",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_1uJBbIRuxK": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-reading-the-script",
+        "level": "Book 6",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_29KhDJ21ct": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-reading-the-script",
+        "level": "Book 2",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_2gnUrF4Kym": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-prayer",
+        "level": "Book 2",
+        "unitOrLesson": "Worship and Rulings: Prayer",
+        "granularity": "unit"
+      }
+    ],
+    "bt_2ibNQQ1ftI": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+        "level": "Book 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_3mrP-_sikB": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-purification",
+        "level": "Book 6",
+        "unitOrLesson": "Worship and Rulings: Purification",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-purification",
+        "level": "Coursebook 6",
+        "unitOrLesson": "Worship and Rulings: Purification",
+        "granularity": "unit"
+      }
+    ],
+    "bt_4jaoHBC1kA": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-the-hereafter",
+        "level": "Book 2",
+        "unitOrLesson": "Beliefs: The Hereafter",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-the-hereafter",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Beliefs: The Hereafter",
+        "granularity": "unit"
+      }
+    ],
+    "bt_54wcxTSDio": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+        "level": "Book 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+        "level": "Coursebook 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_5jdYyWuKfh": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-seerah",
+        "level": "Book 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-seerah",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_5klewrFrZO": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+        "level": "Book 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_5mmsUHBJvy": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-dealing-with-others",
+        "level": "Book 2",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-dealing-with-others",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      }
+    ],
+    "bt_5SH99AI8Ju": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-dealing-with-others",
+        "level": "Book 4",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-dealing-with-others",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      }
+    ],
+    "bt_5Th7z0KuTa": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-reciting",
+        "level": "Book 4",
+        "unitOrLesson": "Qur'an and Hadith: Reciting",
+        "granularity": "unit"
+      }
+    ],
+    "bt_6072bfIyUD": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-distinctive-creed-and-pillars",
+        "level": "Book 2",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-distinctive-creed-and-pillars",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      }
+    ],
+    "bt_60c4pFuryV": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-stories-of-the-prophets",
+        "level": "Book 6",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-stories-of-the-prophets",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_6z6JYyy1iV": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+        "level": "Book 2",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_7DBw6EY4ks": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-reading-the-script",
+        "level": "Book 2",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_7h1ikCv1Si": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-classifying-acts-and-following-a-scholar",
+        "level": "Book 6",
+        "unitOrLesson": "Worship and Rulings: Classifying acts and following a scholar",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-classifying-acts-and-following-a-scholar",
+        "level": "Coursebook 6",
+        "unitOrLesson": "Worship and Rulings: Classifying acts and following a scholar",
+        "granularity": "unit"
+      }
+    ],
+    "bt_7Lvayy3Vsa": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+        "level": "Book 2",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_8kzQ3BJumC": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-purification",
+        "level": "Book 4",
+        "unitOrLesson": "Worship and Rulings: Purification",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-purification",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Worship and Rulings: Purification",
+        "granularity": "unit"
+      }
+    ],
+    "bt_9lX6N5YnCn": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-manners",
+        "level": "Book 2",
+        "unitOrLesson": "Character: Manners",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-manners",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Character: Manners",
+        "granularity": "unit"
+      }
+    ],
+    "bt_9slndsxjQW": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_AG7GN9eJvJ": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-understanding-chosen-verses",
+        "level": "Book 6",
+        "unitOrLesson": "Qur'an and Hadith: Understanding chosen verses",
+        "granularity": "unit"
+      }
+    ],
+    "bt_AQEoc6SxND": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-reading-the-script",
+        "level": "Book 4",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_AVlj74TxzR": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-reading-the-script",
+        "level": "Book 4",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_ba__HmCpyE": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_bEoXJhV9d1": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-seerah",
+        "level": "Book 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-seerah",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_BLliYpwpdp": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+        "level": "Book 2",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_bNm4o3Q4sM": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+        "level": "Book 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_BqSKpyqiI9": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-lawful-and-unlawful",
+        "level": "Book 2",
+        "unitOrLesson": "Worship and Rulings: Lawful and unlawful",
+        "granularity": "unit"
+      }
+    ],
+    "bt_buqxX2AcSe": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_cc5dPBywcv": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-understanding-chosen-verses",
+        "level": "Book 6",
+        "unitOrLesson": "Qur'an and Hadith: Understanding chosen verses",
+        "granularity": "unit"
+      }
+    ],
+    "bt_CEjWKDjbGT": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+        "level": "Book 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+        "level": "Coursebook 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_cgKgaFvJgb": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_chER89zRdk": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-manners",
+        "level": "Book 2",
+        "unitOrLesson": "Character: Manners",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-manners",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Character: Manners",
+        "granularity": "unit"
+      }
+    ],
+    "bt_cIaRjhvcEP": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-festivals-and-the-calendar",
+        "level": "Book 2",
+        "unitOrLesson": "Worship and Rulings: Festivals and the calendar",
+        "granularity": "unit"
+      }
+    ],
+    "bt_cRl1DI0fmu": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-duas",
+        "level": "Book 6",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_cVzdckIwQh": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-manners",
+        "level": "Book 2",
+        "unitOrLesson": "Character: Manners",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-manners",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Character: Manners",
+        "granularity": "unit"
+      }
+    ],
+    "bt_D8HT3khqqP": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-dealing-with-others",
+        "level": "Book 4",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-dealing-with-others",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      }
+    ],
+    "bt_dfpd8lQVhv": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-following-the-prophets-example",
+        "level": "Book 4",
+        "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+        "granularity": "unit"
+      }
+    ],
+    "bt_dhXS4nMiNo": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-duas",
+        "level": "Book 2",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_dYqaQPXZj9": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-dealing-with-others",
+        "level": "Book 4",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-dealing-with-others",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      }
+    ],
+    "bt_EkWEF7Q9Y_": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-seerah",
+        "level": "Book 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-seerah",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_faAxKERKf4": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-seerah",
+        "level": "Book 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-seerah",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_FaL918ldcD": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-prophets-and-revelation",
+        "level": "Book 2",
+        "unitOrLesson": "Beliefs: Prophets and revelation",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-prophets-and-revelation",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Beliefs: Prophets and revelation",
+        "granularity": "unit"
+      }
+    ],
+    "bt_foaR60YNkJ": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+        "level": "Book 2",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_goCAvcLZO1": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-the-hereafter",
+        "level": "Book 2",
+        "unitOrLesson": "Beliefs: The Hereafter",
+        "granularity": "unit"
+      }
+    ],
+    "bt_h20lhpmOUT": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-reading-the-script",
+        "level": "Book 2",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_h5WJJncoLM": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_HmmdnSvsRb": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_HR8ZCzqjUq": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-knowing-and-bettering-oneself",
+        "level": "Book 6",
+        "unitOrLesson": "Character: Knowing and bettering oneself",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-knowing-and-bettering-oneself",
+        "level": "Coursebook 6",
+        "unitOrLesson": "Character: Knowing and bettering oneself",
+        "granularity": "unit"
+      }
+    ],
+    "bt_hsugIKWtrS": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b3-seerah",
+        "level": "Book 3",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c3-seerah",
+        "level": "Coursebook 3",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_hy9Lj-bUWh": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-god-and-his-oneness",
+        "level": "Book 4",
+        "unitOrLesson": "Beliefs: God and His oneness",
+        "granularity": "unit"
+      }
+    ],
+    "bt_i_0g5o3vj-": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+        "level": "Book 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_I3Du7TLy31": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_i5NU33x8bq": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-prayer",
+        "level": "Book 2",
+        "unitOrLesson": "Worship and Rulings: Prayer",
+        "granularity": "unit"
+      }
+    ],
+    "bt_IlIxj9yfh4": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-prophets-and-revelation",
+        "level": "Book 4",
+        "unitOrLesson": "Beliefs: Prophets and revelation",
+        "granularity": "unit"
+      }
+    ],
+    "bt_IqmXFtjAES": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-reading-the-script",
+        "level": "Book 6",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_IYvGb5SYEa": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+        "level": "Book 2",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_jA5i7Cg5-v": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-duas",
+        "level": "Book 2",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_JLnLEfn72d": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-reading-the-script",
+        "level": "Book 2",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_jNDo9iM0qW": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-dealing-with-others",
+        "level": "Book 4",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-dealing-with-others",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      }
+    ],
+    "bt_jpIJ3gGapu": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-seerah",
+        "level": "Book 2",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-seerah",
+        "level": "Coursebook 2",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_Js9vx59J_0": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-following-the-prophets-example",
+        "level": "Book 6",
+        "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-following-the-prophets-example",
+        "level": "Coursebook 6",
+        "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+        "granularity": "unit"
+      }
+    ],
+    "bt_JTG1ueclZQ": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-dealing-with-others",
+        "level": "Book 4",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-dealing-with-others",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      }
+    ],
+    "bt_K2-wJdlb9v": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-reading-the-script",
+        "level": "Book 6",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_k5LMZAQoVw": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+        "level": "Book 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_KDejV6n_oN": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-knowing-and-bettering-oneself",
+        "level": "Book 6",
+        "unitOrLesson": "Character: Knowing and bettering oneself",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-knowing-and-bettering-oneself",
+        "level": "Coursebook 6",
+        "unitOrLesson": "Character: Knowing and bettering oneself",
+        "granularity": "unit"
+      }
+    ],
+    "bt_Kg55ta6SQ2": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+        "level": "Book 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+        "level": "Coursebook 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_Klc8UetI7O": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-reading-the-script",
+        "level": "Book 2",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_kpYjBoHnMc": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+        "level": "Book 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_KzZ6QJ0DhU": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-reading-the-script",
+        "level": "Book 4",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_lCGbZAOnZ1": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+        "level": "Book 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_LEMv4BsdEB": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-duas",
+        "level": "Book 2",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_lFRekCvqkt": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-the-hereafter",
+        "level": "Book 2",
+        "unitOrLesson": "Beliefs: The Hereafter",
+        "granularity": "unit"
+      }
+    ],
+    "bt_Ll_uKyZ48D": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-distinctive-creed-and-pillars",
+        "level": "Book 2",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-distinctive-creed-and-pillars",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      }
+    ],
+    "bt_LpRaXBhGlW": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+        "level": "Book 2",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_lQf5VmnGkj": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-dealing-with-others",
+        "level": "Book 2",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-dealing-with-others",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      }
+    ],
+    "bt_lQlvRElEGy": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-duas",
+        "level": "Book 4",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_LRgU2zRzGJ": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-duas",
+        "level": "Book 2",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_lvcu84Ftx5": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-later-history",
+        "level": "Book 4",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-later-history",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      }
+    ],
+    "bt_mB17g9Al0x": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-stories-of-the-prophets",
+        "level": "Book 6",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-stories-of-the-prophets",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_MI9wz6TFoe": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-prayer",
+        "level": "Book 2",
+        "unitOrLesson": "Worship and Rulings: Prayer",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-prayer",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Worship and Rulings: Prayer",
+        "granularity": "unit"
+      }
+    ],
+    "bt_mKIVOvC7Mn": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-later-history",
+        "level": "Book 4",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      }
+    ],
+    "bt_mnFm-TEH3S": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-stories-of-the-prophets",
+        "level": "Book 6",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-stories-of-the-prophets",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_nAUxe-Zh6f": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-reading-the-script",
+        "level": "Book 2",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_NlUk6oO3ja": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b5-manners",
+        "level": "Book 5",
+        "unitOrLesson": "Character: Manners",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c5-manners",
+        "level": "Coursebook 5",
+        "unitOrLesson": "Character: Manners",
+        "granularity": "unit"
+      }
+    ],
+    "bt_noBhwaxMBE": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-seerah",
+        "level": "Book 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-seerah",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_ntFvPgyka3": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+        "level": "Book 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_NTVa6CGOx_": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+        "level": "Book 2",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_Nwqp3RDxYB": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b5-stories-of-the-prophets",
+        "level": "Book 5",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c5-stories-of-the-prophets",
+        "level": "Coursebook 5",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_O6TygPrKCH": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-reading-the-script",
+        "level": "Book 2",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_o99MJD6nEe": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-prophets-and-revelation",
+        "level": "Book 2",
+        "unitOrLesson": "Beliefs: Prophets and revelation",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-prophets-and-revelation",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Beliefs: Prophets and revelation",
+        "granularity": "unit"
+      }
+    ],
+    "bt_ojxfQvdadv": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+        "level": "Book 2",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_okThb_67M-": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-seerah",
+        "level": "Book 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-seerah",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_Osjz9PkfJg": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-following-the-prophets-example",
+        "level": "Book 4",
+        "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+        "granularity": "unit"
+      }
+    ],
+    "bt_oU8oy3VLsd": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-duas",
+        "level": "Book 4",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_P4aetjZI_Y": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-seerah",
+        "level": "Book 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-seerah",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_p9OJ9cFR3v": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-prayer",
+        "level": "Book 4",
+        "unitOrLesson": "Worship and Rulings: Prayer",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-prayer",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Worship and Rulings: Prayer",
+        "granularity": "unit"
+      }
+    ],
+    "bt_pbl7lvQon_": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-duas",
+        "level": "Book 4",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_prH7Xlt_-o": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b5-dealing-with-others",
+        "level": "Book 5",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c5-dealing-with-others",
+        "level": "Coursebook 5",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      }
+    ],
+    "bt_pWHvJWHc7f": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-stories-of-the-prophets",
+        "level": "Book 6",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-stories-of-the-prophets",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_Q6_it0yl6E": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-duas",
+        "level": "Book 6",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_Q7zuM9U-F5": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-the-hereafter",
+        "level": "Book 4",
+        "unitOrLesson": "Beliefs: The Hereafter",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-the-hereafter",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Beliefs: The Hereafter",
+        "granularity": "unit"
+      }
+    ],
+    "bt_qa33EbenJg": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-dealing-with-others",
+        "level": "Book 2",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-dealing-with-others",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      }
+    ],
+    "bt_qaBzPRZWxH": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-distinctive-creed-and-pillars",
+        "level": "Book 4",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-distinctive-creed-and-pillars",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      }
+    ],
+    "bt_QlJcUroEUa": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+        "level": "Book 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+        "level": "Coursebook 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_qMG83GLslR": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-stories-of-the-prophets",
+        "level": "Book 6",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-stories-of-the-prophets",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_qMyEVC-HVQ": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-later-history",
+        "level": "Book 4",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-later-history",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      }
+    ],
+    "bt_QnRnpiwiix": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-dealing-with-others",
+        "level": "Book 2",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-dealing-with-others",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      }
+    ],
+    "bt_r7ia3ooq-V": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-dealing-with-others",
+        "level": "Book 4",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-dealing-with-others",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      }
+    ],
+    "bt_R8SxkYkaQL": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-god-and-his-oneness",
+        "level": "Book 2",
+        "unitOrLesson": "Beliefs: God and His oneness",
+        "granularity": "unit"
+      }
+    ],
+    "bt_R94AbNCOku": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+        "level": "Book 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+        "level": "Coursebook 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_rBN_cgFMiP": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+        "level": "Book 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+        "level": "Coursebook 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_rFDvfDauIt": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-seerah",
+        "level": "Book 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-seerah",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_RG3E7iI3P2": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-fasting-charity-and-pilgrimage",
+        "level": "Book 4",
+        "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-fasting-charity-and-pilgrimage",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+        "granularity": "unit"
+      }
+    ],
+    "bt_rR-B2L6sNo": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-reading-the-script",
+        "level": "Book 2",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_RRZ-U_krUa": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-knowing-and-bettering-oneself",
+        "level": "Book 4",
+        "unitOrLesson": "Character: Knowing and bettering oneself",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-knowing-and-bettering-oneself",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Character: Knowing and bettering oneself",
+        "granularity": "unit"
+      }
+    ],
+    "bt_RYhEuLAXbo": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-reading-the-script",
+        "level": "Book 4",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_RyQOrFMEvO": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_sBotrxBi--": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-distinctive-creed-and-pillars",
+        "level": "Book 4",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-distinctive-creed-and-pillars",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      }
+    ],
+    "bt_ShN5_7uPE9": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-reciting",
+        "level": "Book 6",
+        "unitOrLesson": "Qur'an and Hadith: Reciting",
+        "granularity": "unit"
+      }
+    ],
+    "bt_sLIPBbzc2T": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-reading-the-script",
+        "level": "Book 2",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_t2gHzKjOUQ": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+        "level": "Book 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+        "level": "Coursebook 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_T3jALO-pVX": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-later-history",
+        "level": "Book 4",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-later-history",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Later history",
+        "granularity": "unit"
+      }
+    ],
+    "bt_t4Igb5kU7p": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+        "level": "Book 2",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_TdgKKAgnVX": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-purification",
+        "level": "Book 2",
+        "unitOrLesson": "Worship and Rulings: Purification",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-purification",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Worship and Rulings: Purification",
+        "granularity": "unit"
+      }
+    ],
+    "bt_TOhwXhIbST": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-stories-of-the-prophets",
+        "level": "Book 6",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-stories-of-the-prophets",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_TWFNthON19": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-reading-the-script",
+        "level": "Book 4",
+        "unitOrLesson": "Arabic: Reading the script",
+        "granularity": "unit"
+      }
+    ],
+    "bt_tY6StBdAiD": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-duas",
+        "level": "Book 4",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_u0s0d_l494": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b3-seerah",
+        "level": "Book 3",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c3-seerah",
+        "level": "Coursebook 3",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_U7I5grfOJz": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-seerah",
+        "level": "Book 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-seerah",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_u7wXb5RqEf": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+        "level": "Book 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_u909ssFFns": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+        "level": "Book 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+        "level": "Coursebook 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_UpztRYpADC": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_uqEPhU5i3K": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-god-and-his-oneness",
+        "level": "Book 6",
+        "unitOrLesson": "Beliefs: God and His oneness",
+        "granularity": "unit"
+      }
+    ],
+    "bt_ut-I4S9799": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-reciting",
+        "level": "Book 6",
+        "unitOrLesson": "Qur'an and Hadith: Reciting",
+        "granularity": "unit"
+      }
+    ],
+    "bt_V42AUJRngn": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-god-and-his-oneness",
+        "level": "Book 2",
+        "unitOrLesson": "Beliefs: God and His oneness",
+        "granularity": "unit"
+      }
+    ],
+    "bt_vGqO4td5QH": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-god-and-his-oneness",
+        "level": "Book 2",
+        "unitOrLesson": "Beliefs: God and His oneness",
+        "granularity": "unit"
+      }
+    ],
+    "bt_w9Nik-I8sB": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-the-hereafter",
+        "level": "Book 4",
+        "unitOrLesson": "Beliefs: The Hereafter",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-the-hereafter",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Beliefs: The Hereafter",
+        "granularity": "unit"
+      }
+    ],
+    "bt_w9ScEkDdhP": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-duas",
+        "level": "Book 4",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_W9y6tJiYp9": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+        "level": "Book 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_Wdaje75B7D": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+        "level": "Book 2",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_wE-Ec99UmZ": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-reciting",
+        "level": "Book 6",
+        "unitOrLesson": "Qur'an and Hadith: Reciting",
+        "granularity": "unit"
+      }
+    ],
+    "bt_WLu4DXp4py": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_wLwkbGiZ-6": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-seerah",
+        "level": "Book 2",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-seerah",
+        "level": "Coursebook 2",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_wOcaZ3r8Ix": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-following-the-prophets-example",
+        "level": "Book 6",
+        "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-following-the-prophets-example",
+        "level": "Coursebook 6",
+        "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+        "granularity": "unit"
+      }
+    ],
+    "bt_WOYtL5jQkx": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-seerah",
+        "level": "Book 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-seerah",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_WtzE7wfe9L": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-manners",
+        "level": "Book 6",
+        "unitOrLesson": "Character: Manners",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-manners",
+        "level": "Coursebook 6",
+        "unitOrLesson": "Character: Manners",
+        "granularity": "unit"
+      }
+    ],
+    "bt_XFjBjDV8ka": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-seerah",
+        "level": "Book 2",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-seerah",
+        "level": "Coursebook 2",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_XhtW2Eqqgg": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_XqFNFpLzEB": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-seerah",
+        "level": "Book 2",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-seerah",
+        "level": "Coursebook 2",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_Y5moU3b0Zh": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+        "level": "Book 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+        "level": "Coursebook 2",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_YGm07R6ytN": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-knowing-and-bettering-oneself",
+        "level": "Book 6",
+        "unitOrLesson": "Character: Knowing and bettering oneself",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-knowing-and-bettering-oneself",
+        "level": "Coursebook 6",
+        "unitOrLesson": "Character: Knowing and bettering oneself",
+        "granularity": "unit"
+      }
+    ],
+    "bt_yj9T3JMMkt": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-duas",
+        "level": "Book 4",
+        "unitOrLesson": "Worship and Rulings: Du'as",
+        "granularity": "unit"
+      }
+    ],
+    "bt_yqTjcsrQ_t": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-distinctive-creed-and-pillars",
+        "level": "Book 2",
+        "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+        "granularity": "unit"
+      }
+    ],
+    "bt_yRCqopH4oc": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-prophets-and-revelation",
+        "level": "Book 2",
+        "unitOrLesson": "Beliefs: Prophets and revelation",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-prophets-and-revelation",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Beliefs: Prophets and revelation",
+        "granularity": "unit"
+      }
+    ],
+    "bt_yWYtntj0Ct": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_zcaUKZTWXv": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-seerah",
+        "level": "Book 2",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-seerah",
+        "level": "Coursebook 2",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_zEAZFjzWfp": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+        "level": "Book 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+        "level": "Coursebook 4",
+        "unitOrLesson": "History: Stories of the prophets",
+        "granularity": "unit"
+      }
+    ],
+    "bt_ZjxUxEhpFe": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+        "level": "Book 2",
+        "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+        "granularity": "unit"
+      }
+    ],
+    "bt_zZs5bK7C-c": [
+      {
+        "referenceSlug": "safar-learn-about-islam",
+        "shortLabel": "Safar: Learn about Islam",
+        "code": "safar-learn-about-islam:b6-seerah",
+        "level": "Book 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      },
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-seerah",
+        "level": "Coursebook 6",
+        "unitOrLesson": "History: Seerah",
+        "granularity": "unit"
+      }
+    ],
+    "bt_-cP4_COHEO": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-hadith",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ],
+    "bt_-zYAB7cQiB": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-dealing-with-others",
+        "level": "Coursebook 6",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      }
+    ],
+    "bt_3GRYLaxhAl": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-hadith",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ],
+    "bt_79xGn4xp6J": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-hadith",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ],
+    "bt_BXCoP6Zeri": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-hadith",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ],
+    "bt_gnBPxsdXX2": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-health-animals-and-the-environment",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Character: Health, animals and the environment",
+        "granularity": "unit"
+      }
+    ],
+    "bt_jkt_VlEyk3": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c8-hadith",
+        "level": "Coursebook 8",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ],
+    "bt_jlJ9oTIuQF": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-hadith",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ],
+    "bt_jrEwjU80LT": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-hadith",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ],
+    "bt_k5cjuF0s5A": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-knowing-and-bettering-oneself",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Character: Knowing and bettering oneself",
+        "granularity": "unit"
+      }
+    ],
+    "bt_kGezRt4z0f": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-hadith",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ],
+    "bt_M01IyA1yry": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-dealing-with-others",
+        "level": "Coursebook 6",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      }
+    ],
+    "bt_MQzgk-FU2u": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-hadith",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ],
+    "bt_nEE4uTLWt0": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-hadith",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ],
+    "bt_qnNfNWB-oh": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-hadith",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ],
+    "bt_qUEjnaTGTj": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c6-dealing-with-others",
+        "level": "Coursebook 6",
+        "unitOrLesson": "Character: Dealing with others",
+        "granularity": "unit"
+      }
+    ],
+    "bt_RGAkTKWsRH": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-hadith",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ],
+    "bt_vUuPl04tRu": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c4-hadith",
+        "level": "Coursebook 4",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ],
+    "bt_WT-Y-_uBir": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-knowing-and-bettering-oneself",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Character: Knowing and bettering oneself",
+        "granularity": "unit"
+      }
+    ],
+    "bt_wULrJy3hVG": [
+      {
+        "referenceSlug": "an-nasihah-syllabus-chart",
+        "shortLabel": "An Nasihah: Islamic Curriculum",
+        "code": "an-nasihah-syllabus-chart:c2-hadith",
+        "level": "Coursebook 2",
+        "unitOrLesson": "Qur'an and Hadith: Hadith",
+        "granularity": "unit"
+      }
+    ]
+  }
+}

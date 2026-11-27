@@ -1,0 +1,395 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-22: links for the Beliefs and Worship and Rulings unit (links-beliefs-worship). Not reviewed, not published. Human reviewers must accept or reject every item.",
+  "dependencies": [
+    {
+      "id": "bl_shHUGWVXsd",
+      "topicId": "bt_R8SxkYkaQL",
+      "prerequisiteId": "bt_BLliYpwpdp",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Ikhlas can name it as the surah the class learned about Allah being one.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_BlqQlRhbAD",
+      "topicId": "bt_hy9Lj-bUWh",
+      "prerequisiteId": "bt_R8SxkYkaQL",
+      "graph": "sunni",
+      "strength": "hard",
+      "reason": "A child who can already say that Allah is one can link shirk to the oneness of Allah, as this topic asks.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_y1ufrsdtlA",
+      "topicId": "bt_aqg_97CnUO",
+      "prerequisiteId": "bt_V42AUJRngn",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who can say that Allah is the Creator has the idea of Allah making things in mind before saying that every person comes from Him.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_WT_W2UvNnx",
+      "topicId": "bt_aqg_97CnUO",
+      "prerequisiteId": "bt_w9Nik-I8sB",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has said that there is life after death has met the idea of going back before saying that every person returns to Allah.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_Yd8LJIE88n",
+      "topicId": "bt_yRCqopH4oc",
+      "prerequisiteId": "bt_o99MJD6nEe",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows that Allah sent prophets can follow what it means to say that one prophet was the first and one is the last.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_cvwlV_jxqD",
+      "topicId": "bt_o99MJD6nEe",
+      "prerequisiteId": "bt_k5LMZAQoVw",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has heard the story of Prophet Adam has a prophet the class has learned about to name.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_W575GY-6Ya",
+      "topicId": "bt_IlIxj9yfh4",
+      "prerequisiteId": "bt_o99MJD6nEe",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot say why prophets were sent until they know that Allah sent prophets.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_Rq6W8ZM29K",
+      "topicId": "bt_I_mr0Pp2hn",
+      "prerequisiteId": "bt_sEgo3I7hgy",
+      "graph": "shia",
+      "strength": "hard",
+      "reason": "A child must know what Allah's justice is before they can say how it goes together with His guidance.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_rCjnpSdGKT",
+      "topicId": "bt_Q7zuM9U-F5",
+      "prerequisiteId": "bt_w9Nik-I8sB",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can say that there is life after death has something to place barzakh within, as this topic asks.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_JWiFL5NrVi",
+      "topicId": "bt_sBotrxBi--",
+      "prerequisiteId": "bt_6072bfIyUD",
+      "graph": "sunni",
+      "strength": "hard",
+      "reason": "A child who has the class's list of beliefs can say where taqdir comes in that list.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_0GvcqGGiUG",
+      "topicId": "bt_sEgo3I7hgy",
+      "prerequisiteId": "bt_2ZlwA9zKNi",
+      "graph": "shia",
+      "strength": "hard",
+      "reason": "A child must have the roots of religion in mind before they can name 'adalah as one of them.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_PxMiJ-CjFw",
+      "topicId": "bt_3TINb_Hgmd",
+      "prerequisiteId": "bt_2ZlwA9zKNi",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has named the five roots of religion, Imamah among them, has that word to hold on to when told that Allah chooses the Imams.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_mltvJfUxzT",
+      "topicId": "bt_3TINb_Hgmd",
+      "prerequisiteId": "bt_uABD_SNnqw",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who can name the twelve Imams (as) knows who is meant when told that Allah chooses the Imams.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_FaN2x0G0ip",
+      "topicId": "bt_eU7rbD_YNK",
+      "prerequisiteId": "bt_jE99c_FZKX",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who can say the supplication for Imam al-Mahdi (as) has a way of praying for him to point to when saying what believers do while they wait.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_vi8kDvf5yN",
+      "topicId": "bt_jE99c_FZKX",
+      "prerequisiteId": "bt_uABD_SNnqw",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who can name the twelve Imams (as) knows who the supplication is for.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_QRXgRrgpyq",
+      "topicId": "bt_TdgKKAgnVX",
+      "prerequisiteId": "bt_i5NU33x8bq",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows the five daily prayers knows which prayers the washing is done for.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_qY659RACf5",
+      "topicId": "bt_rjyWZdNEUo",
+      "prerequisiteId": "bt_i5NU33x8bq",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the five daily prayers knows which prayers the washing is done for.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_BzWM294xdC",
+      "topicId": "bt_Yh-aaYoC0d",
+      "prerequisiteId": "bt_xBYX3aJnZI",
+      "graph": "shia",
+      "strength": "hard",
+      "reason": "A child who has named urine and stool among the impure things and how water clears them can then say how to become pure after using the toilet.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_PzXLv437BN",
+      "topicId": "bt_8kzQ3BJumC",
+      "prerequisiteId": "bt_TdgKKAgnVX",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has named the required and sunnah acts of the washing for prayer already knows how to sort the acts of a washing, which the full washing asks next.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_E_Jp0R3b0p",
+      "topicId": "bt_9XeV7vYBsz",
+      "prerequisiteId": "bt_rjyWZdNEUo",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has been marked against a checklist for the washing for prayer knows how to follow the order on a checklist for the full washing.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_0Iu0lCRIKu",
+      "topicId": "bt_3mrP-_sikB",
+      "prerequisiteId": "bt_TdgKKAgnVX",
+      "graph": "sunni",
+      "strength": "hard",
+      "reason": "A child who knows the washing for prayer can follow what the dry washing is done in place of.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_pd5tJfHNc7",
+      "topicId": "bt_MI9wz6TFoe",
+      "prerequisiteId": "bt_i5NU33x8bq",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who can name the five daily prayers knows which prayers they are learning to pray.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_JTWmZ2ZPGA",
+      "topicId": "bt_J0YtpMxQW3",
+      "prerequisiteId": "bt_i5NU33x8bq",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the five daily prayers and their times has in mind the prayers that the call to prayer calls people to.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_fA892LvJQT",
+      "topicId": "bt_dwDMYygSn7",
+      "prerequisiteId": "bt_i5NU33x8bq",
+      "graph": "shia",
+      "strength": "hard",
+      "reason": "A child must know the names of the daily prayers to name which prayer the intention is for.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_RtUc2TNT0E",
+      "topicId": "bt_E3y6I7tRQV",
+      "prerequisiteId": "bt_i5NU33x8bq",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who already names the five daily prayers and their times can follow when the class goes on to name the six required prayers.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_MH17yp5Z33",
+      "topicId": "bt_nO0M-TbYGy",
+      "prerequisiteId": "bt_eouU_1sHNs",
+      "graph": "shia",
+      "strength": "hard",
+      "reason": "A child who has prayed a whole prayer through knows the words said in it before being asked what they mean.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_2LpdLt5Xbm",
+      "topicId": "bt_RG3E7iI3P2",
+      "prerequisiteId": "bt_cIaRjhvcEP",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the names of the Islamic months can follow when the class says the month or time at which a fast is kept.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_Uincg0CcB5",
+      "topicId": "bt_QFI9ghTyUg",
+      "prerequisiteId": "bt_sXHvjVWOSb",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who can give the intention and basic rules of a fast can go on to state the rules, the intention and the timings, and tell required fasts from recommended ones.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_lBmePJUTNc",
+      "topicId": "bt_QFI9ghTyUg",
+      "prerequisiteId": "bt_34B99x87q-",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who can sort acts into required and recommended can use those words to tell required fasts from recommended ones.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_ROS4_bhw7x",
+      "topicId": "bt_yj9T3JMMkt",
+      "prerequisiteId": "bt_RG3E7iI3P2",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows what fasting is and when it is kept knows when the supplication for breaking the fast is said.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_B3VuA23v60",
+      "topicId": "bt_AmAICixqmU",
+      "prerequisiteId": "bt_FxdFeY7oXa",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has named the branches of the faith can see which part of religion following a mujtahid is for.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_HnZ1ny_DEs",
+      "topicId": "bt_AmAICixqmU",
+      "prerequisiteId": "bt_2ZlwA9zKNi",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has named the roots of religion can see which part of religion following a mujtahid is not for.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_5-I7hJT-ge",
+      "topicId": "bt_7h1ikCv1Si",
+      "prerequisiteId": "bt_TdgKKAgnVX",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has named the required and sunnah acts of the washing for prayer already has an act of worship to sort into kinds.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_ykyRUEMVhe",
+      "topicId": "bt_5JuRZtuNY3",
+      "prerequisiteId": "bt_i5NU33x8bq",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the five daily prayers can say that they are among the duties that begin at coming of age.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_taSQ_5WsCw",
+      "topicId": "bt_5JuRZtuNY3",
+      "prerequisiteId": "bt_RG3E7iI3P2",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows what fasting is can say that it is among the duties that begin at coming of age.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_vCif3Kf5fN",
+      "topicId": "bt_lQlvRElEGy",
+      "prerequisiteId": "bt_TdgKKAgnVX",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who can do the washing for prayer knows the occasion on which the supplication for it is said.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl___02U3HYwQ",
+      "topicId": "bt_Q6_it0yl6E",
+      "prerequisiteId": "bt_qUT6YGyHQs",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who already uses the Arabic phrase for asking forgiveness has the idea of asking forgiveness before learning a supplication for it.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_6KO8sm-Fva",
+      "topicId": "bt_cRl1DI0fmu",
+      "prerequisiteId": "bt_D8HT3khqqP",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has learned to visit and comfort the sick knows the occasion the supplication for visiting the sick is said on.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_q5dRzOgR_b",
+      "topicId": "bt_YUnCzSe12i",
+      "prerequisiteId": "bt_cIaRjhvcEP",
+      "graph": "shia",
+      "strength": "hard",
+      "reason": "A child cannot say the month of an Eid without knowing the names of the Islamic months.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

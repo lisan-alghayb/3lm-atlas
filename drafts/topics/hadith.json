@@ -1,0 +1,694 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Hadith, Sunni themes. Each claim says only that a saying on the theme is recorded at that number, read in the hadith-api edition on cdn.jsdelivr.net. No hadith text typed. Not reviewed, not published. Shia candidates held. Checked 2026-11-21: obeying a leader and the five pillars cut (single publisher, theme only).",
+  "topics": [
+    {
+      "id": "bt_-cP4_COHEO",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith on greeting others",
+      "description": "The child learns the class's hadith on greeting others and can say what it means and one way to act on it.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says in their own words what it is about",
+        "Gives a story or example the class used for it",
+        "Names one way to act on it this week"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the hadith they learned on greeting others, then tell you what it means and one thing they will do because of it. Check the wording against their class book; someone who reads Arabic can listen to the Arabic.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying of Prophet Muhammad ﷺ on greeting others, together with generosity, is recorded in Sahih al-Bukhari at no. 28; which hadith the syllabus itself uses on this theme is not identified in the syllabus material read.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 28"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "28"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_BXCoP6Zeri",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith on telling the truth",
+      "description": "The child learns the class's hadith on telling the truth and can say what it means and one way to act on it.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says in their own words what it is about",
+        "Gives a story or example the class used for it",
+        "Names one way to act on it this week"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the hadith they learned on telling the truth, then tell you what it means and one thing they will do because of it. Check the wording against their class book; someone who reads Arabic can listen to the Arabic.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying of Prophet Muhammad ﷺ on honesty and its good results is recorded in Sahih al-Bukhari at no. 6094; which hadith the syllabus itself uses on this theme is not identified in the syllabus material read.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 6094"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "6094"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_wULrJy3hVG",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith on feeding the hungry",
+      "description": "The child learns the class's hadith on feeding the hungry and can say what it means and one way to act on it.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says in their own words what it is about",
+        "Gives a story or example the class used for it",
+        "Names one way to act on it this week"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the hadith they learned on feeding the hungry, then tell you what it means and one thing they will do because of it. Check the wording against their class book; someone who reads Arabic can listen to the Arabic.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying of Prophet Muhammad ﷺ on caring for the hungry, among other good deeds, is recorded in Sahih al-Bukhari at no. 5373; which hadith the syllabus itself uses on this theme is not identified in the syllabus material read.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 5373"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "5373"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_79xGn4xp6J",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith on prayer",
+      "description": "The child learns the class's hadith on prayer and can say what it means and one way to act on it.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says in their own words what it is about",
+        "Gives a story or example the class used for it",
+        "Names one way to act on it this week"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the hadith they learned on prayer, then tell you what it means and one thing they will do because of it. Check the wording against their class book; someone who reads Arabic can listen to the Arabic.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying of Prophet Muhammad ﷺ on prayer at its time, ranked among the best deeds, is recorded in Sahih al-Bukhari at no. 527; which hadith the syllabus itself uses on this theme is not identified in the syllabus material read.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 527"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "527"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_MQzgk-FU2u",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith on helping others",
+      "description": "The child learns the class's hadith on helping others and can say what it means and one way to act on it.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says in their own words what it is about",
+        "Gives a story or example the class used for it",
+        "Names one way to act on it this week"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the hadith they learned on helping others, then tell you what it means and one thing they will do because of it. Check the wording against their class book; someone who reads Arabic can listen to the Arabic.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying of Prophet Muhammad ﷺ on helping fellow Muslims and what follows from it is recorded in Sahih al-Bukhari at no. 2442; which hadith the syllabus itself uses on this theme is not identified in the syllabus material read.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 2442"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "2442"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_kGezRt4z0f",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith on kindness to mothers and parents",
+      "description": "The child learns the class's hadith on kindness to mothers and parents and can say what it means and one way to act on it.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says in their own words what it is about",
+        "Gives a story or example the class used for it",
+        "Names one way to act on it this week"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the hadith they learned on kindness to mothers and parents, then tell you what it means and one thing they will do because of it. Check the wording against their class book; someone who reads Arabic can listen to the Arabic.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying of Prophet Muhammad ﷺ on kindness to one's mother first and then one's father is recorded in Sahih al-Bukhari at no. 5971; which hadith the syllabus itself uses on this theme is not identified in the syllabus material read.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 5971"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "5971"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_qnNfNWB-oh",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith on backbiting",
+      "description": "The child learns the class's hadith on backbiting and can say what it means and one way to act on it.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says in their own words what it is about",
+        "Gives a story or example the class used for it",
+        "Names one way to act on it this week"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the hadith they learned on backbiting, then tell you what it means and one thing they will do because of it. Check the wording against their class book; someone who reads Arabic can listen to the Arabic.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying of Prophet Muhammad ﷺ on what backbiting is is recorded in Sunan Abi Dawud at no. 4874; which hadith the syllabus itself uses on this theme is not identified in the syllabus material read.",
+          "source": {
+            "work": "abu-dawud",
+            "locator": "no. 4874"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "abu-dawud",
+              "number": "4874"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_vUuPl04tRu",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith on friends",
+      "description": "The child learns the class's hadith on friends and can say what it means and one way to act on it.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says in their own words what it is about",
+        "Gives a story or example the class used for it",
+        "Names one way to act on it this week"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the hadith they learned on friends, then tell you what it means and one thing they will do because of it. Check the wording against their class book; someone who reads Arabic can listen to the Arabic.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying of Prophet Muhammad ﷺ on good and bad friends is recorded in Sahih al-Bukhari at no. 5534; which hadith the syllabus itself uses on this theme is not identified in the syllabus material read.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 5534"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "5534"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_jrEwjU80LT",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith on guarding the tongue",
+      "description": "The child learns the class's hadith on guarding the tongue and can say what it means and one way to act on it.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says in their own words what it is about",
+        "Gives a story or example the class used for it",
+        "Names one way to act on it this week"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the hadith they learned on guarding the tongue, then tell you what it means and one thing they will do because of it. Check the wording against their class book; someone who reads Arabic can listen to the Arabic.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying of Prophet Muhammad ﷺ on speaking well or keeping silent is recorded in Sahih al-Bukhari at no. 6018; which hadith the syllabus itself uses on this theme is not identified in the syllabus material read.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 6018"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "6018"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_jlJ9oTIuQF",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith on mercy to others",
+      "description": "The child learns the class's hadith on mercy to others and can say what it means and one way to act on it.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says in their own words what it is about",
+        "Gives a story or example the class used for it",
+        "Names one way to act on it this week"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the hadith they learned on mercy to others, then tell you what it means and one thing they will do because of it. Check the wording against their class book; someone who reads Arabic can listen to the Arabic.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying of Prophet Muhammad ﷺ on showing mercy to people is recorded in Jami' al-Tirmidhi at no. 1924; which hadith the syllabus itself uses on this theme is not identified in the syllabus material read.",
+          "source": {
+            "work": "tirmidhi",
+            "locator": "no. 1924"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "tirmidhi",
+              "number": "1924"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_3GRYLaxhAl",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith on good character",
+      "description": "The child learns the class's hadith on good character and can say what it means and one way to act on it.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says in their own words what it is about",
+        "Gives a story or example the class used for it",
+        "Names one way to act on it this week"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the hadith they learned on good character, then tell you what it means and one thing they will do because of it. Check the wording against their class book; someone who reads Arabic can listen to the Arabic.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying of Prophet Muhammad ﷺ on good character, with a warning about vulgar speech, is recorded in Sahih al-Bukhari at no. 3559; which hadith the syllabus itself uses on this theme is not identified in the syllabus material read.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3559"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3559"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_RGAkTKWsRH",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith on thanking people and Allah",
+      "description": "The child learns the class's hadith on thanking people and Allah and can say what it means and one way to act on it.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says in their own words what it is about",
+        "Gives a story or example the class used for it",
+        "Names one way to act on it this week"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the hadith they learned on thanking people and Allah, then tell you what it means and one thing they will do because of it. Check the wording against their class book; someone who reads Arabic can listen to the Arabic.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying of Prophet Muhammad ﷺ on thanking people as linked to thanking Allah is recorded in Sunan Abi Dawud at no. 4811; which hadith the syllabus itself uses on this theme is not identified in the syllabus material read.",
+          "source": {
+            "work": "abu-dawud",
+            "locator": "no. 4811"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "abu-dawud",
+              "number": "4811"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_nEE4uTLWt0",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith on kindness to neighbours",
+      "description": "The child learns the class's hadith on kindness to neighbours and can say what it means and one way to act on it.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says in their own words what it is about",
+        "Gives a story or example the class used for it",
+        "Names one way to act on it this week"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the hadith they learned on kindness to neighbours, then tell you what it means and one thing they will do because of it. Check the wording against their class book; someone who reads Arabic can listen to the Arabic.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying of Prophet Muhammad ﷺ on treating neighbours well is recorded in Sahih al-Bukhari at no. 6014; which hadith the syllabus itself uses on this theme is not identified in the syllabus material read.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 6014"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "6014"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_0b6pWJbuhP",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith of Jibril",
+      "description": "The child learns the hadith in which Jibril comes to teach the religion, and can say what it is about.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says in their own words what it is about",
+        "Names the things the visitor asked about, as the class taught them",
+        "Names one way to act on it"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you what the hadith of Jibril is about and what the class taught from it. Someone who reads Arabic can listen to the wording.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying about a visitor who asks about faith, Islam and excellence, the hadith the syllabus material names as the hadith of Jibril, is recorded in Sahih al-Bukhari at no. 50; other collections also record it, and which one the class book uses is not identified.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 50"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "50"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_jkt_VlEyk3",
+      "type": "CONCEPTUAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "name": "Learns the hadith on giving and taking bribes",
+      "description": "The child learns the hadith on the giver and taker of bribes, with its meaning, reasons, effects and what to do about it.",
+      "evidence": [
+        "Says the hadith as it was taught in class",
+        "Says what a bribe is, as the class teaches it",
+        "Gives the reasons and effects the class taught",
+        "Says what a person should do about it"
+      ],
+      "assessmentPrompt": "Ask {{name}} what the hadith on bribes teaches, what a bribe is and what the class said a person should do. Check against the class book.",
+      "ageRangeStart": 12,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "A saying denouncing bribery by the giver and the taker is recorded in Jami' al-Tirmidhi at no. 1337; the syllabus material names al-Tirmidhi for this hadith but not the number, so the class book may use another recording.",
+          "source": {
+            "work": "tirmidhi",
+            "locator": "no. 1337"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "tirmidhi",
+              "number": "1337"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "malaysia-kssr-pendidikan-islam-y5-y6"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

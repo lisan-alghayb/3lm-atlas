@@ -1,0 +1,135 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-22: links for the Qur'an and Hadith subject (unit links-quran). Not reviewed, not published. Human reviewers must accept or reject every item.",
+  "dependencies": [
+    {
+      "id": "bl_JndUZv-yyH",
+      "topicId": "bt_BLclYoatxc",
+      "prerequisiteId": "bt_BLliYpwpdp",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can say Surah al-Ikhlas from memory can then say what it means.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_m3aruuErOv",
+      "topicId": "bt_fxkFTQX6Xt",
+      "prerequisiteId": "bt_BLclYoatxc",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has said what one surah means can do the same for other short surahs they know.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_a3CZQgBMud",
+      "topicId": "bt_cc5dPBywcv",
+      "prerequisiteId": "bt_fxkFTQX6Xt",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who can say in simple words what a short surah means is ready to give the meaning of each verse they read.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_273j2Cuulb",
+      "topicId": "bt_cc5dPBywcv",
+      "prerequisiteId": "bt_ut-I4S9799",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child needs to read a few lines from the printed Qur'an before they can read verses and give their meanings.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_SRZceNRqlB",
+      "topicId": "bt_AG7GN9eJvJ",
+      "prerequisiteId": "bt_ojxfQvdadv",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows Surah al-'Asr by heart can think about what it means and how to act on it.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_7eno8H3G4W",
+      "topicId": "bt_AG7GN9eJvJ",
+      "prerequisiteId": "bt_fxkFTQX6Xt",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has practised saying what short surahs mean can go on to say how to act on one.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_7EmYOC0hle",
+      "topicId": "bt__-PdDsFzUB",
+      "prerequisiteId": "bt_FaL918ldcD",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who names the Qur'an as one of Allah's books can say it is a special book and show respect for it.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_Vmmm4_oD8V",
+      "topicId": "bt_FiOudAFQE3",
+      "prerequisiteId": "bt_h20lhpmOUT",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who can join letters and vowels into whole words can then read a word that begins with hamzat al-wasl.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_bdUURcxMjI",
+      "topicId": "bt_79xGn4xp6J",
+      "prerequisiteId": "bt_i5NU33x8bq",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows the five daily prayers and their times can follow a hadith about prayer.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_ufgCGYlNks",
+      "topicId": "bt_vUuPl04tRu",
+      "prerequisiteId": "bt_5mmsUHBJvy",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who can say what makes a good friend can follow a hadith about friends.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_VSU9YAPta9",
+      "topicId": "bt_jrEwjU80LT",
+      "prerequisiteId": "bt_9lX6N5YnCn",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows the manners taught for speaking can follow a hadith about guarding the tongue.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_87_SoU4PQW",
+      "topicId": "bt_kGezRt4z0f",
+      "prerequisiteId": "bt_JTG1ueclZQ",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows ways of showing respect to their parents can follow a hadith about kindness to parents.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_m4cGRZPpi5",
+      "topicId": "bt_RGAkTKWsRH",
+      "prerequisiteId": "bt_WT-Y-_uBir",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who can give examples of thanking people and thanking Allah can follow a hadith about thanking.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

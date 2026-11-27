@@ -1,0 +1,5 @@
+{
+  "_note": "Age Band 6-7 v0.1 slice topic & link audit (2026-11-25): 141 topics (39 claim-bearing topics, 99 classical claims) and 83 links audited via scripts/audit-slice.mjs; 0 C-01..C-05 locator/grade failures; 14 S-13 single-syllabus warnings and 3 L-06 soft-link age-span warnings preserved for explicit human scholar confirmation per FR-004.",
+  "archived": true,
+  "updates": []
+}

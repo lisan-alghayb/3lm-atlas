@@ -1,0 +1,253 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-22: Arabic as a spoken and read language (unit arabic-language). Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; ages only from sources that print a year or grade.",
+  "subject": "Arabic",
+  "statements": [
+    {
+      "id": "bo_uVPNi6tg8G",
+      "subject": "Arabic",
+      "domain": "Listening and speaking",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can greet and introduce themselves in Arabic, take part in a short role-played conversation, and ask and answer simple questions on a familiar topic.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "alkutab-programs"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_eb3RYuF7Bv",
+      "subject": "Arabic",
+      "domain": "Listening and speaking",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can hold a short conversation with a classmate on an everyday topic, and repeat and act out words and sentences they hear.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "malaysia-kssr-bahasa-arab",
+        "alkutab-programs",
+        "cbalb1-arabic-book-description"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_Ah0N0kK2f1",
+      "subject": "Arabic",
+      "domain": "Listening and speaking",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can take part in a spoken discussion in Arabic and say what they think.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_uLHmmyYRBw",
+      "subject": "Arabic",
+      "domain": "Grammar and sentence-making",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can build a simple sentence with a doer, an action and an object, and use masculine and feminine forms.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "australia-acara-arabic-f-10",
+        "madinatul-ilm-arabic-calgary"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_mGd0jh_CdD",
+      "subject": "Arabic",
+      "domain": "Grammar and sentence-making",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can use pronouns, prepositions, \"this\" and \"that\" and possessive forms in sentences, use verbs in the past and the present, and join ideas with \"and\", \"but\" and \"because\".",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "malaysia-kssr-bahasa-arab",
+        "australia-acara-arabic-f-10",
+        "madinatul-ilm-arabic-calgary",
+        "cbalb1-arabic-book-description"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_3NTktwnUMS",
+      "subject": "Arabic",
+      "domain": "Grammar and sentence-making",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can conjugate verbs more fully, change a present verb to the past, and use adverbs of time and place in sentences.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "australia-acara-arabic-f-10"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_4wOAlI1qXs",
+      "subject": "Arabic",
+      "domain": "Understanding what is read",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can read a short text in Arabic and answer questions about it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "australia-acara-arabic-f-10"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_PeXE2LcK0v",
+      "subject": "Arabic",
+      "domain": "Understanding what is read",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can read a text in Arabic, show they understood it, and say in their own words what it is about.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "alameen-arabic-scheme-of-work",
+        "alsagoff-arabic-primary-6"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_rGPpNobIti",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can name more everyday things in Arabic by theme, such as clothes and the days and times of the day.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "malaysia-kssr-bahasa-arab",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "darul-arqam-arabic-scope-sequence"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_A7Md-9Hs0O",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can name things in Arabic in more areas of daily life, such as travel and hobbies.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "malaysia-kssr-bahasa-arab",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "darul-arqam-arabic-scope-sequence"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_fyYKolfpno",
+      "subject": "Arabic",
+      "domain": "Writing Arabic letters and words",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can write a short paragraph in Arabic.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "madinatul-ilm-arabic-calgary",
+        "furqaan-academy-elementary-guide"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_iCRWIW-VoC",
+      "subject": "Arabic",
+      "domain": "Writing Arabic letters and words",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can write a longer text of linked paragraphs in Arabic, following the rules of spelling and punctuation.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "alameen-arabic-scheme-of-work",
+        "alsagoff-arabic-primary-6",
+        "australia-acara-arabic-f-10",
+        "furqaan-academy-elementary-guide"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

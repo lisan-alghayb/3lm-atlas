@@ -1,0 +1,14 @@
+{
+  "_note": "Historical curation updates already merged into data/; archived so future merges do not replay stale overwrites.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bo_C4UzDTEZvD",
+      "set": {
+        "summary": "A child learns what wudu involves and what ends it, what najasah (impurity) is, and ghusl, following the rulings of Ayatullah Sistani.",
+        "difference": "The Sunni notes add tayammum at this age."
+      },
+      "why": "Coming of age now has its own strand (statement bo_zrTDGf8kAo), so the clause on bulugh is removed here; nothing else changes."
+    }
+  ]
+}

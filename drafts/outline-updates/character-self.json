@@ -1,0 +1,83 @@
+{
+  "_note": "Historical curation updates already merged into data/; archived so future merges do not replay stale overwrites.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bo_vbK93sOCtV",
+      "set": {
+        "summary": "By the end of ages 6 to 7, a child can give examples of good words, honesty, thanking people and Allah, and noticing their own faults, as taught at this age.",
+        "drawnFrom": [
+          "iqra-weekend-catalogue",
+          "indonesia-pai-2022",
+          "singapore-muis-alive",
+          "pakistan-snc-islamiyat",
+          "an-nasihah-syllabus-chart",
+          "talimi-board-kzn",
+          "icm-weekend-school-maryland",
+          "weekend-learning-publishers"
+        ]
+      },
+      "why": "Honesty at 6 to 7 rests on Pakistan grade 1, An Nasihah C1 and C2, Ta'limi Board grade 1 and ICM grade 2. Thanking people and Allah (Pakistan grade 1, An Nasihah C2, Weekend Learning Level 1) is added here because it is Sunni-side only at this age, so no separate statement is made."
+    },
+    {
+      "id": "bo_jEHh4t5fFm",
+      "set": {
+        "summary": "By the end of ages 6 to 7, a child can name a quality taught as belonging to Prophet Muhammad ﷺ and a few things he did each day, and say how to follow one of them.",
+        "drawnFrom": [
+          "singapore-muis-alive",
+          "pakistan-snc-islamiyat"
+        ]
+      },
+      "why": "Pakistan grades 1 and 2 teach his truthfulness, trustworthiness, gentleness and mercy as qualities to follow."
+    },
+    {
+      "id": "bo_n9GPGAl3sT",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "safar-learn-about-islam",
+          "pakistan-snc-islamiyat"
+        ]
+      },
+      "why": "Pakistan grade 3 names qualities (tolerance, patience) taught from his example at this age."
+    },
+    {
+      "id": "bo_K6OdcxQfj9",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "pakistan-snc-islamiyat",
+          "an-nasihah-syllabus-chart",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "An Nasihah C6 to C8 and ICM Grade 7 teach his character at about this age."
+    },
+    {
+      "id": "bo_z7Bnxk9b5o",
+      "set": {
+        "drawnFrom": [
+          "iqra-weekend-catalogue",
+          "canada-school-grade-1-8",
+          "safar-learn-about-islam",
+          "icm-weekend-school-maryland",
+          "an-nasihah-syllabus-chart",
+          "pakistan-snc-islamiyat"
+        ]
+      },
+      "why": "ICM Grade 5 teaches controlling anger. An Nasihah and Pakistan are added because they teach patience at 10 to 11 (moved here from the shared statement bo_N_BmmqgqST)."
+    },
+    {
+      "id": "bo_a7TLZ5Hi2M",
+      "set": {
+        "drawnFrom": [
+          "canada-school-grade-1-8",
+          "pakistan-snc-islamiyat",
+          "iqra-weekend-catalogue",
+          "an-nasihah-syllabus-chart"
+        ]
+      },
+      "why": "An Nasihah C2 and C3 teach keeping promises and speaking the truth."
+    }
+  ]
+}

@@ -1,0 +1,4825 @@
+{
+  "version": "v1",
+  "anchorSeries": [
+    {
+      "referenceSlug": "safar-learn-about-islam",
+      "tradition": "sunni",
+      "shortLabel": "Safar: Learn about Islam",
+      "defaultGranularity": "unit",
+      "levels": [
+        "Book 1",
+        "Book 2",
+        "Book 3",
+        "Book 4",
+        "Book 5",
+        "Book 6",
+        "Book 7"
+      ]
+    },
+    {
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "tradition": "sunni",
+      "shortLabel": "An Nasihah: Islamic Curriculum",
+      "defaultGranularity": "unit",
+      "levels": [
+        "Coursebook 1",
+        "Coursebook 2",
+        "Coursebook 3",
+        "Coursebook 4",
+        "Coursebook 5",
+        "Coursebook 6",
+        "Coursebook 7",
+        "Coursebook 8"
+      ]
+    },
+    {
+      "referenceSlug": "wf-tarbiyah",
+      "tradition": "shia",
+      "shortLabel": "MCE: Tarbiyah Curriculum",
+      "defaultGranularity": "unit",
+      "levels": [
+        "Band C (Ages 6-7)",
+        "Band D (Ages 8-9)",
+        "Band E (Ages 10-11)",
+        "Band F (Age 12)"
+      ]
+    },
+    {
+      "referenceSlug": "kisa-steps-to-perfection",
+      "tradition": "shia",
+      "shortLabel": "Al-Kisa: Steps to Perfection",
+      "defaultGranularity": "grade",
+      "levels": [
+        "Grade 1",
+        "Grade 2",
+        "Grade 3",
+        "Grade 4",
+        "Grade 5",
+        "Grade 6",
+        "Grade 7"
+      ]
+    }
+  ],
+  "mappings": [
+    {
+      "topicId": "bt__RVBHpq8xJ",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-fasting-charity-and-pilgrimage",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_-1KF-rr2fD",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_-cP4_COHEO",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-hadith",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_-Ssk3bqLm1",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-seerah",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_-zYAB7cQiB",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-dealing-with-others",
+      "level": "Coursebook 6",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_0b6pWJbuhP",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-hadith",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_17QLkll2LD",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_1g7sdsgNlZ",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-fasting-charity-and-pilgrimage",
+      "level": "Coursebook 6",
+      "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_2ibNQQ1ftI",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_3GRYLaxhAl",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-hadith",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_3mrP-_sikB",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-purification",
+      "level": "Coursebook 6",
+      "unitOrLesson": "Worship and Rulings: Purification",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_4jaoHBC1kA",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-the-hereafter",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Beliefs: The Hereafter",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_54wcxTSDio",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+      "level": "Coursebook 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_5jdYyWuKfh",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-seerah",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_5klewrFrZO",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_5mmsUHBJvy",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-dealing-with-others",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_5SH99AI8Ju",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-dealing-with-others",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_6072bfIyUD",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-distinctive-creed-and-pillars",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_60c4pFuryV",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-stories-of-the-prophets",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_79xGn4xp6J",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-hadith",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_7h1ikCv1Si",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-classifying-acts-and-following-a-scholar",
+      "level": "Coursebook 6",
+      "unitOrLesson": "Worship and Rulings: Classifying acts and following a scholar",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_8kzQ3BJumC",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-purification",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Worship and Rulings: Purification",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_9lX6N5YnCn",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-manners",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Character: Manners",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_9slndsxjQW",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_ba__HmCpyE",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_bEoXJhV9d1",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-seerah",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_bNm4o3Q4sM",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_buqxX2AcSe",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_BXCoP6Zeri",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-hadith",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_CEjWKDjbGT",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+      "level": "Coursebook 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_cgKgaFvJgb",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_chER89zRdk",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-manners",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Character: Manners",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_cVzdckIwQh",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-manners",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Character: Manners",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_D8HT3khqqP",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-dealing-with-others",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_dYqaQPXZj9",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-dealing-with-others",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_EkWEF7Q9Y_",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-seerah",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_faAxKERKf4",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-seerah",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_FaL918ldcD",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-prophets-and-revelation",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Beliefs: Prophets and revelation",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_gnBPxsdXX2",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-health-animals-and-the-environment",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Character: Health, animals and the environment",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_h5WJJncoLM",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_HmmdnSvsRb",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_HR8ZCzqjUq",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-knowing-and-bettering-oneself",
+      "level": "Coursebook 6",
+      "unitOrLesson": "Character: Knowing and bettering oneself",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_hsugIKWtrS",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c3-seerah",
+      "level": "Coursebook 3",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_i_0g5o3vj-",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_I3Du7TLy31",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_jkt_VlEyk3",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c8-hadith",
+      "level": "Coursebook 8",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_jlJ9oTIuQF",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-hadith",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_jNDo9iM0qW",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-dealing-with-others",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_jpIJ3gGapu",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-seerah",
+      "level": "Coursebook 2",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_jrEwjU80LT",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-hadith",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Js9vx59J_0",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-following-the-prophets-example",
+      "level": "Coursebook 6",
+      "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_JTG1ueclZQ",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-dealing-with-others",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_k5cjuF0s5A",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-knowing-and-bettering-oneself",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Character: Knowing and bettering oneself",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_KDejV6n_oN",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-knowing-and-bettering-oneself",
+      "level": "Coursebook 6",
+      "unitOrLesson": "Character: Knowing and bettering oneself",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Kg55ta6SQ2",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+      "level": "Coursebook 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_kGezRt4z0f",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-hadith",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Ll_uKyZ48D",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-distinctive-creed-and-pillars",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_lQf5VmnGkj",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-dealing-with-others",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_lvcu84Ftx5",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-later-history",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_M01IyA1yry",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-dealing-with-others",
+      "level": "Coursebook 6",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_mB17g9Al0x",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-stories-of-the-prophets",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_MI9wz6TFoe",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-prayer",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Worship and Rulings: Prayer",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_mnFm-TEH3S",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-stories-of-the-prophets",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_MQzgk-FU2u",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-hadith",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_nEE4uTLWt0",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-hadith",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_NlUk6oO3ja",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c5-manners",
+      "level": "Coursebook 5",
+      "unitOrLesson": "Character: Manners",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_noBhwaxMBE",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-seerah",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_ntFvPgyka3",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Nwqp3RDxYB",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c5-stories-of-the-prophets",
+      "level": "Coursebook 5",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_o99MJD6nEe",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-prophets-and-revelation",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Beliefs: Prophets and revelation",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_okThb_67M-",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-seerah",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_P4aetjZI_Y",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-seerah",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_p9OJ9cFR3v",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-prayer",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Worship and Rulings: Prayer",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_prH7Xlt_-o",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c5-dealing-with-others",
+      "level": "Coursebook 5",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_pWHvJWHc7f",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-stories-of-the-prophets",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Q7zuM9U-F5",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-the-hereafter",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Beliefs: The Hereafter",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_qa33EbenJg",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-dealing-with-others",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_qaBzPRZWxH",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-distinctive-creed-and-pillars",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_QlJcUroEUa",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+      "level": "Coursebook 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_qMG83GLslR",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-stories-of-the-prophets",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_qMyEVC-HVQ",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-later-history",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_qnNfNWB-oh",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-hadith",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_QnRnpiwiix",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-dealing-with-others",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_qUEjnaTGTj",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-dealing-with-others",
+      "level": "Coursebook 6",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_r7ia3ooq-V",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-dealing-with-others",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_R94AbNCOku",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+      "level": "Coursebook 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_rBN_cgFMiP",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+      "level": "Coursebook 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_rFDvfDauIt",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-seerah",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_RG3E7iI3P2",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-fasting-charity-and-pilgrimage",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_RGAkTKWsRH",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-hadith",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_RRZ-U_krUa",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-knowing-and-bettering-oneself",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Character: Knowing and bettering oneself",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_RyQOrFMEvO",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_sBotrxBi--",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-distinctive-creed-and-pillars",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_t2gHzKjOUQ",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+      "level": "Coursebook 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_T3jALO-pVX",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-later-history",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_TdgKKAgnVX",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-purification",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Worship and Rulings: Purification",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_TOhwXhIbST",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-stories-of-the-prophets",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_u0s0d_l494",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c3-seerah",
+      "level": "Coursebook 3",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_U7I5grfOJz",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-seerah",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_u7wXb5RqEf",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_u909ssFFns",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+      "level": "Coursebook 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_UpztRYpADC",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_vUuPl04tRu",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-hadith",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_w9Nik-I8sB",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-the-hereafter",
+      "level": "Coursebook 4",
+      "unitOrLesson": "Beliefs: The Hereafter",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_W9y6tJiYp9",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_WLu4DXp4py",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_wLwkbGiZ-6",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-seerah",
+      "level": "Coursebook 2",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_wOcaZ3r8Ix",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-following-the-prophets-example",
+      "level": "Coursebook 6",
+      "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_WOYtL5jQkx",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-seerah",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_WT-Y-_uBir",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-knowing-and-bettering-oneself",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Character: Knowing and bettering oneself",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_WtzE7wfe9L",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-manners",
+      "level": "Coursebook 6",
+      "unitOrLesson": "Character: Manners",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_wULrJy3hVG",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-hadith",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_XFjBjDV8ka",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-seerah",
+      "level": "Coursebook 2",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_XhtW2Eqqgg",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_XqFNFpLzEB",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-seerah",
+      "level": "Coursebook 2",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Y5moU3b0Zh",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-stories-of-the-prophets",
+      "level": "Coursebook 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_YGm07R6ytN",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-knowing-and-bettering-oneself",
+      "level": "Coursebook 6",
+      "unitOrLesson": "Character: Knowing and bettering oneself",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_yRCqopH4oc",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-prophets-and-revelation",
+      "level": "Coursebook 2",
+      "unitOrLesson": "Beliefs: Prophets and revelation",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_yWYtntj0Ct",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_zcaUKZTWXv",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c2-seerah",
+      "level": "Coursebook 2",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_zEAZFjzWfp",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c4-stories-of-the-prophets",
+      "level": "Coursebook 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_zZs5bK7C-c",
+      "referenceSlug": "an-nasihah-syllabus-chart",
+      "code": "an-nasihah-syllabus-chart:c6-seerah",
+      "level": "Coursebook 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_-1KF-rr2fD",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g6-seerah",
+      "level": "Grade 6",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_-q4PfESF0B",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-vocabulary",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_-Ssk3bqLm1",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g4-seerah",
+      "level": "Grade 4",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_-YHs9GzzrM",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-later-history",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_-zYAB7cQiB",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-dealing-with-others",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_17QLkll2LD",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-seerah",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_2ibNQQ1ftI",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g6-stories-of-the-prophets",
+      "level": "Grade 6",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_2ZlwA9zKNi",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-distinctive-creed-and-pillars",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_34B99x87q-",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-classifying-acts-and-following-a-scholar",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_3tbKusRylR",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-vocabulary",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_3TINb_Hgmd",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-distinctive-creed-and-pillars",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_4a5B-6AhvZ",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g2-seerah",
+      "level": "Grade 2",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_4jaoHBC1kA",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-the-hereafter",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_54wcxTSDio",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_55s2ljQqGe",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-vocabulary",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_5jbcdzvQZk",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g6-coming-of-age",
+      "level": "Grade 6",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_5jdYyWuKfh",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-seerah",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_5JuRZtuNY3",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-coming-of-age",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_5mmsUHBJvy",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-dealing-with-others",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_60c4pFuryV",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g4-stories-of-the-prophets",
+      "level": "Grade 4",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_717IXFsPxr",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g4-later-history",
+      "level": "Grade 4",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_9wKsvsmAbU",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-festivals-and-the-calendar",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_9XeV7vYBsz",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-purification",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_AmAICixqmU",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-classifying-acts-and-following-a-scholar",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_bEoXJhV9d1",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g4-seerah",
+      "level": "Grade 4",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_BGODoe9uWO",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-later-history",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_buqxX2AcSe",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g4-seerah",
+      "level": "Grade 4",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_BvS_Xd6ZA_",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-distinctive-creed-and-pillars",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_CEjWKDjbGT",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g6-stories-of-the-prophets",
+      "level": "Grade 6",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_cgKgaFvJgb",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g6-seerah",
+      "level": "Grade 6",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_chER89zRdk",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-manners",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_cIaRjhvcEP",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-festivals-and-the-calendar",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_D8HT3khqqP",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g2-dealing-with-others",
+      "level": "Grade 2",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_dwDMYygSn7",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-prayer",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_dYqaQPXZj9",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-dealing-with-others",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_E3y6I7tRQV",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-prayer",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_e8RhMO1WY2",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g7-later-history",
+      "level": "Grade 7",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_EkWEF7Q9Y_",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-seerah",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_eouU_1sHNs",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-prayer",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_eU7rbD_YNK",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-distinctive-creed-and-pillars",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_Fohv9sa15K",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g4-later-history",
+      "level": "Grade 4",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_fUwkZbGxzw",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-later-history",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_FWwCFwinMf",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-vocabulary",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_FxdFeY7oXa",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-distinctive-creed-and-pillars",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_GKKmvYHr91",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-later-history",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_haqfHilO3Z",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-following-the-prophets-example",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_I3Du7TLy31",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g6-seerah",
+      "level": "Grade 6",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_i5NU33x8bq",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-prayer",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_IlIxj9yfh4",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-prophets-and-revelation",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_J0YtpMxQW3",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g2-prayer",
+      "level": "Grade 2",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_JHKFu7D8GI",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-later-history",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_jNDo9iM0qW",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g2-dealing-with-others",
+      "level": "Grade 2",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_JTG1ueclZQ",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-dealing-with-others",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_k5cjuF0s5A",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-knowing-and-bettering-oneself",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_k5LMZAQoVw",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_Kg55ta6SQ2",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-stories-of-the-prophets",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_KN75zQ4Rm1",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-knowing-and-bettering-oneself",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_kpYjBoHnMc",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_l-WfBklaYd",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g2-seerah",
+      "level": "Grade 2",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_l4xSHZHvZG",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-later-history",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_lCGbZAOnZ1",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g2-stories-of-the-prophets",
+      "level": "Grade 2",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_lFRekCvqkt",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-the-hereafter",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_lQf5VmnGkj",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-dealing-with-others",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_LugP0MmUET",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-prayer",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_M01IyA1yry",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-dealing-with-others",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_mB17g9Al0x",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g4-stories-of-the-prophets",
+      "level": "Grade 4",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_mnFm-TEH3S",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_n908S-R-Ez",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-vocabulary",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_NEV10VGLJ2",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-later-history",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_NlUk6oO3ja",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g6-manners",
+      "level": "Grade 6",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_NNUkpeWhyL",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-festivals-and-the-calendar",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_nO0M-TbYGy",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-prayer",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_noBhwaxMBE",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-seerah",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_ntFvPgyka3",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g6-stories-of-the-prophets",
+      "level": "Grade 6",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_Nwqp3RDxYB",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g7-stories-of-the-prophets",
+      "level": "Grade 7",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_o99MJD6nEe",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-prophets-and-revelation",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_okThb_67M-",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-seerah",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_opwNnrX9SF",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g6-seerah",
+      "level": "Grade 6",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_p0kt6CkyBz",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g6-seerah",
+      "level": "Grade 6",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_P4aetjZI_Y",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g2-seerah",
+      "level": "Grade 2",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_pqYq3ypVsS",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-later-history",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_prH7Xlt_-o",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g4-dealing-with-others",
+      "level": "Grade 4",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_PS7518v1rh",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-later-history",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_pWHvJWHc7f",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-stories-of-the-prophets",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_Q6_it0yl6E",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-duas",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_Q7zuM9U-F5",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-the-hereafter",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_qa33EbenJg",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-dealing-with-others",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_QlJcUroEUa",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g2-stories-of-the-prophets",
+      "level": "Grade 2",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_qMG83GLslR",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-stories-of-the-prophets",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_Qrk-lcDS6d",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-vocabulary",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_qUEjnaTGTj",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-dealing-with-others",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_qUT6YGyHQs",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-vocabulary",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_R94AbNCOku",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-stories-of-the-prophets",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_rBN_cgFMiP",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_rFDvfDauIt",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g4-seerah",
+      "level": "Grade 4",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_rjyWZdNEUo",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-purification",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_RRZ-U_krUa",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g4-knowing-and-bettering-oneself",
+      "level": "Grade 4",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_sEgo3I7hgy",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-distinctive-creed-and-pillars",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_Sgnp2nxQfw",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-seerah",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_t2gHzKjOUQ",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_TOhwXhIbST",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-stories-of-the-prophets",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_ts_7HklrXF",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-fasting-charity-and-pilgrimage",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_U-HnYxEhE6",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-prayer",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_u3VZxCLR55",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-vocabulary",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_U6UlSwr1Mz",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-later-history",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_U7I5grfOJz",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-seerah",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_u7wXb5RqEf",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g6-stories-of-the-prophets",
+      "level": "Grade 6",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_u909ssFFns",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_uABD_SNnqw",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-later-history",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_UixAwzWXLk",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-later-history",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_UpztRYpADC",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g6-seerah",
+      "level": "Grade 6",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_uqEPhU5i3K",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-god-and-his-oneness",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_VxsEttksGf",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-later-history",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_w9Nik-I8sB",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-the-hereafter",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_W9y6tJiYp9",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g4-stories-of-the-prophets",
+      "level": "Grade 4",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_WG1qdE6Eq8",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-vocabulary",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_WOYtL5jQkx",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-seerah",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_Wp8EoTZyJp",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g6-seerah",
+      "level": "Grade 6",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_Wpxx4tSE2w",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-vocabulary",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_WtzE7wfe9L",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g6-manners",
+      "level": "Grade 6",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_xBYX3aJnZI",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g2-purification",
+      "level": "Grade 2",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_XFjBjDV8ka",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g4-seerah",
+      "level": "Grade 4",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_XhtW2Eqqgg",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g4-seerah",
+      "level": "Grade 4",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_y53SNWwIps",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-later-history",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_Y5moU3b0Zh",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-stories-of-the-prophets",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_YGm07R6ytN",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-knowing-and-bettering-oneself",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_Yh-aaYoC0d",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-purification",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_ytzDwXV-jR",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g3-later-history",
+      "level": "Grade 3",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_YUnCzSe12i",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g1-festivals-and-the-calendar",
+      "level": "Grade 1",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_YuOYwTXVDP",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-purification",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_yWYtntj0Ct",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g5-seerah",
+      "level": "Grade 5",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_zcaUKZTWXv",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g2-seerah",
+      "level": "Grade 2",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt_zEAZFjzWfp",
+      "referenceSlug": "kisa-steps-to-perfection",
+      "code": "kisa-steps-to-perfection:g2-stories-of-the-prophets",
+      "level": "Grade 2",
+      "unitOrLesson": null,
+      "granularity": "grade"
+    },
+    {
+      "topicId": "bt__RVBHpq8xJ",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-fasting-charity-and-pilgrimage",
+      "level": "Book 2",
+      "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_-1KF-rr2fD",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_-Ssk3bqLm1",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-seerah",
+      "level": "Book 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_0b6pWJbuhP",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-hadith",
+      "level": "Book 2",
+      "unitOrLesson": "Qur'an and Hadith: Hadith",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_0we7KSSj07",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-reading-the-script",
+      "level": "Book 2",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_0zrpaUD86O",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-reading-the-script",
+      "level": "Book 2",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_13TMpOIdM8",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+      "level": "Book 2",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_17QLkll2LD",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_1g7sdsgNlZ",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-fasting-charity-and-pilgrimage",
+      "level": "Book 6",
+      "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_1rw0S4LNOD",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-duas",
+      "level": "Book 2",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_1uJBbIRuxK",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-reading-the-script",
+      "level": "Book 6",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_29KhDJ21ct",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-reading-the-script",
+      "level": "Book 2",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_2gnUrF4Kym",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-prayer",
+      "level": "Book 2",
+      "unitOrLesson": "Worship and Rulings: Prayer",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_2ibNQQ1ftI",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+      "level": "Book 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_3mrP-_sikB",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-purification",
+      "level": "Book 6",
+      "unitOrLesson": "Worship and Rulings: Purification",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_4jaoHBC1kA",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-the-hereafter",
+      "level": "Book 2",
+      "unitOrLesson": "Beliefs: The Hereafter",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_54wcxTSDio",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+      "level": "Book 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_5jdYyWuKfh",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-seerah",
+      "level": "Book 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_5klewrFrZO",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+      "level": "Book 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_5mmsUHBJvy",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-dealing-with-others",
+      "level": "Book 2",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_5SH99AI8Ju",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-dealing-with-others",
+      "level": "Book 4",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_5Th7z0KuTa",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-reciting",
+      "level": "Book 4",
+      "unitOrLesson": "Qur'an and Hadith: Reciting",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_6072bfIyUD",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-distinctive-creed-and-pillars",
+      "level": "Book 2",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_60c4pFuryV",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-stories-of-the-prophets",
+      "level": "Book 6",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_6z6JYyy1iV",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+      "level": "Book 2",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_7DBw6EY4ks",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-reading-the-script",
+      "level": "Book 2",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_7h1ikCv1Si",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-classifying-acts-and-following-a-scholar",
+      "level": "Book 6",
+      "unitOrLesson": "Worship and Rulings: Classifying acts and following a scholar",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_7Lvayy3Vsa",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+      "level": "Book 2",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_8kzQ3BJumC",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-purification",
+      "level": "Book 4",
+      "unitOrLesson": "Worship and Rulings: Purification",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_9lX6N5YnCn",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-manners",
+      "level": "Book 2",
+      "unitOrLesson": "Character: Manners",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_9slndsxjQW",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_AG7GN9eJvJ",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-understanding-chosen-verses",
+      "level": "Book 6",
+      "unitOrLesson": "Qur'an and Hadith: Understanding chosen verses",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_AQEoc6SxND",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-reading-the-script",
+      "level": "Book 4",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_AVlj74TxzR",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-reading-the-script",
+      "level": "Book 4",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_ba__HmCpyE",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_bEoXJhV9d1",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-seerah",
+      "level": "Book 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_BLliYpwpdp",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+      "level": "Book 2",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_bNm4o3Q4sM",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+      "level": "Book 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_BqSKpyqiI9",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-lawful-and-unlawful",
+      "level": "Book 2",
+      "unitOrLesson": "Worship and Rulings: Lawful and unlawful",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_buqxX2AcSe",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_cc5dPBywcv",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-understanding-chosen-verses",
+      "level": "Book 6",
+      "unitOrLesson": "Qur'an and Hadith: Understanding chosen verses",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_CEjWKDjbGT",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+      "level": "Book 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_cgKgaFvJgb",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_chER89zRdk",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-manners",
+      "level": "Book 2",
+      "unitOrLesson": "Character: Manners",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_cIaRjhvcEP",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-festivals-and-the-calendar",
+      "level": "Book 2",
+      "unitOrLesson": "Worship and Rulings: Festivals and the calendar",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_cRl1DI0fmu",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-duas",
+      "level": "Book 6",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_cVzdckIwQh",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-manners",
+      "level": "Book 2",
+      "unitOrLesson": "Character: Manners",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_D8HT3khqqP",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-dealing-with-others",
+      "level": "Book 4",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_dfpd8lQVhv",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-following-the-prophets-example",
+      "level": "Book 4",
+      "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_dhXS4nMiNo",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-duas",
+      "level": "Book 2",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_dYqaQPXZj9",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-dealing-with-others",
+      "level": "Book 4",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_EkWEF7Q9Y_",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-seerah",
+      "level": "Book 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_faAxKERKf4",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-seerah",
+      "level": "Book 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_FaL918ldcD",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-prophets-and-revelation",
+      "level": "Book 2",
+      "unitOrLesson": "Beliefs: Prophets and revelation",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_foaR60YNkJ",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+      "level": "Book 2",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_goCAvcLZO1",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-the-hereafter",
+      "level": "Book 2",
+      "unitOrLesson": "Beliefs: The Hereafter",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_h20lhpmOUT",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-reading-the-script",
+      "level": "Book 2",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_h5WJJncoLM",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_HmmdnSvsRb",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_HR8ZCzqjUq",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-knowing-and-bettering-oneself",
+      "level": "Book 6",
+      "unitOrLesson": "Character: Knowing and bettering oneself",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_hsugIKWtrS",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b3-seerah",
+      "level": "Book 3",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_hy9Lj-bUWh",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-god-and-his-oneness",
+      "level": "Book 4",
+      "unitOrLesson": "Beliefs: God and His oneness",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_i_0g5o3vj-",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+      "level": "Book 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_I3Du7TLy31",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_i5NU33x8bq",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-prayer",
+      "level": "Book 2",
+      "unitOrLesson": "Worship and Rulings: Prayer",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_IlIxj9yfh4",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-prophets-and-revelation",
+      "level": "Book 4",
+      "unitOrLesson": "Beliefs: Prophets and revelation",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_IqmXFtjAES",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-reading-the-script",
+      "level": "Book 6",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_IYvGb5SYEa",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+      "level": "Book 2",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_jA5i7Cg5-v",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-duas",
+      "level": "Book 2",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_JLnLEfn72d",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-reading-the-script",
+      "level": "Book 2",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_jNDo9iM0qW",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-dealing-with-others",
+      "level": "Book 4",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_jpIJ3gGapu",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-seerah",
+      "level": "Book 2",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Js9vx59J_0",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-following-the-prophets-example",
+      "level": "Book 6",
+      "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_JTG1ueclZQ",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-dealing-with-others",
+      "level": "Book 4",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_K2-wJdlb9v",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-reading-the-script",
+      "level": "Book 6",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_k5LMZAQoVw",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+      "level": "Book 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_KDejV6n_oN",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-knowing-and-bettering-oneself",
+      "level": "Book 6",
+      "unitOrLesson": "Character: Knowing and bettering oneself",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Kg55ta6SQ2",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+      "level": "Book 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Klc8UetI7O",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-reading-the-script",
+      "level": "Book 2",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_kpYjBoHnMc",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+      "level": "Book 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_KzZ6QJ0DhU",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-reading-the-script",
+      "level": "Book 4",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_lCGbZAOnZ1",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+      "level": "Book 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_LEMv4BsdEB",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-duas",
+      "level": "Book 2",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_lFRekCvqkt",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-the-hereafter",
+      "level": "Book 2",
+      "unitOrLesson": "Beliefs: The Hereafter",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Ll_uKyZ48D",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-distinctive-creed-and-pillars",
+      "level": "Book 2",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_LpRaXBhGlW",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+      "level": "Book 2",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_lQf5VmnGkj",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-dealing-with-others",
+      "level": "Book 2",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_lQlvRElEGy",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-duas",
+      "level": "Book 4",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_LRgU2zRzGJ",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-duas",
+      "level": "Book 2",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_lvcu84Ftx5",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-later-history",
+      "level": "Book 4",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_mB17g9Al0x",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-stories-of-the-prophets",
+      "level": "Book 6",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_MI9wz6TFoe",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-prayer",
+      "level": "Book 2",
+      "unitOrLesson": "Worship and Rulings: Prayer",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_mKIVOvC7Mn",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-later-history",
+      "level": "Book 4",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_mnFm-TEH3S",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-stories-of-the-prophets",
+      "level": "Book 6",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_nAUxe-Zh6f",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-reading-the-script",
+      "level": "Book 2",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_NlUk6oO3ja",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b5-manners",
+      "level": "Book 5",
+      "unitOrLesson": "Character: Manners",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_noBhwaxMBE",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-seerah",
+      "level": "Book 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_ntFvPgyka3",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+      "level": "Book 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_NTVa6CGOx_",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+      "level": "Book 2",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Nwqp3RDxYB",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b5-stories-of-the-prophets",
+      "level": "Book 5",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_O6TygPrKCH",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-reading-the-script",
+      "level": "Book 2",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_o99MJD6nEe",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-prophets-and-revelation",
+      "level": "Book 2",
+      "unitOrLesson": "Beliefs: Prophets and revelation",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_ojxfQvdadv",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+      "level": "Book 2",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_okThb_67M-",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-seerah",
+      "level": "Book 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Osjz9PkfJg",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-following-the-prophets-example",
+      "level": "Book 4",
+      "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_oU8oy3VLsd",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-duas",
+      "level": "Book 4",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_P4aetjZI_Y",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-seerah",
+      "level": "Book 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_p9OJ9cFR3v",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-prayer",
+      "level": "Book 4",
+      "unitOrLesson": "Worship and Rulings: Prayer",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_pbl7lvQon_",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-duas",
+      "level": "Book 4",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_prH7Xlt_-o",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b5-dealing-with-others",
+      "level": "Book 5",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_pWHvJWHc7f",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-stories-of-the-prophets",
+      "level": "Book 6",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Q6_it0yl6E",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-duas",
+      "level": "Book 6",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Q7zuM9U-F5",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-the-hereafter",
+      "level": "Book 4",
+      "unitOrLesson": "Beliefs: The Hereafter",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_qa33EbenJg",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-dealing-with-others",
+      "level": "Book 2",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_qaBzPRZWxH",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-distinctive-creed-and-pillars",
+      "level": "Book 4",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_QlJcUroEUa",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+      "level": "Book 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_qMG83GLslR",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-stories-of-the-prophets",
+      "level": "Book 6",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_qMyEVC-HVQ",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-later-history",
+      "level": "Book 4",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_QnRnpiwiix",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-dealing-with-others",
+      "level": "Book 2",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_r7ia3ooq-V",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-dealing-with-others",
+      "level": "Book 4",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_R8SxkYkaQL",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-god-and-his-oneness",
+      "level": "Book 2",
+      "unitOrLesson": "Beliefs: God and His oneness",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_R94AbNCOku",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+      "level": "Book 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_rBN_cgFMiP",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+      "level": "Book 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_rFDvfDauIt",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-seerah",
+      "level": "Book 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_RG3E7iI3P2",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-fasting-charity-and-pilgrimage",
+      "level": "Book 4",
+      "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_rR-B2L6sNo",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-reading-the-script",
+      "level": "Book 2",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_RRZ-U_krUa",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-knowing-and-bettering-oneself",
+      "level": "Book 4",
+      "unitOrLesson": "Character: Knowing and bettering oneself",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_RYhEuLAXbo",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-reading-the-script",
+      "level": "Book 4",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_RyQOrFMEvO",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_sBotrxBi--",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-distinctive-creed-and-pillars",
+      "level": "Book 4",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_ShN5_7uPE9",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-reciting",
+      "level": "Book 6",
+      "unitOrLesson": "Qur'an and Hadith: Reciting",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_sLIPBbzc2T",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-reading-the-script",
+      "level": "Book 2",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_t2gHzKjOUQ",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+      "level": "Book 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_T3jALO-pVX",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-later-history",
+      "level": "Book 4",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_t4Igb5kU7p",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+      "level": "Book 2",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_TdgKKAgnVX",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-purification",
+      "level": "Book 2",
+      "unitOrLesson": "Worship and Rulings: Purification",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_TOhwXhIbST",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-stories-of-the-prophets",
+      "level": "Book 6",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_TWFNthON19",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-reading-the-script",
+      "level": "Book 4",
+      "unitOrLesson": "Arabic: Reading the script",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_tY6StBdAiD",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-duas",
+      "level": "Book 4",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_u0s0d_l494",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b3-seerah",
+      "level": "Book 3",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_U7I5grfOJz",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-seerah",
+      "level": "Book 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_u7wXb5RqEf",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+      "level": "Book 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_u909ssFFns",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+      "level": "Book 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_UpztRYpADC",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_uqEPhU5i3K",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-god-and-his-oneness",
+      "level": "Book 6",
+      "unitOrLesson": "Beliefs: God and His oneness",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_ut-I4S9799",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-reciting",
+      "level": "Book 6",
+      "unitOrLesson": "Qur'an and Hadith: Reciting",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_V42AUJRngn",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-god-and-his-oneness",
+      "level": "Book 2",
+      "unitOrLesson": "Beliefs: God and His oneness",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_vGqO4td5QH",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-god-and-his-oneness",
+      "level": "Book 2",
+      "unitOrLesson": "Beliefs: God and His oneness",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_w9Nik-I8sB",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-the-hereafter",
+      "level": "Book 4",
+      "unitOrLesson": "Beliefs: The Hereafter",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_w9ScEkDdhP",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-duas",
+      "level": "Book 4",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_W9y6tJiYp9",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+      "level": "Book 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Wdaje75B7D",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+      "level": "Book 2",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_wE-Ec99UmZ",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-reciting",
+      "level": "Book 6",
+      "unitOrLesson": "Qur'an and Hadith: Reciting",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_WLu4DXp4py",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_wLwkbGiZ-6",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-seerah",
+      "level": "Book 2",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_wOcaZ3r8Ix",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-following-the-prophets-example",
+      "level": "Book 6",
+      "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_WOYtL5jQkx",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-seerah",
+      "level": "Book 4",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_WtzE7wfe9L",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-manners",
+      "level": "Book 6",
+      "unitOrLesson": "Character: Manners",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_XFjBjDV8ka",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-seerah",
+      "level": "Book 2",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_XhtW2Eqqgg",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_XqFNFpLzEB",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-seerah",
+      "level": "Book 2",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Y5moU3b0Zh",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-stories-of-the-prophets",
+      "level": "Book 2",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_YGm07R6ytN",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-knowing-and-bettering-oneself",
+      "level": "Book 6",
+      "unitOrLesson": "Character: Knowing and bettering oneself",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_yj9T3JMMkt",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-duas",
+      "level": "Book 4",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_yqTjcsrQ_t",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-distinctive-creed-and-pillars",
+      "level": "Book 2",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_yRCqopH4oc",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-prophets-and-revelation",
+      "level": "Book 2",
+      "unitOrLesson": "Beliefs: Prophets and revelation",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_yWYtntj0Ct",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_zcaUKZTWXv",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-seerah",
+      "level": "Book 2",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_zEAZFjzWfp",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b4-stories-of-the-prophets",
+      "level": "Book 4",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_ZjxUxEhpFe",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b2-memorising-short-surahs",
+      "level": "Book 2",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_zZs5bK7C-c",
+      "referenceSlug": "safar-learn-about-islam",
+      "code": "safar-learn-about-islam:b6-seerah",
+      "level": "Book 6",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt__-PdDsFzUB",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-reciting",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Qur'an and Hadith: Reciting",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_-1KF-rr2fD",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-seerah",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_-q4PfESF0B",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-vocabulary",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Arabic: Vocabulary",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_-Ssk3bqLm1",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-seerah",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_-YHs9GzzrM",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-later-history",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_-zYAB7cQiB",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-dealing-with-others",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_17QLkll2LD",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-seerah",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_1rw0S4LNOD",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-duas",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_2ibNQQ1ftI",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_2ZlwA9zKNi",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-distinctive-creed-and-pillars",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_34B99x87q-",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-classifying-acts-and-following-a-scholar",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Worship and Rulings: Classifying acts and following a scholar",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_3tbKusRylR",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-vocabulary",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Arabic: Vocabulary",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_3TINb_Hgmd",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-distinctive-creed-and-pillars",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_4a5B-6AhvZ",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-seerah",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_4jaoHBC1kA",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-the-hereafter",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Beliefs: The Hereafter",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_54wcxTSDio",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_55s2ljQqGe",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-vocabulary",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Arabic: Vocabulary",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_5jbcdzvQZk",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-coming-of-age",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Worship and Rulings: Coming of age",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_5jdYyWuKfh",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-seerah",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_5JuRZtuNY3",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-coming-of-age",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Worship and Rulings: Coming of age",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_5mmsUHBJvy",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-dealing-with-others",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_60c4pFuryV",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-stories-of-the-prophets",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_6z6JYyy1iV",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_717IXFsPxr",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-later-history",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_7Lvayy3Vsa",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_8cNFURT8S5",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_9wKsvsmAbU",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-festivals-and-the-calendar",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Festivals and the calendar",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_9XeV7vYBsz",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-purification",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Worship and Rulings: Purification",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_acien3AW-Y",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-lawful-and-unlawful",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Worship and Rulings: Lawful and unlawful",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_AmAICixqmU",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-classifying-acts-and-following-a-scholar",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Worship and Rulings: Classifying acts and following a scholar",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_aqg_97CnUO",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-god-and-his-oneness",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Beliefs: God and His oneness",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_b3VBIB_-VF",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-classifying-acts-and-following-a-scholar",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Worship and Rulings: Classifying acts and following a scholar",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_bEoXJhV9d1",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-seerah",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_BGODoe9uWO",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-later-history",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_BLclYoatxc",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-understanding-chosen-verses",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Qur'an and Hadith: Understanding chosen verses",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_BLliYpwpdp",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_BqSKpyqiI9",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-lawful-and-unlawful",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Lawful and unlawful",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_buqxX2AcSe",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-seerah",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_BvS_Xd6ZA_",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-distinctive-creed-and-pillars",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_c_uUMqPXKM",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-following-the-prophets-example",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_CEjWKDjbGT",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_cgKgaFvJgb",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-seerah",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_chER89zRdk",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-manners",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Character: Manners",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_cIaRjhvcEP",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-festivals-and-the-calendar",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Festivals and the calendar",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_D8HT3khqqP",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-dealing-with-others",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_dhXS4nMiNo",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-duas",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_dwDMYygSn7",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-prayer",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Worship and Rulings: Prayer",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_dYqaQPXZj9",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-dealing-with-others",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_E3y6I7tRQV",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-prayer",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Worship and Rulings: Prayer",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_e8RhMO1WY2",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-f-later-history",
+      "level": "Band F (Age 12)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_EdD2axKbOO",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-duas",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_EkWEF7Q9Y_",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-seerah",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_eouU_1sHNs",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-prayer",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Prayer",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_eU7rbD_YNK",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-distinctive-creed-and-pillars",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_FaL918ldcD",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-prophets-and-revelation",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Beliefs: Prophets and revelation",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Fohv9sa15K",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-later-history",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_fUwkZbGxzw",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-later-history",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_FWwCFwinMf",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-vocabulary",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Arabic: Vocabulary",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_FxdFeY7oXa",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-distinctive-creed-and-pillars",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_GKKmvYHr91",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-later-history",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_gnBPxsdXX2",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-health-animals-and-the-environment",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Character: Health, animals and the environment",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_goCAvcLZO1",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-the-hereafter",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Beliefs: The Hereafter",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_haqfHilO3Z",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-following-the-prophets-example",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Character: Following the example of the Prophet Muhammad (peace be upon him)",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_HmRSMjJY5j",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-fasting-charity-and-pilgrimage",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_I_mr0Pp2hn",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-prophets-and-revelation",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Beliefs: Prophets and revelation",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_I3Du7TLy31",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-seerah",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_i5NU33x8bq",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-prayer",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Prayer",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_IlIxj9yfh4",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-prophets-and-revelation",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Beliefs: Prophets and revelation",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_IYvGb5SYEa",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_J0YtpMxQW3",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-prayer",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Prayer",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_jE99c_FZKX",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-duas",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_JHKFu7D8GI",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-later-history",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_jNDo9iM0qW",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-dealing-with-others",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_JTG1ueclZQ",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-dealing-with-others",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_k5cjuF0s5A",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-knowing-and-bettering-oneself",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Character: Knowing and bettering oneself",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_k5LMZAQoVw",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Kg55ta6SQ2",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_KN75zQ4Rm1",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-knowing-and-bettering-oneself",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Character: Knowing and bettering oneself",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_kpYjBoHnMc",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_l-WfBklaYd",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-seerah",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_l4xSHZHvZG",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-later-history",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_lCGbZAOnZ1",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_lFRekCvqkt",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-the-hereafter",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Beliefs: The Hereafter",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_lQf5VmnGkj",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-dealing-with-others",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_LugP0MmUET",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-prayer",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Prayer",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_M01IyA1yry",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-dealing-with-others",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_mB17g9Al0x",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-stories-of-the-prophets",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_mnFm-TEH3S",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Mv9WDqf5Vf",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-duas",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_n908S-R-Ez",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-vocabulary",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Arabic: Vocabulary",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_NEV10VGLJ2",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-later-history",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_NlUk6oO3ja",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-manners",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Character: Manners",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_NNUkpeWhyL",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-festivals-and-the-calendar",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Worship and Rulings: Festivals and the calendar",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_nO0M-TbYGy",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-prayer",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Worship and Rulings: Prayer",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_noBhwaxMBE",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-seerah",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_ntFvPgyka3",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_NTVa6CGOx_",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Nwqp3RDxYB",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-f-stories-of-the-prophets",
+      "level": "Band F (Age 12)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_o99MJD6nEe",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-prophets-and-revelation",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Beliefs: Prophets and revelation",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_okThb_67M-",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-seerah",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_opwNnrX9SF",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-seerah",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_p0kt6CkyBz",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-seerah",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_P4aetjZI_Y",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-seerah",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_pqYq3ypVsS",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-later-history",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_prH7Xlt_-o",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-dealing-with-others",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_PS7518v1rh",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-later-history",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_pWHvJWHc7f",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-stories-of-the-prophets",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Q6_it0yl6E",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-duas",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Q7zuM9U-F5",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-the-hereafter",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Beliefs: The Hereafter",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_qa33EbenJg",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-dealing-with-others",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_QFI9ghTyUg",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-fasting-charity-and-pilgrimage",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_QlJcUroEUa",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_qMG83GLslR",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Qrk-lcDS6d",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-vocabulary",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Arabic: Vocabulary",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_qUEjnaTGTj",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-dealing-with-others",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Character: Dealing with others",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_QukLE7Mu5z",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_qUT6YGyHQs",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-vocabulary",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Arabic: Vocabulary",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_R8SxkYkaQL",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-god-and-his-oneness",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Beliefs: God and His oneness",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_R94AbNCOku",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-stories-of-the-prophets",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_rBN_cgFMiP",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_rFDvfDauIt",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-seerah",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_RG3E7iI3P2",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-fasting-charity-and-pilgrimage",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_rjyWZdNEUo",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-purification",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Purification",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_RRZ-U_krUa",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-knowing-and-bettering-oneself",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Character: Knowing and bettering oneself",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_s-5FVFtjZQ",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-lawful-and-unlawful",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Worship and Rulings: Lawful and unlawful",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_sEgo3I7hgy",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-distinctive-creed-and-pillars",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Beliefs: Distinctive creed and pillars",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_SePGCLijf5",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-health-animals-and-the-environment",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Character: Health, animals and the environment",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Sgnp2nxQfw",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-seerah",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_SnfS49PR7u",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_sXHvjVWOSb",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-fasting-charity-and-pilgrimage",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_t2gHzKjOUQ",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_TOhwXhIbST",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_ts_7HklrXF",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-fasting-charity-and-pilgrimage",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Worship and Rulings: Fasting, charity and pilgrimage",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_U-HnYxEhE6",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-prayer",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Worship and Rulings: Prayer",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_u3VZxCLR55",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-vocabulary",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Arabic: Vocabulary",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_U6UlSwr1Mz",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-later-history",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_U7I5grfOJz",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-seerah",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_u7wXb5RqEf",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-stories-of-the-prophets",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_u909ssFFns",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_uABD_SNnqw",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-later-history",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_UixAwzWXLk",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-later-history",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_UpztRYpADC",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-seerah",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_uqEPhU5i3K",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-god-and-his-oneness",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Beliefs: God and His oneness",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_V42AUJRngn",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-god-and-his-oneness",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Beliefs: God and His oneness",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_VuP44ZR-Rf",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-duas",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Du'as",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_VxsEttksGf",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-later-history",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_w9Nik-I8sB",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-the-hereafter",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Beliefs: The Hereafter",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_W9y6tJiYp9",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-stories-of-the-prophets",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Wdaje75B7D",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_WG1qdE6Eq8",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-vocabulary",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Arabic: Vocabulary",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_WOYtL5jQkx",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-seerah",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Wp8EoTZyJp",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-seerah",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Wpxx4tSE2w",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-vocabulary",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Arabic: Vocabulary",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_WtzE7wfe9L",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-manners",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Character: Manners",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_xBYX3aJnZI",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-purification",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Purification",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_XFjBjDV8ka",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-seerah",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_XhtW2Eqqgg",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-seerah",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_y53SNWwIps",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-later-history",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Y5moU3b0Zh",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_YGm07R6ytN",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-knowing-and-bettering-oneself",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Character: Knowing and bettering oneself",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_Yh-aaYoC0d",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-purification",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "Worship and Rulings: Purification",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_YrUuF3k7eS",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_ytzDwXV-jR",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-d-later-history",
+      "level": "Band D (Ages 8-9)",
+      "unitOrLesson": "History: Later history",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_YUnCzSe12i",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-festivals-and-the-calendar",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Worship and Rulings: Festivals and the calendar",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_YuOYwTXVDP",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-purification",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "Worship and Rulings: Purification",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_yWYtntj0Ct",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-e-seerah",
+      "level": "Band E (Ages 10-11)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_zcaUKZTWXv",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-seerah",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Seerah",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_zEAZFjzWfp",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-stories-of-the-prophets",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "History: Stories of the prophets",
+      "granularity": "unit"
+    },
+    {
+      "topicId": "bt_ZjxUxEhpFe",
+      "referenceSlug": "wf-tarbiyah",
+      "code": "wf-tarbiyah:band-c-memorising-short-surahs",
+      "level": "Band C (Ages 6-7)",
+      "unitOrLesson": "Qur'an and Hadith: Memorising short surahs",
+      "granularity": "unit"
+    }
+  ]
+}

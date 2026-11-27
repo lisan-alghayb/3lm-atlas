@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bearwitness.fyi/schema/crosswalks.schema.json",
+  "title": "Classroom textbook crosswalks",
+  "description": "Non-doctrinal alignment mappings linking 3lm Atlas topics to public textbook identifiers.",
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "granularity": {
+      "type": "string",
+      "enum": ["lesson", "unit", "book", "grade"]
+    }
+  },
+  "type": "object",
+  "required": ["version", "anchorSeries", "mappings"],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "v1"
+    },
+    "anchorSeries": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": ["referenceSlug", "tradition", "shortLabel", "defaultGranularity", "levels"],
+        "additionalProperties": false,
+        "properties": {
+          "referenceSlug": {
+            "$ref": "#/$defs/slug"
+          },
+          "tradition": {
+            "$ref": "#/$defs/slug"
+          },
+          "shortLabel": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[\\s\\S]{1,120}$"
+          },
+          "defaultGranularity": {
+            "$ref": "#/$defs/granularity"
+          },
+          "levels": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[\\s\\S]{1,40}$"
+            }
+          }
+        }
+      }
+    },
+    "mappings": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": ["topicId", "referenceSlug", "code", "level", "granularity"],
+        "additionalProperties": false,
+        "properties": {
+          "topicId": {
+            "type": "string",
+            "pattern": "^bt_[A-Za-z0-9_-]{10}$"
+          },
+          "referenceSlug": {
+            "$ref": "#/$defs/slug"
+          },
+          "code": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*:[A-Za-z0-9._-]+$"
+          },
+          "level": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[\\s\\S]{1,40}$"
+          },
+          "unitOrLesson": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[\\s\\S]{1,80}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "granularity": {
+            "$ref": "#/$defs/granularity"
+          }
+        }
+      }
+    }
+  }
+}

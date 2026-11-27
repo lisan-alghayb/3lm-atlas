@@ -1,0 +1,857 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-22: Arabic as a spoken and read language (unit arabic-language). Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; ages only from sources that print a year or grade.",
+  "topics": [
+    {
+      "id": "bt_5z8XZ2_nR4",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Listening and speaking",
+      "name": "Introduces themselves in Arabic",
+      "description": "The child greets someone in Arabic and says who they are, such as their name, class and age.",
+      "evidence": [
+        "Greets the other person first",
+        "Says their own name",
+        "Gives one more piece of information about themselves, such as their class or age",
+        "Introduces another child to a third person"
+      ],
+      "assessmentPrompt": "Ask {{name}} to pretend to meet a new child in class and introduce themselves in Arabic. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_-OKI8nGWfL",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Listening and speaking",
+      "name": "Takes part in a short role-played dialogue",
+      "description": "The child plays one part in a short made-up conversation in Arabic, such as a greeting between two people.",
+      "evidence": [
+        "Says their own lines in turn",
+        "Replies to what the other person says",
+        "Uses a greeting in the dialogue"
+      ],
+      "assessmentPrompt": "Give {{name}} a partner and ask them to act out a short greeting conversation in Arabic. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "alkutab-programs"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_ZJLlhvvUYc",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Listening and speaking",
+      "name": "Asks and answers simple questions",
+      "description": "The child asks a simple question in Arabic about a familiar thing and answers one put to them.",
+      "evidence": [
+        "Asks how much something costs",
+        "Asks where something is",
+        "Answers a simple question on a familiar topic"
+      ],
+      "assessmentPrompt": "Hold up an everyday object and ask {{name}} to ask you a question about it in Arabic, then answer one you ask back. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "stmarys-dubai-arabic-b-non-arabs-2025-26"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_QR7fNF2emH",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Listening and speaking",
+      "name": "Talks with a classmate about an everyday topic",
+      "description": "The child holds a short back-and-forth conversation in Arabic with another child on a familiar topic, such as food, school or family.",
+      "evidence": [
+        "Takes turns to speak with a partner",
+        "Asks the partner a question",
+        "Answers the partner's question",
+        "Keeps to the topic given"
+      ],
+      "assessmentPrompt": "Give {{name}} and a friend a topic such as food or school and ask them to talk about it in Arabic for a minute. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "alkutab-programs"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_HGvpvaJHN1",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Listening and speaking",
+      "name": "Repeats and acts out words and sentences heard",
+      "description": "The child repeats words and sentences they hear in Arabic and shows by acting that they understood them.",
+      "evidence": [
+        "Repeats a word or sentence after hearing it",
+        "Tells two similar-sounding words apart by ear",
+        "Acts out a sentence they have heard"
+      ],
+      "assessmentPrompt": "Say a short Arabic sentence to {{name}}, such as a request to do an action, and ask them to repeat it and then act it out. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "malaysia-kssr-bahasa-arab",
+        "cbalb1-arabic-book-description"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_QYEaplWNV6",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Listening and speaking",
+      "name": "Gives an opinion in a spoken discussion",
+      "description": "The child takes part in a discussion in Arabic and says what they think, in several connected sentences.",
+      "evidence": [
+        "States their own view on the topic",
+        "Speaks in connected sentences rather than single words",
+        "Takes their turn in the discussion"
+      ],
+      "assessmentPrompt": "Pick a topic {{name}} knows well and ask them to tell you in Arabic what they think about it. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_eRpkeazRvZ",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Grammar and sentence-making",
+      "name": "Uses masculine and feminine forms",
+      "description": "The child knows that Arabic words have masculine and feminine forms and uses the one that fits.",
+      "evidence": [
+        "Says which of two forms of a word is masculine and which is feminine",
+        "Chooses the matching form of an adjective when describing something",
+        "Uses the matching masculine or feminine form of a word in a short sentence"
+      ],
+      "assessmentPrompt": "Show {{name}} a masculine and a feminine form of a word and ask which is which, then ask them to use each in a short sentence. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "australia-acara-arabic-f-10",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_xqIiHYj3g8",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Grammar and sentence-making",
+      "name": "Builds a simple sentence with a doer, an action and an object",
+      "description": "The child makes a simple Arabic sentence that says who does something, what they do and what they do it to.",
+      "evidence": [
+        "Names the doer, the action and the object in a sentence such as the boy reads the book",
+        "Puts the three parts together to say a new sentence",
+        "Says which word in a sentence is the action"
+      ],
+      "assessmentPrompt": "Say a short sentence such as the boy reads the book and ask {{name}} to point out who, what is done and to what; then ask for a new sentence of the same kind. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "australia-acara-arabic-f-10",
+        "madinatul-ilm-arabic-calgary"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_YcvoYoF351",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Grammar and sentence-making",
+      "name": "Uses pronouns in sentences",
+      "description": "The child uses Arabic pronouns, such as the word for \"I\", in simple sentences.",
+      "evidence": [
+        "Uses a verb together with the pronoun for \"I\"",
+        "Changes a verb to go with a pronoun",
+        "Uses a basic pronoun in a sentence about themselves or someone else"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say two or three sentences about themselves in Arabic using the word for \"I\" with a verb. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "australia-acara-arabic-f-10",
+        "madinatul-ilm-arabic-calgary"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_pHkeP-Y8fX",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Grammar and sentence-making",
+      "name": "Uses prepositions in sentences",
+      "description": "The child picks out prepositions and uses them in short sentences.",
+      "evidence": [
+        "Tells which words in a sentence are prepositions",
+        "Uses a preposition in a sentence they make"
+      ],
+      "assessmentPrompt": "Give {{name}} a short Arabic sentence and ask which word is the preposition, then ask them to make a sentence with one. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "australia-acara-arabic-f-10"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_Cec6SGUCGo",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Grammar and sentence-making",
+      "name": "Uses verbs in the past and the present",
+      "description": "The child uses a verb in the past and in the present in simple sentences.",
+      "evidence": [
+        "Uses a verb in the past in a sentence",
+        "Uses the same verb in the present"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say one sentence about what they did yesterday and one about what they are doing now, in Arabic. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_3GiY_CbE6V",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Grammar and sentence-making",
+      "name": "Joins ideas with \"and\", \"but\" and \"because\"",
+      "description": "The child joins two ideas in one Arabic sentence with \"and\", \"but\" or \"because\".",
+      "evidence": [
+        "Joins two short sentences with \"and\"",
+        "Joins two short sentences with \"but\"",
+        "Gives a reason in a sentence using \"because\""
+      ],
+      "assessmentPrompt": "Ask {{name}} to say why they like something in Arabic, using \"because\", and then to join two short sentences with \"but\". If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_0KHy0pZysD",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Grammar and sentence-making",
+      "name": "Shows who owns something",
+      "description": "The child says in Arabic that something belongs to someone, using the possessive form.",
+      "evidence": [
+        "Adds the possessive ending to a word to say a thing is theirs",
+        "Uses a possessive form in a sentence they make"
+      ],
+      "assessmentPrompt": "Hold up two things and ask {{name}} to say in Arabic that one is theirs and one is yours. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "australia-acara-arabic-f-10"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_5AC2nJlA2z",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Grammar and sentence-making",
+      "name": "Uses \"this\" and \"that\" to point things out",
+      "description": "The child uses the Arabic words for \"this\" and \"that\" to point to things and name them.",
+      "evidence": [
+        "Says \"this\" or \"that\" when pointing to a classroom object",
+        "Says \"this is a ...\" about something shown",
+        "Fills a gap in a sentence with the right word for \"this\" or \"these\""
+      ],
+      "assessmentPrompt": "Point to a few objects, some near and some far, and ask {{name}} to say \"this\" or \"that\" and the name in Arabic. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "malaysia-kssr-bahasa-arab",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "cbalb1-arabic-book-description"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_-1PG2kpw5B",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Grammar and sentence-making",
+      "name": "Uses adverbs of time and place",
+      "description": "The child uses words that say when or where something happens in their sentences.",
+      "evidence": [
+        "Adds a word for when to a sentence",
+        "Adds a word for where to a sentence",
+        "Tells words for time from words for place"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say a sentence about something they did, adding when it happened and where, in Arabic. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "australia-acara-arabic-f-10"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_k0wqf_KqMf",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Understanding what is read",
+      "name": "Reads a short text and answers questions about it",
+      "description": "The child reads a short Arabic text and answers questions about what it says.",
+      "evidence": [
+        "Answers questions about a short text they have read",
+        "Finds a stated piece of information in the text",
+        "Says in a few words what the text is about"
+      ],
+      "assessmentPrompt": "Give {{name}} a short Arabic text they have not seen and ask two questions about it. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "australia-acara-arabic-f-10"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_VTl-ACWO48",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Understanding what is read",
+      "name": "Says what a text is about",
+      "description": "The child reads a text in Arabic and tells what it is about in their own words.",
+      "evidence": [
+        "Summarises a story they have read",
+        "Answers questions that show they understood the text",
+        "Takes part in a discussion of what the text says"
+      ],
+      "assessmentPrompt": "Give {{name}} an Arabic text they have not seen and ask them to tell you in their own words what it was about. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "alameen-arabic-scheme-of-work",
+        "alsagoff-arabic-primary-6",
+        "australia-acara-arabic-f-10"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_FWwCFwinMf",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "name": "Knows the Arabic words for the family",
+      "description": "The child knows the Arabic words for members of the family and uses them to talk about their own family.",
+      "evidence": [
+        "Names the members of their family in Arabic",
+        "Points to each person in a family picture or family tree and says the word",
+        "Says how many brothers or sisters they have"
+      ],
+      "assessmentPrompt": "Show {{name}} a picture of a family and ask them to name each person in Arabic. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "darul-arqam-arabic-scope-sequence"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_Wpxx4tSE2w",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "name": "Knows the Arabic words for animals",
+      "description": "The child names common animals in Arabic.",
+      "evidence": [
+        "Names the animals in a set of pictures in Arabic",
+        "Says which picture goes with an animal word they hear",
+        "Says a short sentence about an animal"
+      ],
+      "assessmentPrompt": "Show {{name}} pictures of a few animals and ask them to name each in Arabic. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "darul-arqam-arabic-scope-sequence"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_n908S-R-Ez",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "name": "Knows the Arabic words for colours",
+      "description": "The child names colours in Arabic and says which is their favourite.",
+      "evidence": [
+        "Names the colours of objects shown to them",
+        "Says their favourite colour",
+        "Matches a colour word to something of that colour"
+      ],
+      "assessmentPrompt": "Point to a few coloured objects and ask {{name}} to say each colour in Arabic and then their favourite. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "darul-arqam-arabic-scope-sequence"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_WG1qdE6Eq8",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "name": "Knows the Arabic words for things at home and at school",
+      "description": "The child names everyday objects in the classroom and at home in Arabic.",
+      "evidence": [
+        "Names objects around the classroom",
+        "Names rooms and objects at home"
+      ],
+      "assessmentPrompt": "Walk round the room with {{name}} and ask them to name objects in Arabic as you point to them. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "darul-arqam-arabic-scope-sequence"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_-q4PfESF0B",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "name": "Knows the Arabic words for food",
+      "description": "The child names common foods in Arabic and says which they like.",
+      "evidence": [
+        "Names common foods in Arabic",
+        "Says which food they like"
+      ],
+      "assessmentPrompt": "Show {{name}} pictures of a few foods and ask them to name each in Arabic and say which they like. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "stmarys-dubai-arabic-b-non-arabs-2025-26"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_ZyuQLpW3nC",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "name": "Knows the Arabic words for clothes",
+      "description": "The child names items of clothing in Arabic and describes them with a colour.",
+      "evidence": [
+        "Names items of clothing shown to them",
+        "Describes a piece of clothing with its colour",
+        "Says \"this is a ...\" or \"I have ...\" about a piece of clothing"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name what you are wearing in Arabic and say the colour of each item. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "malaysia-kssr-bahasa-arab",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "darul-arqam-arabic-scope-sequence"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_i_e9CS-G2G",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "name": "Knows the Arabic words for days and times of day",
+      "description": "The child says the days of the week and the parts of the day in Arabic.",
+      "evidence": [
+        "Says the days of the week in order",
+        "Says the parts of the day: morning, noon and evening",
+        "Says which meal goes with which part of the day"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the days of the week in Arabic and then which meal they have in the morning, at noon and in the evening. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "malaysia-kssr-bahasa-arab",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_866ciPvW8P",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "name": "Knows the Arabic words for ways of travelling",
+      "description": "The child names common ways of travelling in Arabic and says how they travel.",
+      "evidence": [
+        "Names vehicles shown in pictures, such as a bus, car, train, ship or aeroplane",
+        "Says what they ride to get somewhere",
+        "Asks someone else how they are travelling"
+      ],
+      "assessmentPrompt": "Show {{name}} pictures of different vehicles and ask them to name each in Arabic and say how they get to school. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "malaysia-kssr-bahasa-arab",
+        "darul-arqam-arabic-scope-sequence"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_nyRopkaqaU",
+      "type": "PROCEDURAL",
+      "subject": "Arabic",
+      "domain": "Writing Arabic letters and words",
+      "name": "Writes a short simple sentence",
+      "description": "The child writes a short sentence in Arabic on a familiar topic.",
+      "evidence": [
+        "Writes a sentence of a few words about a familiar thing",
+        "Writes a sentence that contains a given letter",
+        "Uses words from the class word list"
+      ],
+      "assessmentPrompt": "Ask {{name}} to write one short sentence in Arabic about something at home or school. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_xHxQ7PSEc9",
+      "type": "PROCEDURAL",
+      "subject": "Arabic",
+      "domain": "Writing Arabic letters and words",
+      "name": "Writes a short paragraph",
+      "description": "The child writes a few connected sentences in Arabic on a familiar topic.",
+      "evidence": [
+        "Writes a short paragraph about their daily routine",
+        "Writes a short paragraph about something they do not like and gives the reason",
+        "Uses nouns, verbs and adjectives they already know"
+      ],
+      "assessmentPrompt": "Ask {{name}} to write a few sentences in Arabic about their day. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "alameen-arabic-scheme-of-work",
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "madinatul-ilm-arabic-calgary",
+        "furqaan-academy-elementary-guide"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_DSzuJbAiTF",
+      "type": "PROCEDURAL",
+      "subject": "Arabic",
+      "domain": "Writing Arabic letters and words",
+      "name": "Writes a longer text of linked paragraphs",
+      "description": "The child writes a text of more than one paragraph on a topic, with a main sentence in each paragraph supported by detail.",
+      "evidence": [
+        "Writes two or more linked paragraphs on one topic",
+        "Begins a paragraph with a main sentence and adds supporting details",
+        "Writes an essay on an Islamic value or theme"
+      ],
+      "assessmentPrompt": "Ask {{name}} to write two short paragraphs in Arabic on one topic. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "alameen-arabic-scheme-of-work",
+        "furqaan-academy-elementary-guide"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_MhpJYVPCfC",
+      "type": "PROCEDURAL",
+      "subject": "Arabic",
+      "domain": "Writing Arabic letters and words",
+      "name": "Follows spelling and punctuation rules when writing",
+      "description": "The child applies the rules of spelling and uses punctuation marks in what they write.",
+      "evidence": [
+        "Spells the words in a paragraph correctly",
+        "Ends a sentence with a full stop or a question mark",
+        "Uses a comma within a sentence"
+      ],
+      "assessmentPrompt": "Ask {{name}} to write a few sentences in Arabic and check them with you for spelling and punctuation. If you do not speak Arabic, ask someone who does to listen.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "stmarys-dubai-arabic-b-non-arabs-2025-26",
+        "alsagoff-arabic-primary-6",
+        "australia-acara-arabic-f-10"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

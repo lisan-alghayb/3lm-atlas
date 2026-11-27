@@ -1,0 +1,26 @@
+node_modules/
+.env
+.env.*
+dist/
+*.log
+preview/
+.DS_Store
+Thumbs.db
+
+# Our working notes on copyrighted syllabuses. They follow each publisher's own
+# arrangement closely, so they stay on the maker's machine and are not published.
+docs/syllabus-notes
+drafts/trace
+drafts/check
+drafts/outline/CHECK-1.md
+drafts/CUT-batch-2.json
+drafts/GAPS-arabic-language.md
+drafts/GAPS.md
+drafts/HELD.json
+drafts/NEXT.md
+drafts/REVIEWER-QUESTIONS.md
+drafts/SUMMARY.md
+
+# Maintainers keep the private working material above in a separate private
+# repo, checked out here as internal/ and symlinked into place. Never commit it.
+/internal

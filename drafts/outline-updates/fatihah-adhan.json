@@ -1,0 +1,24 @@
+{
+  "_note": "Historical curation updates already merged into data/; archived so future merges do not replay stale overwrites.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bo_Gjj_tChCOs",
+      "set": {
+        "summary": "By the end of ages 6 to 7, a child learns Surah al-Fatihah and short surahs from the last part of the Qur'an by heart and says them aloud, a few at a time.",
+        "drawnFrom": [
+          "talimi-board-kzn",
+          "icm-weekend-school-maryland",
+          "alfurqan-part-time-school",
+          "pakistan-snc-islamiyat",
+          "singapore-muis-alive",
+          "haydari-madrasah-quran-reading",
+          "wf-taleem-guidelines-2026",
+          "safar-learn-about-islam",
+          "issv-weekend-school-2015"
+        ]
+      },
+      "why": "The statement says the surahs come from the last part of the Qur'an, which Surah al-Fatihah is not, so it is named. The notes of both sides show it taught first: ICM KG, ISSV KG, Ta'limi G0, Safar (ages 6 to 7, inferred), Pakistan Gr1, Kenya G1, Singapore age 5, Ta'leem A year 2 (5 to 6), Haydari KG (mid-year). Safar and ISSV are added to drawnFrom for it. The rest of the wording is kept."
+    }
+  ]
+}

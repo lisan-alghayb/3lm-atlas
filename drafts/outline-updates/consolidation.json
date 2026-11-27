@@ -1,0 +1,113 @@
+{
+  "_note": "Changes made when the checked drafts were consolidated, 2026-11-21. Each is a change to a statement that already exists in data/outline.json, with the reason.",
+  "subject": "All",
+  "updates": [
+    {
+      "id": "bo_N_BmmqgqST",
+      "set": {
+        "summary": "By the end of ages 10 to 12, a child can explain leaving pride, and what growing up and taking responsibility means, as taught."
+      },
+      "why": "Patience is no longer shared. The notes show patience at 10 to 11 on the Sunni side only (An Nasihah, Pakistan); the Shia notes name sabr once, at 12, inside self-purification, and it is not judged the same lesson. Pride stays: it is taught on both sides (Safar and An Nasihah; SIM Class 6 and Tarbiyah 6D04). Patience moves to the Sunni 10 to 12 statement bo_z7Bnxk9b5o."
+    },
+    {
+      "id": "bo_z7Bnxk9b5o",
+      "set": {
+        "summary": "A child can also give examples of dealing with anger, being patient, using time well, and keeping attention in prayer.",
+        "difference": "Adds anger, patience, time and concentration to the shared statement. The Shia notes name patience once, at 12, inside self-purification, and it is not judged the same lesson."
+      },
+      "why": "Takes in patience from bo_N_BmmqgqST (Sunni-side notes only: An Nasihah and Pakistan at 10 to 11). The sources An Nasihah and Pakistan for it are added to this statement in outline-updates/character-self.json."
+    },
+    {
+      "id": "bo_PQBidxrj2_",
+      "set": {
+        "difference": "The Sunni notes name angels, books and messengers as parts of faith, and the miracles and duties of prophets at this age. The Shia notes show angels only from SIM Class 6 (ages 9 to 10), which the shared angels statement covers, and show no miracles or duties of prophets here."
+      },
+      "why": "The old line said the Shia notes show nothing on angels. SIM Class 6 teaches angels (Beliefs check, new statements), so the line is corrected to say what the notes show."
+    },
+    {
+      "id": "bo_pxmfSaXNLV",
+      "set": {
+        "difference": "The Sunni notes return to angels, books and messengers as parts of faith. The Shia notes show angels at this age in SIM Class 6 (age 10), which the shared angels statement covers, and pair prophets with the topic of sin."
+      },
+      "why": "The old line said the Shia notes show no angels at 10 to 12; SIM Class 6 does (Beliefs check)."
+    },
+    {
+      "id": "bo_bIecnbS3Qh",
+      "set": {
+        "summary": "A child can also speak of the wider Muslim community (the ummah) and of hijab, as taught."
+      },
+      "why": "The summary named a tradition in reader-facing text. Only that phrase is removed. The statement touches hijab, which is on the owner's list of sensitive matters; it is otherwise unchanged."
+    },
+    {
+      "id": "bo_y159DUDQFo",
+      "set": {
+        "summary": "A child can name wudu, ghusl and tayammum as three kinds of purification and learns more about each than before, as taught."
+      },
+      "why": "Removes the words \"the child's tradition\" from the summary; meaning unchanged."
+    },
+    {
+      "id": "bo_cKLGkFfk8Q",
+      "set": {
+        "summary": "By the end of ages 6 to 7, a child can describe the call to prayer (adhan) and has begun learning how to pray, as taught."
+      },
+      "why": "Removes the words \"the child's tradition\" from the summary; meaning unchanged."
+    },
+    {
+      "id": "bo_8Tmch4cIsr",
+      "set": {
+        "summary": "A child can pray a whole prayer carefully from start to finish, as taught."
+      },
+      "why": "Removes the words \"the child's tradition\" from the summary; meaning unchanged."
+    },
+    {
+      "id": "bo_U-ZavEDUFv",
+      "set": {
+        "summary": "A child can describe praying in a group and has met special or voluntary prayers beyond the daily ones, as taught."
+      },
+      "why": "Removes the words \"the child's tradition\" from the summary; meaning unchanged."
+    },
+    {
+      "id": "bo_rtCL6giQJH",
+      "set": {
+        "summary": "A child can say in simple form what fasting and the Hajj pilgrimage involve, as taught."
+      },
+      "why": "Removes the words \"the child's tradition\" from the summary; meaning unchanged."
+    },
+    {
+      "id": "bo_qFkNwt8aR_",
+      "set": {
+        "summary": "A child learns the rules of fasting, zakah and Hajj, as taught."
+      },
+      "why": "Removes the words \"the child's tradition\" from the summary; meaning unchanged."
+    },
+    {
+      "id": "bo_jYBihHpnHf",
+      "set": {
+        "summary": "A child learns du'as connected with the twelfth Imam, Imam al-Mahdi (as), taught to be in occultation, alongside the du'a in each lesson."
+      },
+      "why": "Removes the words \"this tradition\" from the summary; meaning unchanged."
+    },
+    {
+      "id": "bo_jp5bvnJXbz",
+      "set": {
+        "summary": "By the end of ages 6 to 7, a child can name the virtue linked with each Imam (as) who is introduced."
+      },
+      "why": "Removes the words \"this tradition\" from the summary; meaning unchanged."
+    },
+    {
+      "id": "bo_YbAOpU_Ujc",
+      "set": {
+        "summary": "By the end of ages 10 to 12, a child can explain how following Prophet Muhammad ﷺ and his family is taught, including the virtues of the Imams (as)."
+      },
+      "why": "Removes the words \"this tradition\" from the summary; meaning unchanged."
+    },
+    {
+      "id": "bo_L06cUXxz9p",
+      "set": {
+        "summary": "A child can also speak of the body and the soul, as taught."
+      },
+      "why": "Removes the words \"this tradition\" from the summary; meaning unchanged."
+    }
+  ],
+  "archived": true
+}

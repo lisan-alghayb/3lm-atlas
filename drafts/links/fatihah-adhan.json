@@ -1,0 +1,65 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-22: links for unit fatihah-adhan. Surah al-Fatihah at the head of the memorising sequence (soft), and the prayer topics standing on Surah al-Fatihah and on the two calls to prayer (hard, at the owner's word). Not reviewed, not published. Human reviewers must accept or reject every item.",
+  "dependencies": [
+    {
+      "id": "bl__ypYS9O1nD",
+      "topicId": "bt_BLliYpwpdp",
+      "prerequisiteId": "bt_Wdaje75B7D",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child learns Surah al-Fatihah by heart first, and can then go on to Surah al-Ikhlas.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_ybP-huTyy3",
+      "topicId": "bt_t4Igb5kU7p",
+      "prerequisiteId": "bt_Wdaje75B7D",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child learns Surah al-Fatihah by heart first, and can then go on to Surah an-Nasr.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_pL0WmY7u4C",
+      "topicId": "bt_MI9wz6TFoe",
+      "prerequisiteId": "bt_Wdaje75B7D",
+      "graph": "sunni",
+      "strength": "hard",
+      "reason": "A child learns Surah al-Fatihah by heart before learning to pray a prayer of two units.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_S-IsgFBTxS",
+      "topicId": "bt_eouU_1sHNs",
+      "prerequisiteId": "bt_Wdaje75B7D",
+      "graph": "shia",
+      "strength": "hard",
+      "reason": "A child learns Surah al-Fatihah by heart before learning to pray a whole prayer.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_G1z2AjvMX0",
+      "topicId": "bt_MI9wz6TFoe",
+      "prerequisiteId": "bt_2gnUrF4Kym",
+      "graph": "sunni",
+      "strength": "hard",
+      "reason": "A child learns the call to prayer before learning to pray a prayer of two units.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_XlQtTqwVyC",
+      "topicId": "bt_eouU_1sHNs",
+      "prerequisiteId": "bt_J0YtpMxQW3",
+      "graph": "shia",
+      "strength": "hard",
+      "reason": "A child learns the call to prayer before learning to pray a whole prayer.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

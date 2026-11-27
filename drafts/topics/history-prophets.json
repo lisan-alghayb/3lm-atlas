@@ -1,0 +1,2117 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: History, Stories of the prophets. Not reviewed, not published. Human reviewers must accept or reject every item. Every claim cites the Qur'an, read in a published English translation (Sahih International) on a public Qur'an site.",
+  "topics": [
+    {
+      "id": "bt_k5LMZAQoVw",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Adam",
+      "description": "The child retells, in order, how the angels were told to bow to Prophet Adam, how he and his wife were told to live in Paradise, and how they were sent down to the earth.",
+      "evidence": [
+        "Says the angels were told to bow to Prophet Adam",
+        "Says Prophet Adam and his wife were told not to go near one tree",
+        "Says what happened after they ate, and that Prophet Adam was forgiven",
+        "Tells the parts in order"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you the story of Prophet Adam from the beginning, and to say what happened when he knew he had done wrong.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Allah told the angels to bow to Prophet Adam and all did except Iblis; Prophet Adam and his wife were told to live in Paradise but not to go near one tree, Satan made them slip, Prophet Adam received words from his Lord who accepted his repentance, and they were told to go down to the earth.",
+          "source": {
+            "work": "quran",
+            "locator": "2:30-39"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "2:30-39"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Adam and his wife ate from the tree after Satan whispered to them, became aware of their nakedness and covered themselves with leaves, and Prophet Adam's Lord chose him, accepted his repentance and guided him.",
+          "source": {
+            "work": "quran",
+            "locator": "20:115-123"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "20:115-123"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland",
+        "issv-weekend-school-2015",
+        "weekend-learning-publishers",
+        "canada-school-grade-1-8",
+        "pakistan-snc-islamiyat",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_zEAZFjzWfp",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Adam's two sons",
+      "description": "The child retells how two sons of Prophet Adam each made an offering, what one of them did, and what the other said.",
+      "evidence": [
+        "Says that one son's offering was accepted and the other's was not",
+        "Says what the son whose offering was accepted said to his brother",
+        "Says what the other son did, and what he then showed regret about",
+        "Tells the parts in order"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you the story of the two sons of Prophet Adam, and what the first son said when his brother threatened him.",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 9
+        },
+        "shia": {
+          "start": 7,
+          "end": 8
+        }
+      },
+      "claims": [
+        {
+          "text": "Two sons of Prophet Adam made offerings, one was accepted and the other was not, the rejected one threatened the other, the righteous son said he would not raise his hand against him, and the other killed him and became one of the losers.",
+          "source": {
+            "work": "quran",
+            "locator": "5:27-30"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "5:27-30"
+            }
+          ]
+        },
+        {
+          "text": "Allah sent a crow searching in the ground, and the killer cried out that he had failed to be like the crow and became one of the regretful.",
+          "source": {
+            "work": "quran",
+            "locator": "5:31"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "5:31"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_kpYjBoHnMc",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Iblis and Prophet Adam",
+      "description": "The child tells how Iblis refused to bow to Prophet Adam, what he said to Allah, and what he vowed to do.",
+      "evidence": [
+        "Says Iblis refused to bow when the angels were told to",
+        "Says what reason Iblis gave for refusing",
+        "Says Iblis was ordered out and was given more time",
+        "Says what Iblis vowed to do to people"
+      ],
+      "assessmentPrompt": "Ask {{name}} what Iblis was told to do, what he said back, and what Allah said would happen to him.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "When the angels were told to bow to Prophet Adam, Iblis refused and said he was better because he was made of fire and Prophet Adam of clay, so Allah ordered him out, and Iblis asked for time until the Resurrection and was granted it.",
+          "source": {
+            "work": "quran",
+            "locator": "7:11-15"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "7:11-15"
+            }
+          ]
+        },
+        {
+          "text": "Iblis vowed to lie in wait for people on Allah's straight path and to come at them from every side, and Allah said Hell would be filled with him and those who follow him.",
+          "source": {
+            "work": "quran",
+            "locator": "7:16-18"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "7:16-18"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_lCGbZAOnZ1",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Nuh",
+      "description": "The child retells how Prophet Nuh called his people to Allah, built the ship, and was saved with the believers.",
+      "evidence": [
+        "Says what Prophet Nuh told his people to do",
+        "Says how most of his people answered him",
+        "Says Prophet Nuh was told to build a ship, and who boarded it",
+        "Tells the parts in order"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you the story of Prophet Nuh, from his call to his people to the ship.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 7
+        },
+        "shia": {
+          "start": 7,
+          "end": 8
+        }
+      },
+      "claims": [
+        {
+          "text": "Allah sent Prophet Nuh to his people to tell them to worship Allah alone, and the chiefs who disbelieved called him a liar and said only the lowly followed him.",
+          "source": {
+            "work": "quran",
+            "locator": "11:25-27"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "11:25-27"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Nuh was told to build the ship under Allah's watch and that the wrongdoers were to be drowned; the chiefs mocked him as he built it, and when the command came and the water surged, the believers boarded with him.",
+          "source": {
+            "work": "quran",
+            "locator": "11:37-40"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "11:37-40"
+            }
+          ]
+        },
+        {
+          "text": "The water went down and the ship came to rest on the Judi.",
+          "source": {
+            "work": "quran",
+            "locator": "11:44"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "11:44"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Nuh called his people to forgiveness day and night, but they blocked their ears and grew proud.",
+          "source": {
+            "work": "quran",
+            "locator": "71:5-7"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "71:5-7"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland",
+        "issv-weekend-school-2015",
+        "weekend-learning-publishers",
+        "pakistan-snc-islamiyat",
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_W9y6tJiYp9",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Hud",
+      "description": "The child retells how Prophet Hud called the people of Aad to worship Allah alone, and how they answered.",
+      "evidence": [
+        "Says Prophet Hud was sent to the people of Aad",
+        "Says what he asked them to do and what they said back",
+        "Says Prophet Hud and the believers were saved",
+        "Tells the parts in order"
+      ],
+      "assessmentPrompt": "Ask {{name}} who Prophet Hud was sent to, what he told them, and what happened at the end.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 9
+        },
+        "shia": {
+          "start": 9,
+          "end": 10
+        }
+      },
+      "claims": [
+        {
+          "text": "Prophet Hud was sent to the people of Aad to tell them to worship Allah alone, and he asked them for no reward and urged them to ask forgiveness and turn back.",
+          "source": {
+            "work": "quran",
+            "locator": "11:50-52"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "11:50-52"
+            }
+          ]
+        },
+        {
+          "text": "The people said Prophet Hud had brought no clear proof and that they would not leave their gods, and Prophet Hud said he relied on Allah.",
+          "source": {
+            "work": "quran",
+            "locator": "11:53-56"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "11:53-56"
+            }
+          ]
+        },
+        {
+          "text": "Allah saved Prophet Hud and the believers by His mercy, while Aad had rejected Allah's signs and disobeyed the messengers.",
+          "source": {
+            "work": "quran",
+            "locator": "11:58-59"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "11:58-59"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "weekend-learning-publishers",
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_QlJcUroEUa",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Salih",
+      "description": "The child retells how Prophet Salih was sent to Thamud, what the she-camel was, and what became of the people.",
+      "evidence": [
+        "Says Prophet Salih was sent to the people of Thamud",
+        "Says the she-camel was a sign and what the people were told about her",
+        "Says what the people did to her",
+        "Tells the parts in order"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you about Prophet Salih and the she-camel, and what Thamud did.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 10,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 9
+        },
+        "shia": {
+          "start": 7,
+          "end": 10
+        }
+      },
+      "claims": [
+        {
+          "text": "Prophet Salih was sent to Thamud to tell them to worship Allah alone; he gave them Allah's she-camel as a sign and warned them not to harm her.",
+          "source": {
+            "work": "quran",
+            "locator": "11:61-64"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "11:61-64"
+            }
+          ]
+        },
+        {
+          "text": "The people hamstrung the she-camel, Prophet Salih gave them three days, and then the punishment came; Allah saved Prophet Salih and the believers.",
+          "source": {
+            "work": "quran",
+            "locator": "11:65-68"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "11:65-68"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "issv-weekend-school-2015",
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "weekend-learning-publishers",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_u909ssFFns",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Ibrahim",
+      "description": "The child retells how Prophet Ibrahim questioned what his father and people worshipped, broke their idols, and was saved from the fire.",
+      "evidence": [
+        "Says what Prophet Ibrahim asked his father and his people",
+        "Says what he did to the idols and what he told the people to ask",
+        "Says what the people decided to do to him and what Allah ordered the fire to be",
+        "Tells the parts in order"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you the story of Prophet Ibrahim and the idols, and what happened when they tried to burn him.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Prophet Ibrahim asked his father and people what they were devoted to, they said they had found their fathers doing it, and he told them they were in clear error.",
+          "source": {
+            "work": "quran",
+            "locator": "21:51-56"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "21:51-56"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Ibrahim broke the idols except the largest, told the people to ask the idols themselves, and they had to admit the idols could not speak.",
+          "source": {
+            "work": "quran",
+            "locator": "21:57-67"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "21:57-67"
+            }
+          ]
+        },
+        {
+          "text": "The people said to burn him, but Allah ordered the fire to be cool and safe for Prophet Ibrahim.",
+          "source": {
+            "work": "quran",
+            "locator": "21:68-70"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "21:68-70"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Ibrahim asked his father why he worshipped what neither hears nor sees, his father threatened him, and Prophet Ibrahim said he would leave them and call on his Lord.",
+          "source": {
+            "work": "quran",
+            "locator": "19:41-48"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "19:41-48"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart",
+        "pakistan-snc-islamiyat",
+        "icm-weekend-school-maryland",
+        "weekend-learning-publishers",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_mB17g9Al0x",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Tells Prophet Ibrahim's dream and the sacrifice",
+      "description": "The child tells how Prophet Ibrahim saw in a dream that he must sacrifice his son, how both of them submitted, and how Allah rescued the son.",
+      "evidence": [
+        "Says what Prophet Ibrahim saw in his dream and what the son answered",
+        "Says how both of them submitted",
+        "Says what Allah called out and what was given in place of the son",
+        "Tells the parts in order"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you about Prophet Ibrahim's dream, what his son said, and how it ended.",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 11
+        },
+        "shia": {
+          "start": 9,
+          "end": 9
+        }
+      },
+      "claims": [
+        {
+          "text": "Prophet Ibrahim asked for a righteous child and was given news of a forbearing boy, then saw in a dream that he must sacrifice him, and the boy said that, if Allah willed, his father would find him steadfast.",
+          "source": {
+            "work": "quran",
+            "locator": "37:100-102"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "37:100-102"
+            }
+          ]
+        },
+        {
+          "text": "When both had submitted, Allah called to Prophet Ibrahim that he had fulfilled the vision, called it a clear trial, and ransomed the boy with a great sacrifice.",
+          "source": {
+            "work": "quran",
+            "locator": "37:103-107"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "37:103-107"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "ghamidi-sunday-school-level2"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_60c4pFuryV",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Tells how Prophet Ibrahim and Prophet Isma'il raised the House",
+      "description": "The child tells how Prophet Ibrahim and Prophet Isma'il raised the foundations of the House (the Ka'bah, as the class names it) and what they asked Allah.",
+      "evidence": [
+        "Says who raised the foundations of the House",
+        "Says what the two were charged to do for those who come to the House",
+        "Says what they asked Allah as they built",
+        "Tells the parts in order"
+      ],
+      "assessmentPrompt": "Ask {{name}} who built the House, and what Prophet Ibrahim and Prophet Isma'il asked Allah while they were building.",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 11
+        },
+        "shia": {
+          "start": 9,
+          "end": 9
+        }
+      },
+      "claims": [
+        {
+          "text": "Prophet Ibrahim and Prophet Isma'il were charged to keep the House clean for those who circle it and those who pray there, and Prophet Ibrahim asked for a safe city.",
+          "source": {
+            "work": "quran",
+            "locator": "2:125-126"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "2:125-126"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Ibrahim and Prophet Isma'il raised the foundations of the House and asked Allah to accept it, to make them submit to Him, and to send a messenger from their descendants.",
+          "source": {
+            "work": "quran",
+            "locator": "2:127-129"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "2:127-129"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "ghamidi-sunday-school-level2"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_ntFvPgyka3",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Isma'il",
+      "description": "The child says what is told of Prophet Isma'il: that he helped raise the House with Prophet Ibrahim, and that he was true to his promise and told his people to pray and give zakah.",
+      "evidence": [
+        "Names Prophet Isma'il as the one who raised the House with Prophet Ibrahim",
+        "Says he was true to his promise",
+        "Says what he told his people to do",
+        "Names him as a messenger and prophet"
+      ],
+      "assessmentPrompt": "Ask {{name}} what Prophet Isma'il did with his father, and what he told his people.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 9
+        },
+        "shia": {
+          "start": 11,
+          "end": 12
+        }
+      },
+      "claims": [
+        {
+          "text": "Prophet Isma'il helped Prophet Ibrahim raise the foundations of the House and joined him in asking Allah to accept it.",
+          "source": {
+            "work": "quran",
+            "locator": "2:127-128"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "2:127-128"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Isma'il was true to his promise, was a messenger and prophet, told his people to pray and give zakah, and was pleasing to his Lord.",
+          "source": {
+            "work": "quran",
+            "locator": "19:54-55"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "19:54-55"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "pakistan-snc-islamiyat",
+        "weekend-learning-publishers",
+        "issv-weekend-school-2015",
+        "singapore-muis-alive",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_u7wXb5RqEf",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Ishaq",
+      "description": "The child tells how Prophet Ibrahim and his wife were given news of Prophet Ishaq, and that Prophet Ishaq was a prophet.",
+      "evidence": [
+        "Says who brought the good news and to whom",
+        "Says how Prophet Ibrahim's wife reacted",
+        "Says that Prophet Ishaq was a prophet",
+        "Tells the parts in order"
+      ],
+      "assessmentPrompt": "Ask {{name}} how Prophet Ibrahim and his wife were given news of Prophet Ishaq.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 9
+        },
+        "shia": {
+          "start": 11,
+          "end": 12
+        }
+      },
+      "claims": [
+        {
+          "text": "Messengers came to Prophet Ibrahim and gave his wife good news of Prophet Ishaq and, after him, Prophet Ya'qub, and she was amazed because she and her husband were old.",
+          "source": {
+            "work": "quran",
+            "locator": "11:69-73"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "11:69-73"
+            }
+          ]
+        },
+        {
+          "text": "Allah gave Prophet Ibrahim good news of Prophet Ishaq as a prophet among the righteous.",
+          "source": {
+            "work": "quran",
+            "locator": "37:112"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "37:112"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "pakistan-snc-islamiyat",
+        "weekend-learning-publishers",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_rBN_cgFMiP",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Ya'qub",
+      "description": "The child tells what is told of Prophet Ya'qub: what he said to Prophet Yusuf about his dream, his patience when Prophet Yusuf was lost, and his hope in Allah.",
+      "evidence": [
+        "Names Prophet Ya'qub as the father of Prophet Yusuf and his brothers",
+        "Says what he told Prophet Yusuf about his dream",
+        "Says what he said about patience when Prophet Yusuf was lost",
+        "Says what he told his sons to do about hope"
+      ],
+      "assessmentPrompt": "Ask {{name}} what Prophet Ya'qub said to Prophet Yusuf about his dream, and how he behaved when Prophet Yusuf was lost.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Prophet Ya'qub told Prophet Yusuf not to tell his dream to his brothers and said Allah would favour the family of Prophet Ya'qub as He had favoured Prophet Ibrahim and Prophet Ishaq.",
+          "source": {
+            "work": "quran",
+            "locator": "12:4-6"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "12:4-6"
+            }
+          ]
+        },
+        {
+          "text": "When the brothers brought a bloodied shirt, Prophet Ya'qub said patience is best and asked Allah for help.",
+          "source": {
+            "work": "quran",
+            "locator": "12:18"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "12:18"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Ya'qub cried out for Prophet Yusuf in his grief, said he complained of it only to Allah, and told his sons to seek news of Prophet Yusuf and not to despair of Allah's relief.",
+          "source": {
+            "work": "quran",
+            "locator": "12:84-87"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "12:84-87"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "weekend-learning-publishers",
+        "an-nasihah-syllabus-chart",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_CEjWKDjbGT",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Yusuf",
+      "description": "The child retells how Prophet Yusuf's brothers plotted against him, how he came to Egypt and was put in charge of the storehouses, and how he forgave them.",
+      "evidence": [
+        "Says what Prophet Yusuf dreamed and why his brothers plotted against him",
+        "Says what happened to him in the well and in Egypt",
+        "Says what he did when the king dreamed",
+        "Says what he said to his brothers when they met again",
+        "Tells the parts in order"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you the story of Prophet Yusuf from his dream to meeting his brothers again, and what he said to them.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 12
+        },
+        "shia": {
+          "start": 11,
+          "end": 12
+        }
+      },
+      "claims": [
+        {
+          "text": "Prophet Yusuf told his father of a dream of eleven stars, the sun and the moon bowing to him, and his brothers decided to throw him into a well.",
+          "source": {
+            "work": "quran",
+            "locator": "12:4-10"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "12:4-10"
+            }
+          ]
+        },
+        {
+          "text": "The brothers put Prophet Yusuf in the well and told their father a wolf had eaten him; travellers found him and he was sold for a few coins, and the man from Egypt who bought him asked his wife to make his stay comfortable.",
+          "source": {
+            "work": "quran",
+            "locator": "12:15-21"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "12:15-21"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Yusuf was imprisoned and told the meaning of two prisoners' dreams, and later explained the king's dream of seven fat and seven lean cows and advised storing grain.",
+          "source": {
+            "work": "quran",
+            "locator": "12:36-49"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "12:36-49"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Yusuf asked to be put in charge of the land's storehouses and Allah established him in the land.",
+          "source": {
+            "work": "quran",
+            "locator": "12:54-56"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "12:54-56"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Yusuf made himself known to his brothers, said Allah would forgive them, and the family was brought together in Egypt.",
+          "source": {
+            "work": "quran",
+            "locator": "12:89-100"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "12:89-100"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "weekend-learning-publishers",
+        "an-nasihah-syllabus-chart",
+        "issv-weekend-school-2015",
+        "kenya-kicd-ire",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_t2gHzKjOUQ",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Musa",
+      "description": "The child retells how Prophet Musa was saved as a baby, was called by Allah and sent to Pharaoh, and how the Children of Israel were rescued.",
+      "evidence": [
+        "Says how Prophet Musa was saved as a baby",
+        "Says how Allah called Prophet Musa and what signs he was given",
+        "Says what happened with the magicians and with Pharaoh",
+        "Says what happened to the Children of Israel at the sea",
+        "Tells the parts in order"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you the story of Prophet Musa, from the baby in the river to the sea.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Allah inspired Prophet Musa's mother to put him in the river, Pharaoh's household took him up, and he was returned to his mother so she would be comforted.",
+          "source": {
+            "work": "quran",
+            "locator": "28:7-13"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "28:7-13"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Musa saw a fire and was called by his Lord, was shown the staff becoming a snake and his white hand, and was sent to Pharaoh; he asked that his brother Prophet Harun help him.",
+          "source": {
+            "work": "quran",
+            "locator": "20:9-36"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "20:9-36"
+            }
+          ]
+        },
+        {
+          "text": "Magicians were brought to Pharaoh, Prophet Musa's staff swallowed what they had made, the magicians bowed and believed, and Pharaoh threatened them.",
+          "source": {
+            "work": "quran",
+            "locator": "7:112-124"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "7:112-124"
+            }
+          ]
+        },
+        {
+          "text": "Allah parted the sea to save the Children of Israel and drowned Pharaoh's people.",
+          "source": {
+            "work": "quran",
+            "locator": "2:50"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "2:50"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart",
+        "pakistan-snc-islamiyat",
+        "icm-weekend-school-maryland",
+        "weekend-learning-publishers",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_TOhwXhIbST",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells how Prophet Musa learned from a servant of Allah",
+      "description": "The child retells the journey in which Prophet Musa asked to follow a servant of Allah to learn from him, the three things he saw, and the reasons he was then given.",
+      "evidence": [
+        "Says what Prophet Musa asked the servant, and what the servant said about patience",
+        "Names the three things Prophet Musa saw that made him object",
+        "Gives the reason the servant gave for each",
+        "Tells the parts in order"
+      ],
+      "assessmentPrompt": "Ask {{name}} what Prophet Musa asked the servant of Allah, and what the servant explained at the end.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Prophet Musa set out to reach the meeting of the two seas, found a servant of Allah who had been given mercy and knowledge, and asked to follow him to learn; the servant said he would not be able to bear patience.",
+          "source": {
+            "work": "quran",
+            "locator": "18:60-69"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "18:60-69"
+            }
+          ]
+        },
+        {
+          "text": "The servant damaged a boat, killed a boy and repaired a wall, and Prophet Musa objected each time; the servant then explained each act and said he had not done it of his own accord.",
+          "source": {
+            "work": "quran",
+            "locator": "18:71-82"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "18:71-82"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "weekend-learning-publishers"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_qMG83GLslR",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Banu Isra'il after the rescue",
+      "description": "The child tells what happened to the Children of Israel after they were saved from Pharaoh, including the calf and the favours they were given.",
+      "evidence": [
+        "Names the favours Allah gave the Children of Israel in the desert",
+        "Says what the people took for worship while Prophet Musa was away",
+        "Says what Prophet Musa asked his brother and what Prophet Harun answered",
+        "Says that Allah forgave them"
+      ],
+      "assessmentPrompt": "Ask {{name}} what the Children of Israel took for worship while Prophet Musa was away, and what Prophet Harun had told them.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Allah shaded the Children of Israel with clouds, sent them manna and quails, and gave them water from a stone, yet they asked for other foods.",
+          "source": {
+            "work": "quran",
+            "locator": "2:57-61"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "2:57-61"
+            }
+          ]
+        },
+        {
+          "text": "While Prophet Musa was away for forty nights the people took a calf for worship, and later Allah forgave them.",
+          "source": {
+            "work": "quran",
+            "locator": "2:51-52"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "2:51-52"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Musa came back angry and asked Prophet Harun why he had not stopped the people, and Prophet Harun answered that he feared division among them and that he had warned them.",
+          "source": {
+            "work": "quran",
+            "locator": "20:86-94"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "20:86-94"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "weekend-learning-publishers"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_Y5moU3b0Zh",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Isa",
+      "description": "The child retells how Prophet Isa spoke as a baby, was sent to the Children of Israel, and what his disciples said.",
+      "evidence": [
+        "Says what Prophet Isa said when he spoke as a baby",
+        "Names signs Prophet Isa showed by Allah's permission",
+        "Says what Prophet Isa told his people about worshipping Allah",
+        "Says what his disciples answered"
+      ],
+      "assessmentPrompt": "Ask {{name}} what Prophet Isa said as a baby, and what he told the people to do.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "The infant Prophet Isa spoke and said he was Allah's servant, given the Scripture and made a prophet.",
+          "source": {
+            "work": "quran",
+            "locator": "19:29-33"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "19:29-33"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Isa would be a messenger to the Children of Israel who made a bird from clay, healed, and raised the dead, all by Allah's permission, and told them that Allah is his Lord and theirs.",
+          "source": {
+            "work": "quran",
+            "locator": "3:48-51"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "3:48-51"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Isa's disciples said they were helpers of Allah and asked to be counted among the witnesses.",
+          "source": {
+            "work": "quran",
+            "locator": "3:52-53"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "3:52-53"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart",
+        "pakistan-snc-islamiyat",
+        "weekend-learning-publishers",
+        "issv-weekend-school-2015",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_mnFm-TEH3S",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Maryam",
+      "description": "The child tells how Maryam was dedicated by her mother, cared for, and given news of her son.",
+      "evidence": [
+        "Says what Maryam's mother did before she was born",
+        "Says who looked after Maryam",
+        "Says what the angels told Maryam",
+        "Says what she did when her people questioned her"
+      ],
+      "assessmentPrompt": "Ask {{name}} about Maryam: who cared for her, what the angels told her, and what she did when people asked her about her baby.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 12
+        },
+        "shia": {
+          "start": 6,
+          "end": 7
+        }
+      },
+      "claims": [
+        {
+          "text": "Imran's wife dedicated what she carried to Allah, gave birth to Maryam, and Allah accepted her and placed her in Prophet Zakariyya's care.",
+          "source": {
+            "work": "quran",
+            "locator": "3:35-37"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "3:35-37"
+            }
+          ]
+        },
+        {
+          "text": "The angels told Maryam that Allah had chosen her and told her to be devoutly obedient, and gave her news of a son named Prophet Isa.",
+          "source": {
+            "work": "quran",
+            "locator": "3:42-47"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "3:42-47"
+            }
+          ]
+        },
+        {
+          "text": "When her people were shocked at what she had done, Maryam pointed to the baby, who then spoke.",
+          "source": {
+            "work": "quran",
+            "locator": "19:27-30"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "19:27-30"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "weekend-learning-publishers",
+        "talimi-board-kzn",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_54wcxTSDio",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Yunus",
+      "description": "The child retells how Prophet Yunus left his people, was swallowed by a fish, called out to Allah, and was saved.",
+      "evidence": [
+        "Says Prophet Yunus left in anger",
+        "Says what happened to him in the fish",
+        "Says what he called out in the darkness",
+        "Says what happened to his people"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you the story of Prophet Yunus and the fish, and what he said to Allah.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 11
+        },
+        "shia": {
+          "start": 6,
+          "end": 10
+        }
+      },
+      "claims": [
+        {
+          "text": "Prophet Yunus was one of the messengers; he fled to a loaded ship, lost when lots were drawn, and a fish swallowed him; Allah later cast him on the shore, and he had been sent to a hundred thousand or more people who believed.",
+          "source": {
+            "work": "quran",
+            "locator": "37:139-148"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "37:139-148"
+            }
+          ]
+        },
+        {
+          "text": "The man of the fish left in anger, called out in the darkness acknowledging his wrongdoing, and Allah answered him and saved him from distress.",
+          "source": {
+            "work": "quran",
+            "locator": "21:87-88"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "21:87-88"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "weekend-learning-publishers",
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_pWHvJWHc7f",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Dawud",
+      "description": "The child tells what is told of Prophet Dawud: his turning back to Allah, the mountains and birds praising with him, Jalut, and his being tested.",
+      "evidence": [
+        "Says Prophet Dawud often turned back to Allah",
+        "Says what the mountains and birds did with him",
+        "Says what happened with Jalut",
+        "Says what Prophet Dawud did when he saw he had been tested"
+      ],
+      "assessmentPrompt": "Ask {{name}} what the mountains and birds did with Prophet Dawud, and what happened with Jalut.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 12
+        },
+        "shia": {
+          "start": 8,
+          "end": 9
+        }
+      },
+      "claims": [
+        {
+          "text": "Prophet Dawud killed Jalut and Allah gave him kingship and prophethood.",
+          "source": {
+            "work": "quran",
+            "locator": "2:251"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "2:251"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Dawud was a strong servant who often turned back to Allah, the mountains and birds praised with him, and Allah strengthened his kingdom and gave him wisdom.",
+          "source": {
+            "work": "quran",
+            "locator": "38:17-20"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "38:17-20"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Dawud saw that he had been tested, asked forgiveness, bowed and repented, and Allah forgave him and made him a successor to judge justly.",
+          "source": {
+            "work": "quran",
+            "locator": "38:24-26"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "38:24-26"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Dawud was taught to make armour to protect people in battle.",
+          "source": {
+            "work": "quran",
+            "locator": "21:80"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "21:80"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "pakistan-snc-islamiyat",
+        "weekend-learning-publishers",
+        "issv-weekend-school-2015",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_R94AbNCOku",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Sulayman",
+      "description": "The child retells what is told of Prophet Sulayman: the gifts he was given, the ants and the hoopoe, and the Queen of Sheba.",
+      "evidence": [
+        "Names what Allah put under Prophet Sulayman's command",
+        "Says what the hoopoe reported and what Prophet Sulayman did with it",
+        "Says how the Queen of Sheba answered his letter",
+        "Says what the queen did in the end"
+      ],
+      "assessmentPrompt": "Ask {{name}} about the hoopoe and the Queen of Sheba, and what Prophet Sulayman thanked Allah for.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 12
+        },
+        "shia": {
+          "start": 8,
+          "end": 9
+        }
+      },
+      "claims": [
+        {
+          "text": "Prophet Sulayman inherited from Prophet Dawud, was taught the speech of birds and was given armies of jinn, humans and birds; he smiled at the ant's warning and prayed to be grateful.",
+          "source": {
+            "work": "quran",
+            "locator": "27:15-19"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "27:15-19"
+            }
+          ]
+        },
+        {
+          "text": "The hoopoe was missing, then reported a woman ruling Sheba who with her people worshipped the sun; Prophet Sulayman sent her a letter with the hoopoe.",
+          "source": {
+            "work": "quran",
+            "locator": "27:20-31"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "27:20-31"
+            }
+          ]
+        },
+        {
+          "text": "The queen sent a gift, Prophet Sulayman refused it, her throne was brought, and in the end she submitted to Allah with Prophet Sulayman.",
+          "source": {
+            "work": "quran",
+            "locator": "27:35-44"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "27:35-44"
+            }
+          ]
+        },
+        {
+          "text": "Wind and the devils were put under Prophet Sulayman's command.",
+          "source": {
+            "work": "quran",
+            "locator": "38:36-38"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "38:36-38"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "weekend-learning-publishers",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_Kg55ta6SQ2",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Ayyub",
+      "description": "The child retells how Prophet Ayyub called to Allah in his hardship, was answered, and was given his family back.",
+      "evidence": [
+        "Says what Prophet Ayyub called out to Allah in his hardship",
+        "Says what Allah told him to do and what came from it",
+        "Says what Allah gave him back",
+        "Says Allah found him patient"
+      ],
+      "assessmentPrompt": "Ask {{name}} what Prophet Ayyub asked Allah for in his hardship, and how Allah answered.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 12
+        },
+        "shia": {
+          "start": 10,
+          "end": 11
+        }
+      },
+      "claims": [
+        {
+          "text": "Prophet Ayyub called to his Lord about his hardship, was told to strike the ground and a cool spring came for washing and drinking, and Allah gave him back his family with the like of them.",
+          "source": {
+            "work": "quran",
+            "locator": "38:41-43"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "38:41-43"
+            }
+          ]
+        },
+        {
+          "text": "Allah found Prophet Ayyub patient.",
+          "source": {
+            "work": "quran",
+            "locator": "38:44"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "38:44"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Ayyub called to his Lord that hardship had touched him, Allah removed it and restored his family with more, as a mercy and a reminder.",
+          "source": {
+            "work": "quran",
+            "locator": "21:83-84"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "21:83-84"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "safar-learn-about-islam",
+        "weekend-learning-publishers",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_Nwqp3RDxYB",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Zakariyya and Prophet Yahya",
+      "description": "The child retells how Prophet Zakariyya prayed for a child, the news of Prophet Yahya, the sign he was given, and what Prophet Yahya was given.",
+      "evidence": [
+        "Says what Prophet Zakariyya asked for in his prayer",
+        "Says the news given to him and his question",
+        "Says the sign he was given",
+        "Says what Prophet Yahya was given"
+      ],
+      "assessmentPrompt": "Ask {{name}} what Prophet Zakariyya prayed for, what he was told, and what sign he was given.",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 9,
+          "end": 12
+        },
+        "shia": {
+          "start": 12,
+          "end": 12
+        }
+      },
+      "claims": [
+        {
+          "text": "Prophet Zakariyya called on his Lord privately, saying he was old and his wife was barren, and asked for an heir.",
+          "source": {
+            "work": "quran",
+            "locator": "19:2-6"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "19:2-6"
+            }
+          ]
+        },
+        {
+          "text": "He was given good news of a son named Prophet Yahya, asked how it could be, and was told he would not speak to people for three nights as a sign.",
+          "source": {
+            "work": "quran",
+            "locator": "19:7-11"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "19:7-11"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Yahya was told to hold firmly to the Scripture, was given judgment as a boy, compassion and purity, and was devoted to his parents.",
+          "source": {
+            "work": "quran",
+            "locator": "19:12-14"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "19:12-14"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "weekend-learning-publishers",
+        "an-nasihah-syllabus-chart",
+        "iqra-weekend-catalogue",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_2ibNQQ1ftI",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of the companions of the cave",
+      "description": "The child retells how a group of young believers went to a cave, slept there for many years, and woke up.",
+      "evidence": [
+        "Says why the young people went to the cave",
+        "Says what Allah did to them in the cave",
+        "Says what one of them was sent to do when they woke",
+        "Says how long they stayed, as the story tells it"
+      ],
+      "assessmentPrompt": "Ask {{name}} why the young people went into the cave, what happened to them there, and how long they stayed.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 9
+        },
+        "shia": {
+          "start": 11,
+          "end": 12
+        }
+      },
+      "claims": [
+        {
+          "text": "A group of believing youths withdrew to a cave trusting in Allah's mercy and Allah put them to sleep there for years.",
+          "source": {
+            "work": "quran",
+            "locator": "18:9-16"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "18:9-16"
+            }
+          ]
+        },
+        {
+          "text": "When they woke they sent one of them to the city with silver to buy food quietly, fearing they would be stoned or forced back to their former religion if found.",
+          "source": {
+            "work": "quran",
+            "locator": "18:19-20"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "18:19-20"
+            }
+          ]
+        },
+        {
+          "text": "The account says they stayed three hundred years and nine more, and that Allah knows best how long they stayed.",
+          "source": {
+            "work": "quran",
+            "locator": "18:25-26"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "18:25-26"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_bNm4o3Q4sM",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Shu'ayb",
+      "description": "The child retells how Prophet Shu'ayb called the people of Madyan to worship Allah alone and to give fair measure.",
+      "evidence": [
+        "Says Prophet Shu'ayb was sent to Madyan",
+        "Says what he told them about measure and weight",
+        "Says what the chiefs threatened",
+        "Says what became of those who denied him"
+      ],
+      "assessmentPrompt": "Ask {{name}} who Prophet Shu'ayb was sent to, and what he told them about measure and weight.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Prophet Shu'ayb was sent to Madyan to tell them to worship Allah alone and to give full measure and weight without spreading corruption.",
+          "source": {
+            "work": "quran",
+            "locator": "7:85-87"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "7:85-87"
+            }
+          ]
+        },
+        {
+          "text": "The chiefs threatened to drive out Prophet Shu'ayb and those with him, and Prophet Shu'ayb said he relied on Allah.",
+          "source": {
+            "work": "quran",
+            "locator": "7:88-89"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "7:88-89"
+            }
+          ]
+        },
+        {
+          "text": "An earthquake seized the people who denied Prophet Shu'ayb, and they lay dead in their homes.",
+          "source": {
+            "work": "quran",
+            "locator": "7:91-92"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "7:91-92"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "iqra-weekend-catalogue",
+        "icm-weekend-school-maryland",
+        "singapore-muis-alive",
+        "safar-learn-about-islam"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_5klewrFrZO",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Retells the story of Prophet Lut",
+      "description": "The child retells how Prophet Lut warned his people against a wrong they did, how they answered, and how he and his family were saved.",
+      "evidence": [
+        "Says Prophet Lut warned his people",
+        "Says how his people answered him",
+        "Says who was saved and who stayed behind",
+        "Says what came upon the people"
+      ],
+      "assessmentPrompt": "Ask {{name}} what Prophet Lut told his people, how they answered, and who was saved.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Prophet Lut warned his people about a wrong that no one before them had done, they answered by trying to drive his family out, and Allah saved Prophet Lut and his family except his wife.",
+          "source": {
+            "work": "quran",
+            "locator": "7:80-83"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "7:80-83"
+            }
+          ]
+        },
+        {
+          "text": "Allah sent a rain on the people who had been warned, and it was an evil rain.",
+          "source": {
+            "work": "quran",
+            "locator": "27:54-58"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "27:54-58"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_i_0g5o3vj-",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Stories of the prophets",
+      "name": "Tells the story of Dhul Qarnayn",
+      "description": "The child tells how Dhul Qarnayn travelled, what he told the people he met, and how he built a barrier.",
+      "evidence": [
+        "Says Allah gave Dhul Qarnayn a way to everything",
+        "Says what he told the wrongdoers and the believers he met",
+        "Says what the people between the mountains asked of him",
+        "Says he called the barrier a mercy from his Lord"
+      ],
+      "assessmentPrompt": "Ask {{name}} what Dhul Qarnayn did for the people between the two mountains, and what he said about the barrier.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Allah established Dhul Qarnayn on the earth and gave him a way to everything; he travelled and said wrongdoers would be punished and believers would be treated with ease.",
+          "source": {
+            "work": "quran",
+            "locator": "18:83-88"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "18:83-88"
+            }
+          ]
+        },
+        {
+          "text": "A people between two mountains asked him to build a barrier against Gog and Magog, he refused payment, built it with iron and molten copper, and called it a mercy from his Lord.",
+          "source": {
+            "work": "quran",
+            "locator": "18:93-98"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "18:93-98"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

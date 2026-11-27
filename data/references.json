@@ -1,0 +1,1068 @@
+{
+  "version": "v1",
+  "references": [
+    {
+      "slug": "safar-learn-about-islam",
+      "title": "Learn about Islam (Safar curriculum overview)",
+      "publisher": "Safar Publications",
+      "url": "http://docs.safarpublications.org/article/82-what-subjects-does-the-learn-about-islam-series-cover-and-where-can-i-find-a-syllabus-overview",
+      "tradition": "sunni",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": "hanafi",
+      "rights": "All rights reserved; reproduction needs written permission.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "reference",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "wf-tarbiyah",
+      "title": "MCE Tarbiyah curriculum overview, bands C to F",
+      "publisher": "World Federation of KSIMC",
+      "url": "https://madrasahonline.org/wp-content/uploads/2023/02/MCE-C-F-Overview.pdf",
+      "tradition": "shia",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": "sistani",
+      "rights": "All Rights Reserved.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "reference",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "wf-tqc",
+      "title": "Tarbiyah Qur'an Curriculum (TQC)",
+      "publisher": "World Federation of KSIMC",
+      "url": "https://madrasahonline.org/tarbiyah-quran-curriculum-tqc/",
+      "tradition": "shia",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "note": "Read on 2026-11-21: the course page and the eight manuals (Levels 1 to 5 and a transition manual). The manuals state no age; two lesson pages give a band (Level 1, 6 to 7; Level 5 Intermediate, 10 to 11). The recitation text names no tradition; the publisher calls itself Khoja Shia Ithna-Asheri.",
+      "dateRead": "2026-11-21",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "talimi-board-kzn",
+      "title": "Ta'limi Board KZN maktab programme",
+      "publisher": "Jamiatul Ulama KwaZulu-Natal",
+      "url": "https://talimiboardkzn.org/wp-content/uploads/2026/10/Overview-of-the-Maktab-Programme.pdf",
+      "tradition": "sunni",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "No copyright statement in the two documents read.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "iqra-weekend-catalogue",
+      "title": "IQRA' weekend programme catalogue (2024/25)",
+      "publisher": "IQRA'",
+      "url": "https://cdnc.heyzine.com/flip-book/pdf/b7f4458477455c4f6f0a63c55cd5dd491a24bf82.pdf",
+      "tradition": "sunni",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Copyright notice with no reuse terms.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "canada-school-grade-1-8",
+      "title": "Grade 1 to 8 syllabus (headed \"Naseehah Collection\")",
+      "publisher": null,
+      "url": "https://www.smacanada.ca/_files/ugd/fef82d_8a418795daa64b758dcd1f555ce6efd1.pdf",
+      "tradition": "sunni",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "note": "Posted by a Canadian school; the publisher is not confirmed.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "indonesia-pai-2022",
+      "title": "Indonesia: Islamic religious education learning outcomes (2022)",
+      "publisher": null,
+      "url": "https://ia600506.us.archive.org/30/items/capaian-pembelajaran-revisi-2022-untuk-sd-fase-b-kls-3-4/Capaian%20Pembelajaran%20Revisi%202022__UNTUK%20SD_PENDIDIKAN%20AGAMA%20ISLAM.pdf",
+      "tradition": "sunni",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "No licence is stated.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "note": "A ministry file, read through an archive copy; the publisher is not named in the notes.",
+      "printsAgeOrGrade": true,
+      "openStandards": true
+    },
+    {
+      "slug": "kenya-kicd-ire",
+      "title": "Kenya: Islamic religious education curriculum designs",
+      "publisher": "KICD",
+      "url": "https://kicd.ac.ke/wp-content/uploads/2017/10/Volume-3-curriculum-designs-September-2017.pdf",
+      "tradition": "sunni",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "All rights reserved.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "printsAgeOrGrade": true,
+      "openStandards": true
+    },
+    {
+      "slug": "malaysia-kssr-pendidikan-islam",
+      "title": "Malaysia: KSSR Pendidikan Islam, years 1 and 6",
+      "publisher": "Kementerian Pendidikan Malaysia, Bahagian Pembangunan Kurikulum",
+      "url": "https://web.archive.org/web/2023if_/https://asiemodel.net/wp-content/uploads/2022/08/DSKP-TAHUN-1_-PEND-ISLAM-13Jan2016.pdf",
+      "tradition": "sunni",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Rights reserved.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "note": "Read through web archive copies; the publisher is not named in the notes.",
+      "printsAgeOrGrade": true,
+      "openStandards": true
+    },
+    {
+      "slug": "singapore-muis-alive",
+      "title": "Singapore: aLIVE learning programme",
+      "publisher": "MUIS",
+      "url": "https://muis.gov.sg/ie/Programmes/Kids/Kids-aLIVE",
+      "tradition": "sunni",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "pakistan-snc-islamiyat",
+      "title": "Pakistan: Single National Curriculum, Islamiyat grades 1 to 10 (2022)",
+      "publisher": null,
+      "url": "https://www.unique.edu.pk/Content/pdf/DownloadFilesForRnDWebpage/SNC%202022%20Islamiyat%20class%201-10.pdf",
+      "tradition": "sunni",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "note": "The national curriculum in Urdu, read as page images from a university copy; the publisher is not named in the notes.",
+      "printsAgeOrGrade": true,
+      "openStandards": true
+    },
+    {
+      "slug": "wf-taleem-guidelines-2026",
+      "title": "Ta'leem for Tarbiyah guidelines 2026",
+      "publisher": "World Federation of KSIMC",
+      "url": "https://madrasahonline.org/wp-content/uploads/2026/01/Taleem-for-Tarbiyah-Guidelines-2026.pdf",
+      "tradition": "shia",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": "sistani",
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "Year-by-year outcomes. It cites the rule numbers of Ayatullah Sistani's Islamic Laws, and speaks of \"Eids celebrated by Shias\".",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "haydari-madrasah-quran-reading",
+      "title": "Qur'an Reading manuals, Kindergarten to Class 7, and the tajweed handbook (September 2020)",
+      "publisher": "Qur'an Reading Department, Haydari Madrasah (Nairobi)",
+      "url": "https://madrasahonline.org/quran-syllabus/",
+      "tradition": "not-stated",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": null,
+      "rights": "Marked \"NO COPYRIGHT\": may be reproduced for madaris or personal use, not for profit.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "The manuals name no tradition and no school. They are hosted on the website of the World Federation of KSIMC.",
+      "sameVoiceAs": "wf-tarbiyah",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "sim-stanmore-teachers-notes-2017",
+      "title": "Teacher's notes 2017, Classes 1 to 8, with the Junior Qur'an manuals",
+      "publisher": "Shia Ithna'asheri Madressa (SIM), Stanmore, London",
+      "url": "https://madressa.net/2017-teachers-notes/",
+      "tradition": "shia",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": null,
+      "rights": "Copyright 2017 notice with no reuse terms.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "The books call the madressa one of the Khoja Shia Ithna'asheri Muslim Community of Stanmore. A resources page says \"Our Marja', Syed Ali al-Sistani\"; no manual says its rulings follow him. A 2017 edition.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "kisa-steps-to-perfection",
+      "title": "Steps to Perfection Islamic curriculum, Pre-K to Grade 12",
+      "publisher": "Al-Kisa Foundation (Kisa Kids / Kisa Publications)",
+      "url": "https://us.alkisafoundation.org/collections/islamic-curriculum/products.json",
+      "tradition": "not-stated",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "Read through the shop catalogue and two school parent pages. The pages name no school and no scholar for rulings.",
+      "sameVoiceAs": "sim-stanmore-teachers-notes-2017",
+      "printsAgeOrGrade": false
+    },
+    {
+      "slug": "saba-madrasat-ahlulbait-grade7-fiqh",
+      "title": "Madrasat Ahlul'Bait Grade 7 Fiqh book",
+      "publisher": "Madrasat Ahlul'Bait Islamic School, Syllabus Committee, Shia-Muslim Association of Bay Area (SABA)",
+      "url": "https://iec-houston.org/wp-content/uploads/2020/09/Grade7FiqhBook.pdf",
+      "tradition": "shia",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": "sistani",
+      "rights": "Licence notice in the book: free to copy for non-profit educational use.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "One grade only, above this graph's ages. The book cites Ayatullah Sistani's Islamic Laws and tells the pupil to follow their own mujtahid.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "an-nasihah-syllabus-chart",
+      "title": "Islamic Curriculum syllabus chart, Coursebooks C1 to C8",
+      "publisher": "An Nasihah Publications",
+      "url": "https://an-nasihah.com/download/syllabus-chart/",
+      "tradition": "sunni",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "The chart names \"Ahlus Sunnah wal Jama'ah\" in one topic title and names no school of law. Read as a page image; the coursebooks are behind a subscription.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "icm-weekend-school-maryland",
+      "title": "Weekend School: Admission and Curriculum Overview, v1.0 (2007)",
+      "publisher": "Islamic Center of Maryland",
+      "url": "https://icomd.org/wp-content/uploads/School_curriculum.pdf",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "A plan for 2007/08. It names no tradition and no school; it speaks of \"Qura'n and Sunnah\".",
+      "sameVoiceAs": "issv-weekend-school-2015",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "issv-weekend-school-2015",
+      "title": "Curriculum 2015-2016 CE",
+      "publisher": "Islamic School of Silicon Valley",
+      "url": "https://learnislam.org/wp-content/uploads/2015/06/curriculum15.pdf",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "A weekend school plan. It names no tradition and no school.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "sbia-suffa-weekend-school",
+      "title": "Suffa Weekend Islamic Learning Program (WILP) curriculum page",
+      "publisher": "South Bay Islamic Association (SBIA), Suffa",
+      "url": "https://sbia.info/suffa/curriculum",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "It names no school of law, and says its community is diverse in theology. Its list shares wording with the Islamic School of Silicon Valley plan.",
+      "sameVoiceAs": "issv-weekend-school-2015",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "weekend-learning-publishers",
+      "title": "Islamic Studies, Levels 1 to 6 (Revised and Enlarged Edition, 2018)",
+      "publisher": "Weekend Learning Publishers",
+      "url": "https://islamicbookstore.com/b9948.html",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "Read through a bookseller's listings of the contents of each level; the books were not read. Described there as \"based on the Qur'an and authentic Hadith\".",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "ghamidi-sunday-school-level2",
+      "title": "Sunday School Syllabus: God and His Final Messenger 1, Level 2, v1.1 (2023)",
+      "publisher": "Al-Mawrid USA, Ghamidi Center for Islamic Learning",
+      "url": "https://www.ghamidi.org/wp-content/uploads/2023/07/gcil-weekend-school-syllabus-level-2_2023.pdf",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "A Seerah outline, read to topic 25. It says it draws \"from Quran and other authentic sources\".",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "fianz-islamic-studies-books-1-2",
+      "title": "Islamic Studies, Book 1 and Book 2 (Education Series)",
+      "publisher": "FIANZ (Federation of Islamic Associations of New Zealand)",
+      "url": "https://cdnc.heyzine.com/flip-book/pdf/3745eac0f1523a612b2b5a8b0aac9d8fe1bf65cc.pdf",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "Book 1 at the address given; Book 2 at https://cdnc.heyzine.com/flip-book/pdf/d8cf86c3fa293bbdb13d0c57412b74fa4e30ccd4.pdf. The teacher's note calls the learning \"non-denominational\".",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "alfurqan-part-time-school",
+      "title": "Al-Furqan Part-Time School Curriculum (programme details, 2023)",
+      "publisher": "Al-Furqan Part-Time School",
+      "url": "https://schools.macnet.ca/alfurqanpt/wp-content/uploads/sites/45/2024/10/Program-Details-2023-ok.pdf",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "A six-page programme sheet for reading and memorising the Qur'an. It names no tradition and no school.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "mecca-center-quran-curriculum",
+      "title": "Qur'an Curriculum (Sunday school)",
+      "publisher": "MECCA Center",
+      "url": "https://meccacenter.org/about-sunday-school/curriculum/",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "Read only through a summary of the page. It names no recitation tradition and no school.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "nooraani-qaaidah-qsi",
+      "title": "Nooraani Qaaidah, Uthmani Style Adaptation, version 9.1",
+      "publisher": "Quranic Sciences Institute",
+      "url": "https://archive.org/download/lis_lnb21/lisanarb_lnb2103.pdf",
+      "tradition": "not-stated",
+      "usedFor": [],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "A reading primer, read in full. It names no tradition and no school.",
+      "printsAgeOrGrade": false
+    },
+    {
+      "slug": "yassarnal-quran-qaidah",
+      "title": "Qa'idah Yassarnal-Qur'an",
+      "publisher": "Islam International Publications Ltd",
+      "url": "https://files.alislam.cloud/pdf/Yassarnal-Quran-EN-2025.pdf",
+      "tradition": "not-stated",
+      "usedFor": [],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "A reading primer, read in full as text. Its foreword names no school.",
+      "printsAgeOrGrade": false
+    },
+    {
+      "slug": "iqra-reading-primer-analysis",
+      "title": "Iqra' reading primers, volumes 1 to 6",
+      "publisher": "Tim Tadarus Pusat Penelitian LPTQ Nasional 'AMM' Yogyakarta (compiled by As'ad Humam)",
+      "url": "https://jurnalpps.uinsa.ac.id/index.php/jalsat/article/download/352/199",
+      "tradition": "not-stated",
+      "usedFor": [],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "Read only through a 2023 journal article (JALSAT vol. 3 no. 1) that analyses the six volumes; the books were not read.",
+      "printsAgeOrGrade": false
+    },
+    {
+      "slug": "malaysia-kssr-bahasa-arab",
+      "title": "Malaysia: KSSR Bahasa Arab, Years 3 and 6 (curriculum standard, revision 2017)",
+      "publisher": "Kementerian Pendidikan Malaysia, Bahagian Pembangunan Kurikulum",
+      "url": "https://web.archive.org/web/2023/https://asiemodel.net/wp-content/uploads/2022/08/011-DSKP-KSSR-SEMAKAN-2017-BAHASA-ARAB-TAHUN-3.pdf",
+      "tradition": "not-stated",
+      "usedFor": [],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "A national course in Arabic as a foreign and additional language, so no tradition applies. Year 3 at the address given; Year 6 at https://web.archive.org/web/2023/https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSR-Semakan-2017-Bahasa-Arab-Tahun-6.pdf. Read through archive copies.",
+      "printsAgeOrGrade": true,
+      "openStandards": true
+    },
+    {
+      "slug": "malaysia-kssr-pendidikan-islam-y5-y6",
+      "title": "Malaysia: KSSR Pendidikan Islam, Years 5 and 6 (curriculum standard, revision 2017)",
+      "publisher": "Kementerian Pendidikan Malaysia, Bahagian Pembangunan Kurikulum",
+      "url": "http://web.archive.org/web/20240716120443/https://asiemodel.net/wp-content/uploads/2022/08/010_DSKP_KSSR_Semakan_2017_P_Islam_Thn5-PRINT.pdf",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "Year 5 at the address given; Year 6 at http://web.archive.org/web/20240714114746/https://asiemodel.net/wp-content/uploads/2022/08/Pendidikan-Islam-semakan-2017-T6.pdf. Read through archive copies, as page images. It says it is based on \"al-Quran and al-Sunnah\" and names no school.",
+      "printsAgeOrGrade": true,
+      "openStandards": true
+    },
+    {
+      "slug": "australia-acara-arabic-f-10",
+      "title": "Australian Curriculum: Languages, Arabic, Foundation to Year 10 Sequence of Content (v8.1, December 2015)",
+      "publisher": "ACARA (Australian Curriculum, Assessment and Reporting Authority)",
+      "url": "https://docs.acara.edu.au/resources/Arabic_-_Sequence_of_Content.pdf",
+      "tradition": "not-stated",
+      "usedFor": [],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "A national language curriculum, so no tradition applies. It may be written for children who already speak Arabic at home.",
+      "printsAgeOrGrade": true,
+      "openStandards": true
+    },
+    {
+      "slug": "neicc-seerah-level-1",
+      "title": "Introduction to Seerah, Level 1 (weekly plan)",
+      "publisher": "North East Islamic Community Center",
+      "url": "https://islamiccenter.org/?p=11120",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "A 35-week plan. It names no tradition and no school.",
+      "printsAgeOrGrade": false
+    },
+    {
+      "slug": "wiser-standards-2023",
+      "title": "Standards and Certification Process (approved 9 September 2023)",
+      "publisher": "WISER (Weekend Islamic Schools Educational Resources)",
+      "url": "https://wiser-usa.org/wp-content/uploads/2024/02/WISER-Standards-2023-6HR.pdf",
+      "tradition": "not-stated",
+      "usedFor": [],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "Standards for weekend schools, not a syllabus: principles only, no topics or grades. Standards VI, VII and VIII were read.",
+      "printsAgeOrGrade": false
+    },
+    {
+      "slug": "alkutab-programs",
+      "title": "Programme sheets: Qur'an levels Q1 to Q7, Arabic levels A0 to A5, Religion levels R1 to R6",
+      "publisher": "AlKutab Islamic School (Toronto, online)",
+      "url": "https://alkutab.org/programs-courses/",
+      "tradition": "not-stated",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": null,
+      "rights": "Site footer: Copyright 2026, all rights reserved.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "A paragraph and a printed prerequisite for each level, read from page images. Religion levels print ages; Qur'an and Arabic levels print none. The pages do not use the word Shia; the school says it teaches by the Prophet, his family and the twelve Imams, and names no scholar for rulings. Its other public pages were read on 2026-11-22 and give no age for any Arabic level.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "alameen-arabic-scheme-of-work",
+      "title": "Arabic Scheme of Work, Years 1 to 6",
+      "publisher": "Al Ameen Primary School (Birmingham, UK)",
+      "url": "https://alameen.bham.sch.uk/wp-content/uploads/2024/10/Arabic-Scheme-of-Work.pdf",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "Six pages read as page images: aims, objectives and content for each of Years 1 to 6, starting from the alphabet. It prints years and no ages, and does not say who it is for. It calls Arabic \"the language of the Qur'an and Islamic traditions\" and names no school.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "darul-arqam-arabic-scope-sequence",
+      "title": "Scope & Sequence, Arabic I Elementary (AEP), and Arabic Middle School Scope & Sequence",
+      "publisher": "Darul Arqam North",
+      "url": "https://www.darularqamschools.org/uploads/4/9/7/3/49736333/es_arabic_scope_and_sequence.pdf",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "Two week-by-week plans, read as page images; the middle school plan is at https://www.darularqamschools.org/uploads/4/9/7/3/49736333/ms_arabic_scope___sequence.pdf. They say only Elementary and Middle School, with no grades or ages. They name no tradition or school.",
+      "printsAgeOrGrade": false
+    },
+    {
+      "slug": "mccgp-sunday-school-arabic-grades",
+      "title": "Arabic curriculum pages, Grades 1 to 6",
+      "publisher": "MCCGP Sunday School",
+      "url": "https://sites.google.com/view/mccgp-sunday-school/curriculum/arabic_curriculum/arabic_grade_1",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "One page for each of Grades 1 to 6 (the same address with _2 to _6), read through a page reader that summarises. It lists objectives for each grade and prints grades with no ages. It names no tradition.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "stmarys-dubai-arabic-b-non-arabs-2025-26",
+      "title": "Year (1) to (6) Long Term Plan with Curriculum Standards, Arabic (B), 2025-2026",
+      "publisher": "St Mary's School Dubai (the file is hosted on its site; the document does not name a school)",
+      "url": "https://www.stmarysdubai.com/wp-content/uploads/2025/09/Arabic-Non-Arabs-2025-2026.pdf",
+      "tradition": "not-stated",
+      "usedFor": [],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-21",
+      "note": "A plan of 32 weeks for each of Years 1 to 6, read as a PDF and as page images. It prints years and no ages, and the file name says it is for non-Arabs. Its themes are everyday life and it names no tradition.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "madinatul-ilm-arabic-calgary",
+      "title": "Arabic language classes, grades 1 to 12",
+      "publisher": "Madinatul Ilm School (Calgary, Canada)",
+      "url": "https://madinatulilmschool.ca/curriculum/",
+      "tradition": "shia",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-22",
+      "note": "A four-line description of its Arabic classes and ten workbooks, read through a page reader; the Level 1 workbook was read in full. It prints grades with no ages and says no prior Arabic is needed. The curriculum page says \"in the Shia (Twelver / Ithna Ashari) tradition\".",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "alsagoff-arabic-primary-6",
+      "title": "Scheme of Work, Primary 6, Arabic Language",
+      "publisher": "Madrasah Alsagoff Al-Arabiah (Singapore)",
+      "url": "https://www.alsagoff.edu.sg/external/Public_HTML/images/ARKDocuments/PrimaryARK/LUGHAH_ARABIYYAH/LUGHAH-P6.pdf",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-22",
+      "note": "A three-page table of 20 weeks of reading texts and objectives for Primary 6 only, read from the PDF text. It prints no age and does not say who it is for. It names no tradition.",
+      "printsAgeOrGrade": false
+    },
+    {
+      "slug": "cbalb1-arabic-book-description",
+      "title": "English description of an Arabic course book for non-Arabic speakers (file CBALB1)",
+      "publisher": null,
+      "url": "https://cdn.shopify.com/s/files/1/0520/1172/9077/files/English_desc_CBALB1.pdf",
+      "tradition": "not-stated",
+      "usedFor": [],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-22",
+      "note": "A two-page description of one book and the order of skills it teaches, read as PDF text. It prints no age or grade, and names neither a publisher nor a series. It says it is for non-Arabic speakers and names no tradition.",
+      "printsAgeOrGrade": false
+    },
+    {
+      "slug": "furqaan-academy-elementary-guide",
+      "title": "Elementary Curriculum Guide, Grades 1 to 5",
+      "publisher": "Furqaan Academy (Bolingbrook, USA)",
+      "url": "https://bolingbrook.furqaanacademy.org/?p=1007",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-22",
+      "note": "One short description of Arabic for Grades 1 to 5 together, read through a page reader that gave exact quotes. It gives no steps for each grade and no ages. It speaks of the Qur'an and Sunnah and names no school.",
+      "printsAgeOrGrade": false
+    },
+    {
+      "slug": "nigeria-nerdc-islamic-studies-primary",
+      "title": "9-Year Basic Education Curriculum: Islamic Studies for Primary 1-3 and Primary 4-6",
+      "publisher": "Nigerian Educational Research and Development Council (NERDC), Federal Ministry of Education",
+      "url": "https://nerdc.gov.ng/content_manager/primary/pri1-3_islamic.pdf",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-25",
+      "note": "Primary 1 to 3 at the address given; Primary 4 to 6 at https://nerdc.gov.ng/content_manager/primary/pri4-6_islamic.pdf, read in full as PDF text. Topics, performance objectives, content and evaluation guides across Arabic alphabet, Qur'an, Hadith, Tawhid, Fiqh, Sirah and Tahdhib. It names no tradition and no single school of law.",
+      "printsAgeOrGrade": true,
+      "openStandards": true
+    },
+    {
+      "slug": "uae-moe-islamic-education-2011",
+      "title": "The National Developed Document for Islamic Education Curriculum (2011, English version)",
+      "publisher": "United Arab Emirates Ministry of Education, Curriculum Department",
+      "url": "https://islamiceducationinuae.wordpress.com/wp-content/uploads/2018/09/islamic-education-national-curriculum-document-english-version.pdf",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Copyright and distribution rights are reserved for the Ministry of Education, the United Arab Emirates, Curriculum Department.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-25",
+      "note": "Standards, learning outcomes and performance indicators for Kindergarten and Grades 1 to 12, read as PDF text through Grade 6. It says it stems from the Holy Qur'an and Sunnah, presents the Companions as role models, and names no tradition or school of law.",
+      "printsAgeOrGrade": true,
+      "openStandards": true
+    },
+    {
+      "slug": "ad-duha-scope-and-sequence",
+      "title": "Islamic Studies and Arabic Program: Curriculum Scope and Sequence (Preschool to 12th Grade)",
+      "publisher": "Ad-Duha Institute Inc.",
+      "url": "https://archive.org/download/IslamicStudiesScopeAndSequence/Islamic_Studies_Scope_and_Sequence_djvu.txt",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Copyright 2003-2008 Ad-Duha Institute Inc. All rights reserved; fair usage note permits personal or school curriculum planning with acknowledgement and non-commercial use.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-25",
+      "note": "Scope and sequence tables for Mini Mu'min, Pre-K and Levels A to G with printed ages and grades. It cites Ibn Kathir, Hisn al-Muslim and the Sahih Sittah, and names no tradition or school of law.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "darussalam-abdul-aziz-grades-1-6",
+      "title": "Islamic Studies, Grades 1 to 6 (Moulavi Abdul Aziz)",
+      "publisher": "Maktaba Dar-us-Salam (Riyadh)",
+      "url": "https://archive.org/details/islamic-studies-grade-01",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "All rights reserved; no part may be reproduced without written permission of the publisher.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-25",
+      "note": "Grade 1 at the address given; Grades 2 to 6 at the matching archive.org items islamic-studies-grade-02 to 06, read from prefaces, tables of contents and sampled chapters. They print grades with no ages, and name no tradition or school of law.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "uk-date-palm-islamic-studies-progression",
+      "title": "Islamic Studies Curriculum: Progression of Skills, Knowledge and Understanding (Nursery to Year 6)",
+      "publisher": "Date Palm Primary School (London, UK)",
+      "url": "https://datepalmprimary.com/wp-content/uploads/2024/11/Islamic-Studies-Curriculum-Progression-of-SKU.pdf",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-25",
+      "note": "A ten-page progression grid across Nursery, Reception and Years 1 to 6, read in full as PDF text. It prints UK years with no numeric ages, states that all evidence of Islam is based on the Qur'an and Sunnah, and names no tradition or school of law.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "uk-land-of-learning-islamic-studies",
+      "title": "RE Curriculum Overview: Islamic Studies (Reception to Year 6)",
+      "publisher": "Land of Learning Primary School (Leicester, UK)",
+      "url": "https://landoflearning.co.uk/primary-home-o/curriculum/re/",
+      "tradition": "not-stated",
+      "usedFor": [
+        "sunni"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-25",
+      "note": "One summary paragraph for each year from Reception to Year 6 on the school's Religious Education page. It lists the Four Caliphs and Companions among its core areas, prints years with no numeric ages, and names no tradition or school of law.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "madinatul-ilm-religion-quran-calgary",
+      "title": "Curriculum Books: Religion Levels 1 to 8 and Quran Levels 2 to 11",
+      "publisher": "Madinatul Ilm School (Calgary, Canada)",
+      "url": "https://madinatulilmschool.ca/books/",
+      "tradition": "shia",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": null,
+      "rights": "Published by the school as free PDF downloads for students, parents and teachers.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-25",
+      "note": "Religion Levels 1 to 8 and Quran Levels 2 to 8 read as PDF text alongside https://madinatulilmschool.ca/curriculum/. Both pages state \"in the Shia (Twelver / Ithna Ashari) tradition\", and Religion Level 5 teaches taqlid without naming one marja'. Although the school runs from Grade 1 to Grade 12, the Religion and Quran PDFs print level numbers only without mapping individual levels to specific ages or grades.",
+      "printsAgeOrGrade": false
+    },
+    {
+      "slug": "qfatima-qschool-years-1-6",
+      "title": "Q School Curriculum: Infants and Juniors, Years 1 to 6 (Ages 6 to 11)",
+      "publisher": "QFatima (Registered Charity 1129840, UK)",
+      "url": "https://qfatima.com/qschool/q-school-for-infants/q-school-year-1-age-6-years",
+      "tradition": "not-stated",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": null,
+      "rights": "Site footer: Copyright 2026 QFatima.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-25",
+      "note": "Year 1 at the address given; Years 2 to 6 on the matching infants and juniors pages on qfatima.com. Each page prints both UK year and age, and lists topics for Qur'an, Jurisprudence, Beliefs, Prophets, Dua, Ethics, Life, the 14 Ma'sumeen and Calendar. The pages do not use the word Shia and name no marja'.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "as-sadiq-elementary-toronto",
+      "title": "Elementary Curriculum: Arabic and Islamic Studies / Fiqh (Montessori to Grade 8)",
+      "publisher": "As-Sadiq Islamic School (Thornhill, Ontario, Canada)",
+      "url": "https://as-sadiqschool.com/elementary/",
+      "tradition": "shia",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-25",
+      "note": "Grade-band outcomes for Arabic and Qur'an (Montessori, Grades 1 to 3, Grades 4 to 6, Grades 7 to 8) and a three-paragraph overview of Islamic Studies and Fiqh. The Islamic Studies section speaks of \"Shia belief systems\" and names no marja'.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "tanzeemul-makatib-syllabus-india",
+      "title": "Educational Curriculum of Tanzeemul Makatib: Makatib-e-Imamia Syllabus Books (Atfaal to Panjum)",
+      "publisher": "Tanzeemul Makatib (Lucknow, India)",
+      "url": "https://tanzeemulmakatib.org/syllabus-book/",
+      "tradition": "shia",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-25",
+      "note": "Catalogue of the 22-book primary course (preschool to Grade 5, Atfaal to Panjum) and companion tier descriptions at https://tanzeemulmakatib.org/religious-education/. It calls the course significant \"in the Shiite context\" and names no marja'; overview and book structure only.",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "al-jaafaria-nsw-sre-scope-sequence",
+      "title": "Shia Islamic SRE Scope and Sequence, Stages 1 to 3",
+      "publisher": "Al-Jaafaria Society Incorporated (Sydney, NSW, Australia)",
+      "url": "https://www.shiascripture.org.au/scope-sequence/",
+      "tradition": "shia",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": null,
+      "rights": "Not recorded.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-25",
+      "note": "Three one-page scope-and-sequence PDFs for NSW Primary Stages 1, 2 and 3 (Years 1 to 6), read in full alongside https://www.shiascripture.org.au/, which titles the programme \"Shia Islamic SRE\". Names no marja'; counted conservatively with Stanmore because companion curriculum pages share wording with madressa.net.",
+      "sameVoiceAs": "sim-stanmore-teachers-notes-2017",
+      "printsAgeOrGrade": true
+    },
+    {
+      "slug": "saba-madrasat-ahlulbait-grades-1-6",
+      "title": "Madrasat Ahlul'Bait Curriculum Books, Grades 1 to 6 (History, Fiqh, Akhlaq)",
+      "publisher": "Madrasat Ahlul'Bait Islamic School, Syllabus Committee, Shia-Muslim Association of Bay Area (SABA)",
+      "url": "https://www.saba-igc.org/SAB/sab-books.php",
+      "tradition": "shia",
+      "usedFor": [
+        "shia"
+      ],
+      "authority": null,
+      "rights": "Licence notice in the books: free to copy, quote and adapt for non-profit educational use at no more than copying cost.",
+      "permission": {
+        "state": "none",
+        "date": null
+      },
+      "role": "read",
+      "dateRead": "2026-11-25",
+      "note": "Prefaces and tables of contents read across Grades 1 to 6 History, Fiqh and Akhlaq PDFs. The foreword states that the committee compiled material from London-Stanmore and sister madaris, so it is counted as one voice with Stanmore.",
+      "sameVoiceAs": "sim-stanmore-teachers-notes-2017",
+      "printsAgeOrGrade": true
+    }
+  ]
+}

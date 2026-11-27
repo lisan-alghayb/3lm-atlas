@@ -1,0 +1,288 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: History, unit history-later-sunni. Not reviewed, not published.",
+  "topics": [
+    {
+      "id": "bt_qMyEVC-HVQ",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells of Abu Bakr as leader",
+      "description": "The child tells how Abu Bakr was among the first to follow Prophet Muhammad ﷺ and how the people gave him their pledge as leader after the Prophet ﷺ died.",
+      "evidence": [
+        "Says that Abu Bakr was among the first followers of Prophet Muhammad ﷺ",
+        "Says that the people gave Abu Bakr their pledge after the Prophet ﷺ died",
+        "Tells in order what came before and after the Prophet's ﷺ death"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell who became leader of the Muslims after Prophet Muhammad ﷺ died, and what Abu Bakr had done before that.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "After Prophet Muhammad ﷺ died, Abu Bakr spoke to the people and was given the pledge as their leader.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3668"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3668"
+            }
+          ]
+        },
+        {
+          "text": "Ammar reports seeing Prophet Muhammad ﷺ with only a handful of people, Abu Bakr among them.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3660"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3660"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "icm-weekend-school-maryland",
+        "weekend-learning-publishers",
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart",
+        "neicc-seerah-level-1",
+        "issv-weekend-school-2015"
+      ]
+    },
+    {
+      "id": "bt_T3jALO-pVX",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells of Umar as leader",
+      "description": "The child tells how the Muslims felt stronger when Umar accepted Islam, how he was stabbed, and how he named six men to choose the next leader.",
+      "evidence": [
+        "Says that the Muslims felt stronger after Umar accepted Islam",
+        "Says that Umar was stabbed and gave instructions before he died",
+        "Says that a group of six men was named to choose the next leader"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell what happened to Umar at the end of his life and what he asked the six men to do.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Abdullah says the Muslims felt strong after Umar accepted Islam.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3684"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3684"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Muhammad ﷺ spoke of Umar in connection with inspiration among his community.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3689"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3689"
+            }
+          ]
+        },
+        {
+          "text": "After Umar was stabbed, he gave final instructions and named six men, Imam Ali (as), Uthman, al-Zubayr, Talha, Sa'd and Abdur-Rahman ibn Auf, to choose his successor.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3700"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3700"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart",
+        "weekend-learning-publishers",
+        "neicc-seerah-level-1"
+      ]
+    },
+    {
+      "id": "bt_lvcu84Ftx5",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells of Uthman as leader",
+      "description": "The child tells how Uthman was chosen as leader after Umar and what Prophet Muhammad ﷺ told him about Paradise and a calamity to come.",
+      "evidence": [
+        "Says that Uthman was chosen from the six men Umar named",
+        "Says that Uthman was given good news of Paradise by Prophet Muhammad ﷺ",
+        "Says that Uthman was told a calamity would come with the good news"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell how Uthman became leader and what Prophet Muhammad ﷺ told him in the garden.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Uthman was the one chosen from the six men Umar named, and the people of Madinah then gave him their pledge.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3700"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3700"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Muhammad ﷺ gave Uthman good news of Paradise, and the news came with a calamity that would befall him.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3693"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3693"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart",
+        "weekend-learning-publishers",
+        "neicc-seerah-level-1"
+      ]
+    },
+    {
+      "id": "bt_mKIVOvC7Mn",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells of the Companions as a group",
+      "description": "The child says who the Companions were and what Prophet Muhammad ﷺ said about them.",
+      "evidence": [
+        "Says that the Companions were people who were with Prophet Muhammad ﷺ",
+        "Says that Prophet Muhammad ﷺ praised his own generation",
+        "Says that Prophet Muhammad ﷺ asked people not to speak ill of his Companions"
+      ],
+      "assessmentPrompt": "Ask {{name}} who the Companions were and one thing Prophet Muhammad ﷺ said about how to speak of them.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Prophet Muhammad ﷺ praised his own generation and those that came after it.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3650"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3650"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Muhammad ﷺ told people not to speak ill of his Companions, and spoke of how much their giving was worth.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3673"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3673"
+            }
+          ]
+        },
+        {
+          "text": "Prophet Muhammad ﷺ spoke of victory coming in later battles to fighters among whom there was a Companion or a follower of Companions.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3649"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3649"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland",
+        "neicc-seerah-level-1"
+      ]
+    }
+  ]
+}

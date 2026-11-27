@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bearwitness.fyi/schema/languages.schema.json",
+  "title": "Registered languages",
+  "description": "Languages supported by 3lm Atlas, with script, text direction, and whether published views are built on disk.",
+  "type": "object",
+  "required": [
+    "version",
+    "defaultLanguage",
+    "languages"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "defaultLanguage": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[a-z0-9]{2,8})*$"
+    },
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "nativeName",
+          "dir",
+          "script",
+          "publish"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "pattern": "^[a-z]{2,3}(-[a-z0-9]{2,8})*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nativeName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dir": {
+            "type": "string",
+            "enum": [
+              "ltr",
+              "rtl"
+            ]
+          },
+          "script": {
+            "type": "string",
+            "pattern": "^[A-Z][a-z]{3}$"
+          },
+          "publish": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

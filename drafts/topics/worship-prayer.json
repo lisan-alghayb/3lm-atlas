@@ -1,0 +1,558 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Worship and Rulings, Purification and Prayer. Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; most ages are inferred from grades (see the trace file). Checked 2026-11-21 by an independent reader against the notes; 33 of 52 topics cut, the rest trimmed to what the notes carry.",
+  "topics": [
+    {
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland"
+      ],
+      "id": "bt_TdgKKAgnVX",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "name": "Washes for prayer by the method taught",
+      "description": "The child washes for prayer (wudu) by the method their class teaches, and tells which acts are required and which are sunnah.",
+      "evidence": [
+        "Does the washing for prayer from start to finish by the method taught",
+        "Does it as a practical with the teacher watching",
+        "Names the required (fard) acts of the washing",
+        "Names the sunnah acts and the manners of the washing"
+      ],
+      "assessmentPrompt": "Ask {{name}} to wash for prayer while you watch. Then ask which acts their class calls required and which sunnah, and check against their class book or teacher.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Both sides teach the child to wash for prayer. The Sunni-side notes give required acts, sunnah acts, manners and a practical watched by the teacher (Ta'limi Board, An Nasihah, Safar); the Shia-side notes give a checklist with ruling numbers, marked every year from 7 to 8. The acts themselves are not set out in the notes.",
+      "counterpart": "bt_rjyWZdNEUo",
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart"
+      ],
+      "id": "bt_8kzQ3BJumC",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "name": "Performs the full washing by the method taught",
+      "description": "The child performs the full washing (ghusl) by the method their class teaches, and tells which acts are required and which are sunnah.",
+      "evidence": [
+        "Goes through the full washing step by step by the method taught, following the class checklist",
+        "Names the required (fard) acts of the full washing",
+        "Names the sunnah steps"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you the full washing step by step, or to show it on a doll or a diagram, while you check their class checklist. Then ask which acts their class calls required and which sunnah.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Both sides teach the method of the full washing at about 8 to 9. The Sunni-side notes give required acts, sunnah steps and a checklist (Ta'limi Board, An Nasihah); the Shia-side notes give a checklist with ruling numbers. The steps are not set out in the notes.",
+      "counterpart": "bt_9XeV7vYBsz",
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "malaysia-kssr-pendidikan-islam-y5-y6"
+      ],
+      "id": "bt_3mrP-_sikB",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "name": "Tells when and how tayammum is done",
+      "description": "The child tells when the dry washing (tayammum) is done in place of washing, what is needed for it and what ends it, and shows the method.",
+      "evidence": [
+        "Gives the reasons for which tayammum is done",
+        "Names the conditions the class gives",
+        "Names what ends it",
+        "Shows the method"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you when the dry washing is done, what is needed for it and what ends it, then to show the method, as their class book gives.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia-side notes also teach tayammum, as a stated outcome of when and how at 12 to 13 and in lessons at 10 and 12, but give no more, so the notes do not show how the two compare. The Sunni-side notes give it in detail at 10 to 12 (An Nasihah 10 to 11, Ta'limi Board) and, in the Malaysian Year 5 book, as meaning, reasons, conditions, method and what invalidates it.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "id": "bt_Yh-aaYoC0d",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "name": "Becomes pure after using the toilet as taught",
+      "description": "The child says how to make themself pure after using the toilet, for urine and for stool, as their class teaches.",
+      "evidence": [
+        "Says how to become pure after urine",
+        "Says how to become pure after stool",
+        "Tells the toilet manners their class has learnt"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you, step by step, how to become pure after the toilet for urine and for stool, and check against their class book.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni-side notes also teach cleaning after the toilet (istinja) at 6 to 7, as lesson titles only, so the notes do not show how the two compare. The Shia-side notes ask for it as a stated outcome at 8 to 9 and name urine and stool separately.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "id": "bt_rjyWZdNEUo",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "name": "Washes for prayer correctly",
+      "description": "The child washes for prayer (wudu) correctly and is marked against the class checklist.",
+      "evidence": [
+        "Does the washing for prayer from start to finish, marked against the class checklist",
+        "Is marked by a teacher against the checklist, which gives ruling numbers",
+        "Repeats it correctly at the start of the next school year"
+      ],
+      "assessmentPrompt": "Ask {{name}} to wash for prayer while you watch and tick each act on their class checklist, with the teacher or the checklist beside you.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Both sides teach the child to wash for prayer. The Shia-side notes assess it against a checklist with ruling numbers, repeated every year from 7 to 8; the Sunni-side notes give required acts, sunnah acts and manners. The checklist is not set out in the notes.",
+      "counterpart": "bt_TdgKKAgnVX",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026"
+      ],
+      "id": "bt_9XeV7vYBsz",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "name": "Performs the full washing in the order taught",
+      "description": "The child shows or tells the method of the full washing (ghusl) in the order on their class checklist.",
+      "evidence": [
+        "Goes through the full washing in the order on the class checklist",
+        "Is marked against the checklist, which gives ruling numbers, by a teacher",
+        "Repeats it correctly the next year"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you the full washing step by step, or to show it on a doll or diagram, while you check the class checklist.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Both sides teach the method of the full washing at about 8 to 9. The Shia-side notes assess it against a checklist with ruling numbers; the Sunni-side notes give required acts, sunnah steps and a checklist. The checklist has a boys' and a girls' sheet and the notes read only the boys' sheet, so no steps are given here.",
+      "counterpart": "bt_8kzQ3BJumC",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "id": "bt_xBYX3aJnZI",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "name": "Names impure things and how water clears them",
+      "description": "The child names impure things from the class list and says how water is used to make a thing pure again.",
+      "evidence": [
+        "Names three of the five impure things on the class list (urine, stool, blood, dog, pig)",
+        "Names all five",
+        "Says how water is used to remove impurity, as the class gives"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name the impure things on their class list and how water is used to make something pure again.",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni-side notes also teach impurity at 8 to 9 (types of impurity) but do not list them, so the notes do not show how the two compare. The Shia-side notes name three impure things at 7 to 8 and five at 8 to 9, and how water removes them.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "id": "bt_YuOYwTXVDP",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "name": "Tells how clothing and carpets are made pure",
+      "description": "The child gives the meaning of four words about purity and impurity, names seven impure things, and says how clothing or a carpet is made pure with the two kinds of water their class names.",
+      "evidence": [
+        "Gives the meaning of taharah, najasah, najis al-ayn and mutanajjis",
+        "Names the seven impure things on the class list (the five learnt earlier and two more)",
+        "Says how clothing or a carpet is made pure with each of the two kinds of water the class names (kurr and qalil)"
+      ],
+      "assessmentPrompt": "Ask {{name}} what the four words mean and to name the impure things on their class list. Then ask how a carpet is made pure.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni-side notes also teach impurities with their cleaning methods and types of water at 10 to 12, as titles only, so the notes do not show how the two compare. The Shia-side notes define four terms, give seven impure things at 10 to 11 and make clothing or a carpet pure with two kinds of water.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "icm-weekend-school-maryland",
+        "pakistan-snc-islamiyat",
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "id": "bt_i5NU33x8bq",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "name": "Names the five daily prayers and their times",
+      "description": "The child names the five daily prayers and says when in the day each is prayed.",
+      "evidence": [
+        "Says how many prayers there are each day",
+        "Names the five daily prayers",
+        "Says when in the day each one is prayed"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name the five daily prayers in order and say when in the day each one is prayed.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland"
+      ],
+      "id": "bt_MI9wz6TFoe",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "name": "Prays two units with the positions in order",
+      "description": "The child prays a prayer of two units, doing the positions in the order they are taught.",
+      "evidence": [
+        "Names the positions of the prayer",
+        "Does the positions in order through a two-unit prayer",
+        "Looks where their class book says in each position"
+      ],
+      "assessmentPrompt": "Ask {{name}} to pray a two-unit prayer while you watch, naming each position as they go. Check the order against their class book.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland"
+      ],
+      "id": "bt_p9OJ9cFR3v",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "name": "Prays a whole prayer from start to finish",
+      "description": "The child prays a whole prayer of two, three or four units from start to finish.",
+      "evidence": [
+        "Prays a whole two-unit prayer, a three-unit prayer and a four-unit prayer, each from start to finish",
+        "Does it as a practical with the teacher watching",
+        "Includes the sunnah acts and supplications the class has learnt"
+      ],
+      "assessmentPrompt": "Ask {{name}} to pray a whole prayer while you watch, and tell them in advance how many units it has. Check against their class book or teacher.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Both sides ask for a whole prayer from start to finish. The Sunni-side notes give a practical at grades 3 to 5 (8 to 10) and a ladder of two-, three- and four-unit prayers; the Shia-side notes mark a three-unit prayer against a checklist with ruling numbers. The actions are not set out in the notes.",
+      "counterpart": "bt_eouU_1sHNs",
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "id": "bt_LugP0MmUET",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "name": "Sees to the six things needed before praying",
+      "description": "The child sees to the things needed before praying: the body, clothes and place pure, the time, the washing, and the qiblah.",
+      "evidence": [
+        "Names the six things to see to before praying, as the class book lists them",
+        "Checks that the body, clothes and place are pure before starting",
+        "Checks the time has come and faces the qiblah",
+        "Does the washing for prayer first"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name the things to see to before praying and to check each one before a practice prayer.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia-side notes list six things to see to before praying (body, clothes and place pure, time, washing, qiblah) in a Class 3 lesson at 6 to 7, and ask for six main things at 7 to 8 (the notes give that list as an acronym only, not expanded). The Sunni-side notes give the lesson titles 'preparation' and 'conditions' only, so the notes do not show how the two compare.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "id": "bt_J0YtpMxQW3",
+      "type": "LANGUAGE",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "name": "Says the two calls to prayer",
+      "description": "The child says the call to prayer (adhan) and the second call (iqamah) in Arabic and gives their meaning.",
+      "evidence": [
+        "Says the call to prayer in Arabic by heart",
+        "Says the second call in Arabic by heart",
+        "Gives the meaning of the two calls"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the call to prayer and then the second call, and to say what they mean. If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 8,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia-side notes ask for the two calls in Arabic with a translation at 7 to 8. The Sunni-side notes also teach the call and the second call at 6 to 9, but the notes do not show how the two compare. The words are not set out in the notes.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "drawnFrom": [
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "id": "bt_eouU_1sHNs",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "name": "Prays a whole prayer against the checklist",
+      "description": "The child prays a prayer of two, three or four units from start to finish and is marked against the class checklist for each part.",
+      "evidence": [
+        "Prays a two-unit, a three-unit and a four-unit prayer, each from start to finish",
+        "Starts with the intention and the opening takbir",
+        "Is marked part by part against the class checklist: standing, recitation, bowing, prostration, the sitting, qunut, and the testimony and greeting",
+        "Is marked by a teacher, with the checklist giving ruling numbers"
+      ],
+      "assessmentPrompt": "Ask {{name}} to pray a three-unit prayer while you hold the class checklist and tick each part as they do it. Use the checklist from their teacher. If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Both sides ask for a whole prayer from start to finish. The Shia-side notes mark a three-unit prayer against a checklist with ruling numbers at every age from 7 to 8, and teach two-, three- and four-unit prayers at 6 to 7; the Sunni-side notes give a practical at 8 to 10 and a ladder of two-, three- and four-unit prayers. The checklist has a boys' and a girls' sheet; the notes read only the boys' sheet line by line, so this topic names the parts of the prayer and leaves out the hand, eye and body positions.",
+      "counterpart": "bt_p9OJ9cFR3v",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026"
+      ],
+      "id": "bt_nO0M-TbYGy",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "name": "Tells what the words of the prayer mean",
+      "description": "The child gives the meaning of the words said in the prayer.",
+      "evidence": [
+        "Gives the meaning of the two surahs said in the prayer",
+        "Gives the meaning of the four tasbihat and the words in bowing",
+        "Gives the meaning of the testimony and the greeting"
+      ],
+      "assessmentPrompt": "Ask {{name}} what the words of the prayer mean, one part at a time, and check against their class book.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026"
+      ],
+      "id": "bt_dwDMYygSn7",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "name": "Makes the intention for prayer",
+      "description": "The child makes the intention (niyyah) before praying, naming which prayer it is and that it is for Allah.",
+      "evidence": [
+        "Says what the intention is",
+        "Makes the intention before a practice prayer, naming which prayer it is",
+        "Says that it is made to draw near to Allah",
+        "Says that showing off makes the prayer void"
+      ],
+      "assessmentPrompt": "Ask {{name}} to make the intention before a practice prayer and then to say what it is for.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017",
+        "saba-madrasat-ahlulbait-grade7-fiqh"
+      ],
+      "id": "bt_U-HnYxEhE6",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "name": "Tells how the prayer is shortened when travelling",
+      "description": "The child gives the number of units each prayer has for a traveller and says when the shortened prayer is prayed.",
+      "evidence": [
+        "Gives the number of units for each prayer of a traveller, as the book gives",
+        "Says when the shortened prayer is prayed",
+        "Explains the term hadd al-tarakhus as the class gives it"
+      ],
+      "assessmentPrompt": "Ask {{name}} how many units each prayer has for a traveller and when the prayer is shortened, as their class book says.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni-side notes also teach the traveller's prayer at 10 to 12 (the shortened prayer, the traveller), as titles only, so the notes do not show how the two compare. The Shia-side notes give the units for each prayer of a traveller, when it is prayed, and a term for the limit.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026"
+      ],
+      "id": "bt_E3y6I7tRQV",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "name": "Names the six required prayers and the prayer for signs",
+      "description": "The child names the six required prayers and says when and how the prayer for signs (salat al-ayat) is prayed.",
+      "evidence": [
+        "Names the six required prayers",
+        "Says when the prayer for signs becomes required",
+        "Says how the prayer for signs is done, as the book gives"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name the six required prayers and to tell you when and how the prayer for signs is prayed, as their class book says.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-22: links for the Character subject, drawn from the topics' own words. Not reviewed, not published. Human reviewers must accept or reject every item.",
+  "dependencies": [
+    {
+      "id": "bl_9sSa2HPIf-",
+      "topicId": "bt_cVzdckIwQh",
+      "prerequisiteId": "bt_55s2ljQqGe",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows the Arabic greeting and its reply, with their meaning, finds it easier to offer the greeting and answer it as a habit.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_68B6QpHDlF",
+      "topicId": "bt_9lX6N5YnCn",
+      "prerequisiteId": "bt_cVzdckIwQh",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "Speaking politely includes greeting people with a smile, so a child who already offers and answers a greeting has a start on it.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_c37FL-FE3w",
+      "topicId": "bt_qa33EbenJg",
+      "prerequisiteId": "bt_CEjWKDjbGT",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the story of Prophet Yusuf, who forgave his brothers, has an example to point to when saying what forgiving means.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_Q01yE9HVlC",
+      "topicId": "bt_5SH99AI8Ju",
+      "prerequisiteId": "bt_MQzgk-FU2u",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has learned the hadith on helping others has a first saying to draw on when giving examples of how Muslims treat one another.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_cBltW50M72",
+      "topicId": "bt_5SH99AI8Ju",
+      "prerequisiteId": "bt_XhtW2Eqqgg",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows the story of the brotherhood of the Muhajirin and Ansar can give an example when explaining how Muslims treat one another as brothers and sisters.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_XcocrQ4QDO",
+      "topicId": "bt_r7ia3ooq-V",
+      "prerequisiteId": "bt_lQf5VmnGkj",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "Sharing with other children and helping at home is the earlier, simpler form of giving or doing something for a person in need.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_IHtvOdtc23",
+      "topicId": "bt_r7ia3ooq-V",
+      "prerequisiteId": "bt_wULrJy3hVG",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has learned the hadith on feeding the hungry has a saying to draw on when saying why helping those in need is taught.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_5PdnIcae8m",
+      "topicId": "bt_-zYAB7cQiB",
+      "prerequisiteId": "bt_JTG1ueclZQ",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "Parents are the nearest relatives, so a child who already respects them has a first relative to keep in touch with before other relatives.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_ssvzpExNrA",
+      "topicId": "bt_dfpd8lQVhv",
+      "prerequisiteId": "bt_haqfHilO3Z",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "Naming one quality of Prophet Muhammad ﷺ and copying it is the earlier, simpler step towards saying that he is the example to follow.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl__5g4jXn_IG",
+      "topicId": "bt_Osjz9PkfJg",
+      "prerequisiteId": "bt_dfpd8lQVhv",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who can say that Prophet Muhammad ﷺ is the example to follow can see why tolerance is taught from his example.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_BaCeTV5GQ1",
+      "topicId": "bt_wOcaZ3r8Ix",
+      "prerequisiteId": "bt_dfpd8lQVhv",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who can say that Prophet Muhammad ﷺ is the example to follow can see why doing work with excellence is taught from his example.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_s8osOhMnXV",
+      "topicId": "bt_Js9vx59J_0",
+      "prerequisiteId": "bt_dfpd8lQVhv",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who can say that Prophet Muhammad ﷺ is the example to follow can then name the qualities taught as his character.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_6utNLt208r",
+      "topicId": "bt_Js9vx59J_0",
+      "prerequisiteId": "bt_HmmdnSvsRb",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows the examples told of the good character of Prophet Muhammad ﷺ has qualities to name and act on.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_oPMea7tHIc",
+      "topicId": "bt_WT-Y-_uBir",
+      "prerequisiteId": "bt_Qrk-lcDS6d",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who can say thank you in Arabic phrases and knows what they mean has words ready for thanking people.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_ESpUGVXtCO",
+      "topicId": "bt_KDejV6n_oN",
+      "prerequisiteId": "bt_Kg55ta6SQ2",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows the story of Prophet Ayyub, whom Allah found patient in his hardship, has an example to give when talking about patience.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_IqN_mkwWHo",
+      "topicId": "bt_SePGCLijf5",
+      "prerequisiteId": "bt_chER89zRdk",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "Keeping clean is one way of looking after the body, so a child who does it has a habit to name when giving examples of looking after the body.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_UWMBGzSLUZ",
+      "topicId": "bt_c_uUMqPXKM",
+      "prerequisiteId": "bt_fUwkZbGxzw",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows who Imam Musa al-Kadhim (as) was can follow what is taught about the virtue named with him.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_4hknrHgBL2",
+      "topicId": "bt_c_uUMqPXKM",
+      "prerequisiteId": "bt_-YHs9GzzrM",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows who Imam Ali ar-Rida (as) was can follow what is taught about the virtue named with him.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_iS0zOQ_V87",
+      "topicId": "bt_c_uUMqPXKM",
+      "prerequisiteId": "bt_NEV10VGLJ2",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows who Imam Muhammad at-Taqi (as) was can follow what is taught about the virtue named with him.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_ULO4ID_8lT",
+      "topicId": "bt_c_uUMqPXKM",
+      "prerequisiteId": "bt_VxsEttksGf",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows who Imam Ali an-Naqi (as) was can follow what is taught about the virtue named with him.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_swcdpzvfXu",
+      "topicId": "bt_c_uUMqPXKM",
+      "prerequisiteId": "bt_l4xSHZHvZG",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows who Imam Hasan al-Askari (as) was can follow what is taught about the virtue named with him.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

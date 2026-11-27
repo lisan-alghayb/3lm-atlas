@@ -1,0 +1,605 @@
+{
+  "_note": "Draft outline statements for Character. Not reviewed. Not published.",
+  "subject": "Character",
+  "statements": [
+    {
+      "id": "bo_NlcLgYoGns",
+      "subject": "Character",
+      "domain": "Manners",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can show the everyday manners of greeting, eating and using the toilet, and can say how to be kind to animals, as they are taught at this age.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8",
+        "iqra-weekend-catalogue",
+        "kenya-kicd-ire",
+        "pakistan-snc-islamiyat"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_iSB3pAj3Qx",
+      "subject": "Character",
+      "domain": "Manners",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "A child can also name the habits taught for sleeping and grooming, and can say how to welcome a guest.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds manners for sleeping, grooming and hospitality to the shared statement.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_PdHVKwB7TT",
+      "subject": "Character",
+      "domain": "Manners",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "A child can also follow the classroom rules taught at this age and the use of Bismillah.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": "Adds classroom manners to the shared statement.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_1HreGTxDPQ",
+      "subject": "Character",
+      "domain": "Manners",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can say how to keep the places around them clean and look after the environment, as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "kenya-kicd-ire"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_onrpgB2Not",
+      "subject": "Character",
+      "domain": "Manners",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child can also explain how to deal with anger and why forbearance is taught, and can name the habits taught for healthy eating.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds anger, forbearance and healthy eating to the shared statement.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_gyYCP_8zhW",
+      "subject": "Character",
+      "domain": "Manners",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child can also show the manners taught for eating and drinking and for being in the mosque.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8",
+        "kenya-kicd-ire"
+      ],
+      "claims": [],
+      "difference": "Adds manners for eating and drinking and for the mosque to the shared statement.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_LjtT9l8Ptm",
+      "subject": "Character",
+      "domain": "Manners",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "By the end of ages 10 to 12, a child can explain the manners of dress and of avoiding waste as this tradition teaches them.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "kenya-kicd-ire"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_6cIy2b08N3",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can say how to show respect to parents and elders and how to be a good friend.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "safar-learn-about-islam",
+        "indonesia-pai-2022",
+        "pakistan-snc-islamiyat"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_0ebOV6IrMy",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can give examples of respect for parents, of being a good friend, and of keeping a trust.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_bIecnbS3Qh",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child can also speak of the wider Muslim community (the ummah) and of hijab, as this tradition teaches them.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds the ummah and hijab to the shared statement.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_ZPSCXqJcAx",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child can also give examples of sharing and fairness, and say what brotherhood among Muslims means as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8",
+        "iqra-weekend-catalogue"
+      ],
+      "claims": [],
+      "difference": "Adds sharing, fairness and brotherhood to the shared statement.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_Mau1k173Or",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can explain how to treat neighbours and the people of the wider community, as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "canada-school-grade-1-8"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_aYghzXnSVX",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "A child can also retell the advice a father gives his son as it is taught, and can say how to use gadgets and keep modesty.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds a father's advice to his son, gadgets and modesty to the shared statement.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_ja0TlgU1DD",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "A child can also talk about dialogue between people of different faiths, as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "indonesia-pai-2022"
+      ],
+      "claims": [],
+      "difference": "Adds dialogue between faiths to the shared statement.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_jp5bvnJXbz",
+      "subject": "Character",
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "By the end of ages 6 to 7, a child can name the virtue this tradition links with each Imam (as) it introduces.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_jEHh4t5fFm",
+      "subject": "Character",
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "By the end of ages 6 to 7, a child can name a few things that Prophet Muhammad ﷺ did each day and say how to follow one of them.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "singapore-muis-alive"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_n9GPGAl3sT",
+      "subject": "Character",
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can talk about Prophet Muhammad ﷺ with love and name qualities of his that are taught at this age.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_uN_F7cR0OW",
+      "subject": "Character",
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child can also name the virtues taught for the Imams (as) after him.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds the virtues of the Imams (as) to the shared statement.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_YbAOpU_Ujc",
+      "subject": "Character",
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "By the end of ages 10 to 12, a child can explain how this tradition teaches following Prophet Muhammad ﷺ and his family, including the virtues of the Imams (as).",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_K6OdcxQfj9",
+      "subject": "Character",
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "By the end of ages 10 to 12, a child can describe the character of Prophet Muhammad ﷺ and explain why Muslims are taught to obey God and His Messenger.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "pakistan-snc-islamiyat"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_vbK93sOCtV",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "By the end of ages 6 to 7, a child can give examples of good words, honesty and noticing their own faults, as taught at this age.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "iqra-weekend-catalogue",
+        "indonesia-pai-2022",
+        "singapore-muis-alive"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_W0Q-GQCr0o",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can name good deeds and sins taught at this age and say why leaving sins and doing good matters.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_L06cUXxz9p",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child can also speak of the body and the soul, as this tradition teaches.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds the body and the soul to the shared statement.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_a7TLZ5Hi2M",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child can also give examples of telling the truth and keeping a promise, and of forgiving others.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "canada-school-grade-1-8",
+        "pakistan-snc-islamiyat",
+        "iqra-weekend-catalogue"
+      ],
+      "claims": [],
+      "difference": "Adds truth, promises and forgiveness to the shared statement.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_N_BmmqgqST",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can explain patience and leaving pride, and what growing up and taking responsibility means, as taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "safar-learn-about-islam",
+        "pakistan-snc-islamiyat"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_u_69fCC7w5",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "A child can also explain self-purification, sincere intention, and the faults of showing one thing and meaning another.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds self-purification, intention and hypocrisy to the shared statement.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_z7Bnxk9b5o",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "A child can also give examples of dealing with anger, using time well, and keeping attention in prayer.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "iqra-weekend-catalogue",
+        "canada-school-grade-1-8",
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": "Adds anger, time and concentration to the shared statement.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ],
+  "gaps": [
+    {
+      "domain": "Manners",
+      "ages": "10 to 12",
+      "graph": "shia",
+      "problem": "The Shia notes list no manners for ages 10 to 12 (gadgets and modesty sit under dealing with others), so there is no statement; the notes do not say nothing is taught."
+    },
+    {
+      "domain": "Manners",
+      "ages": "6 to 7",
+      "graph": "sunni",
+      "problem": "Classroom rules and Bismillah are shown by one Sunni document only (Safar)."
+    },
+    {
+      "domain": "Manners",
+      "ages": "10 to 12",
+      "graph": "sunni",
+      "problem": "Dress is shown by Safar and waste by Kenya (grade 6); no two documents show the same theme."
+    },
+    {
+      "domain": "Dealing with others",
+      "ages": "8 to 9",
+      "graph": "sunni",
+      "problem": "Dealings with other faiths are shown by Indonesia (older phase) only; Singapore's tolerance is at age 8, so it was not cited. Ages are inferred."
+    },
+    {
+      "domain": "Dealing with others",
+      "ages": "10 to 12",
+      "graph": "base",
+      "problem": "Neighbours are shown for this age in the Shia notes and in the Canada syllabus (grade 4) only; other Sunni documents list them earlier."
+    },
+    {
+      "domain": "Dealing with others",
+      "ages": "10 to 12",
+      "graph": "sunni",
+      "problem": "Dealings with other faiths are shown by Indonesia (older phase) only; Singapore's tolerance is at age 8, so it was not cited. Ages are inferred."
+    },
+    {
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "ages": "6 to 7",
+      "graph": "sunni",
+      "problem": "Following the Prophet is shown by one Sunni document only (Singapore, age 7)."
+    },
+    {
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "ages": "6 to 7",
+      "graph": "base",
+      "problem": "The Shia notes show only the Imams' virtues here, not the Prophet's own character, so no shared statement."
+    },
+    {
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "ages": "8 to 9",
+      "graph": "base",
+      "problem": "The Shia notes show the Prophet's mercy and persistence; the Sunni notes show only love for the Prophet (Safar), not his qualities. The shared wording is a stretch and needs both reviewers."
+    },
+    {
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "ages": "10 to 12",
+      "graph": "shia",
+      "problem": "The notes list the Prophet and his family together for this age without naming his own character."
+    },
+    {
+      "domain": "Knowing and bettering oneself",
+      "ages": "6 to 7",
+      "graph": "shia",
+      "problem": "The Shia notes list no self-improvement theme at ages 6 to 7; there is no statement."
+    },
+    {
+      "domain": "Knowing and bettering oneself",
+      "ages": "10 to 12",
+      "graph": "base",
+      "problem": "Ages 10 to 12 for the Sunni documents are inferred; the maturity theme comes from Safar Textbook 6 only on the Sunni side."
+    },
+    {
+      "domain": "Dealing with others",
+      "ages": "10 to 12",
+      "graph": "base",
+      "problem": "No Sunni note shows neighbours or the wider community at this band; Canada puts neighbours in grade 4 and Kenya in grade 2. The shared statement is shown by the Shia notes alone at this band."
+    }
+  ],
+  "proposals": [
+    "Sunni reviewer: no Companion is named in this subject, so no honorific form is needed here.",
+    "Owner: the base statement for Following the example, ages 8 to 9, rests on thin Sunni evidence. Reviewers may prefer one statement per tradition.",
+    "Reviewers: are modesty and hijab better placed under Manners or under Dealing with others? The Shia notes put them under Dealing with others."
+  ]
+}

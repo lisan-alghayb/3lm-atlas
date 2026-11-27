@@ -1,0 +1,165 @@
+{
+  "_note": "Corroborate single-voice (S-13) topics from the newly read Sunni and Twelver Shia syllabuses after independent second-reader check (2026-11-25): cut Pre-K Ad-Duha surahs, thinner speaking/fasting matches, and verse fragments; Madinatul Ilm (printsAgeOrGrade=false) corroborates topic content alongside existing age-printing Shia sources.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bt_LpRaXBhGlW",
+      "expectedHash": "aff1ffd0ae428cb3df2afcef676ff9759a2b7f28e6b64c609bfe58881e32cdfa",
+      "set": {
+        "drawnFrom": [
+          "talimi-board-kzn",
+          "uae-moe-islamic-education-2011"
+        ]
+      },
+      "why": "UAE MoE Grade 1 explicitly assigns memorising Surah Quraysh."
+    },
+    {
+      "id": "bt_ojxfQvdadv",
+      "expectedHash": "4cd57ac165c9be1e05cbe08811495e14783119751bd1689375bf187a5db5f912",
+      "set": {
+        "drawnFrom": [
+          "talimi-board-kzn",
+          "uae-moe-islamic-education-2011"
+        ]
+      },
+      "why": "UAE MoE Grade 2 explicitly assigns memorising Surah al-'Asr."
+    },
+    {
+      "id": "bt_13TMpOIdM8",
+      "expectedHash": "24b9d1cdfa856a6d9d603925107619ddb5c227622d043831fa3d3fb9ba96f55f",
+      "set": {
+        "drawnFrom": [
+          "talimi-board-kzn",
+          "uae-moe-islamic-education-2011"
+        ]
+      },
+      "why": "UAE MoE Grade 1 explicitly assigns memorising Surah al-Fil."
+    },
+    {
+      "id": "bt_foaR60YNkJ",
+      "expectedHash": "8393b53a43ed2fbae1c2bc1301aeeaa2e20b27e69cf4dab05571be2c172006ac",
+      "set": {
+        "drawnFrom": [
+          "talimi-board-kzn",
+          "nigeria-nerdc-islamic-studies-primary",
+          "uae-moe-islamic-education-2011"
+        ]
+      },
+      "why": "NERDC Primary 2 (Suratul-Lahab) and UAE MoE Grade 1 (Al-Masad) both explicitly assign memorising Surah al-Masad."
+    },
+    {
+      "id": "bt_t4Igb5kU7p",
+      "expectedHash": "b36e2dd9e538c5cf66416eb9ab0cf5b09a39717d8fd6f2cd5def6e5b26fc6843",
+      "set": {
+        "drawnFrom": [
+          "talimi-board-kzn",
+          "nigeria-nerdc-islamic-studies-primary",
+          "uae-moe-islamic-education-2011"
+        ]
+      },
+      "why": "NERDC Primary 2 and UAE MoE Grade 1 both explicitly assign memorising Surah an-Nasr."
+    },
+    {
+      "id": "bt_cc5dPBywcv",
+      "expectedHash": "6b77a7d5bd002bfce0dd34a9ed6e7803ec1b1e490c2950260721b9c65d9de2af",
+      "set": {
+        "drawnFrom": [
+          "icm-weekend-school-maryland",
+          "nigeria-nerdc-islamic-studies-primary",
+          "darussalam-abdul-aziz-grades-1-6"
+        ]
+      },
+      "why": "NERDC Primary 5-6 and Darussalam Grades 5-6 explicitly require reading Arabic verses of assigned surahs and stating their meanings."
+    },
+    {
+      "id": "bt_Osjz9PkfJg",
+      "expectedHash": "f0ee067f6ff67b5119accc5459ff3c06d83f1fb29e3730091533c9aea879a643",
+      "set": {
+        "drawnFrom": [
+          "pakistan-snc-islamiyat",
+          "uae-moe-islamic-education-2011"
+        ]
+      },
+      "why": "UAE MoE Grades 3-4 (Pivot 7 Tolerance) explicitly require defining tolerance, telling a story of Prophet Muhammad's ﷺ tolerance toward those who mistreated him, and applying tolerance in one's own dealings."
+    },
+    {
+      "id": "bt_p0kt6CkyBz",
+      "expectedHash": "59d5566ff9292ba88f1bd2b27c2893a39f4325adf37405656aba674d4e664150",
+      "set": {
+        "drawnFrom": [
+          "sim-stanmore-teachers-notes-2017",
+          "madinatul-ilm-religion-quran-calgary"
+        ]
+      },
+      "why": "Madinatul Ilm Religion Level 5 Lesson 22 explicitly teaches Prophet Muhammad ﷺ halting the caravan at Ghadir Khumm on the return from the Farewell Hajj and declaring Imam Ali (as) maula (topic content corroboration; age comes from Stanmore)."
+    },
+    {
+      "id": "bt_crGWEt_PB2",
+      "expectedHash": "601ec89276b383f439e7ca130f73968eb5df43c2c4972a433ea9ecf41ac9b3cd",
+      "set": {
+        "drawnFrom": [
+          "haydari-madrasah-quran-reading",
+          "madinatul-ilm-religion-quran-calgary"
+        ]
+      },
+      "why": "Madinatul Ilm Quran Level 5 explicitly assigns Surah al-'Alaq for recitation and memorisation (topic content corroboration; age comes from Haydari)."
+    },
+    {
+      "id": "bt_r8apr8U4eB",
+      "expectedHash": "64689bc051c32586504dcd231006368d994a34495b1c7d1ba037994ea67f9633",
+      "set": {
+        "drawnFrom": [
+          "haydari-madrasah-quran-reading",
+          "madinatul-ilm-religion-quran-calgary"
+        ]
+      },
+      "why": "Madinatul Ilm Quran Level 5 explicitly assigns Surah al-A'la for recitation and memorisation (topic content corroboration; age comes from Haydari)."
+    },
+    {
+      "id": "bt_Fhrim0t8F0",
+      "expectedHash": "316d08bc045549949344f9e3f8c503a9e9f18ed670805fbbf408a93a01ee7f4b",
+      "set": {
+        "drawnFrom": [
+          "haydari-madrasah-quran-reading",
+          "madinatul-ilm-religion-quran-calgary"
+        ]
+      },
+      "why": "Madinatul Ilm Quran Level 5 explicitly assigns Surah al-Balad for recitation and memorisation (topic content corroboration; age comes from Haydari)."
+    },
+    {
+      "id": "bt_T11Op8VHu-",
+      "expectedHash": "7e3e6ac370a6845bd9c6b7af93b5085722dd4c2737aeb76975abbf08eba3ed88",
+      "set": {
+        "drawnFrom": [
+          "haydari-madrasah-quran-reading",
+          "madinatul-ilm-religion-quran-calgary"
+        ]
+      },
+      "why": "Madinatul Ilm Quran Level 5 explicitly assigns Surah al-Infitar for recitation and memorisation (topic content corroboration; age comes from Haydari)."
+    },
+    {
+      "id": "bt_MQA2U-L1sG",
+      "expectedHash": "24d6201b13bb7c5b7dd6cf9d9c3a22b230425da9ee303bf8bd81dc9ef85bed38",
+      "set": {
+        "drawnFrom": [
+          "haydari-madrasah-quran-reading",
+          "madinatul-ilm-religion-quran-calgary"
+        ]
+      },
+      "why": "Madinatul Ilm Quran Level 5 explicitly assigns Surah al-Layl for recitation and memorisation (topic content corroboration; age comes from Haydari)."
+    },
+    {
+      "id": "bt_9wKsvsmAbU",
+      "expectedHash": "cc0a0fae7f7e898d3a6d89801ba979766254596d2f7e05dca5fcc8cdfd525f20",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "wf-taleem-guidelines-2026",
+          "haydari-madrasah-quran-reading",
+          "madinatul-ilm-religion-quran-calgary"
+        ]
+      },
+      "why": "Madinatul Ilm Quran Level 3 (citing 97:1-5) and Religion Level 6 Lesson 11 explicitly name Laylat al-Qadr as a special night and teach that the Holy Qur'an was revealed on it (topic content corroboration; age comes from WF/Haydari)."
+    }
+  ]
+}

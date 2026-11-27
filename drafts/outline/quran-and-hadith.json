@@ -1,0 +1,479 @@
+{
+  "_note": "Draft outline statements for Qur'an and Hadith. Not reviewed. Not published.",
+  "subject": "Qur'an and Hadith",
+  "statements": [
+    {
+      "id": "bo_zxMYIJn9oA",
+      "subject": "Qur'an and Hadith",
+      "domain": "Reciting",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child begins to recite short surahs aloud.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "indonesia-pai-2022"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_OvohGRltSm",
+      "subject": "Qur'an and Hadith",
+      "domain": "Reciting",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child recites from the Qur'an and reads the marks for silence (sukun) and for doubled letters (shaddah).",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "wf-tqc"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_55EVOISyk_",
+      "subject": "Qur'an and Hadith",
+      "domain": "Reciting",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child reads the Qur'an aloud from the printed copy (mushaf).",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "canada-school-grade-1-8",
+        "wf-tqc"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_zPqeWErn4M",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child learns a first set of short surahs by heart and says them aloud.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "kenya-kicd-ire",
+        "singapore-muis-alive"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_RGO6qfLF4d",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child adds more short surahs from the end of the Qur'an to the set already learned.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "kenya-kicd-ire",
+        "pakistan-snc-islamiyat"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_Qb51a7aLdD",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child keeps adding surahs by heart, a new set each year.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "singapore-muis-alive"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_2eCLWKg7Ka",
+      "subject": "Qur'an and Hadith",
+      "domain": "Understanding chosen verses",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": null,
+      "notTaught": true,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_VrIM19LJA6",
+      "subject": "Qur'an and Hadith",
+      "domain": "Understanding chosen verses",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "By the end of ages 6 to 7, a child meets the verse each lesson is built on, and learns that the Qur'an is a special book to read, as the lessons present it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_JnrLENJ_mp",
+      "subject": "Qur'an and Hadith",
+      "domain": "Understanding chosen verses",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "By the end of ages 8 to 9, a child can say the main message of a chosen short surah and recites it with its meaning.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "indonesia-pai-2022",
+        "pakistan-snc-islamiyat"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_G6tvnTR7a7",
+      "subject": "Qur'an and Hadith",
+      "domain": "Understanding chosen verses",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "By the end of ages 8 to 9, a child meets the verse each lesson is built on, as the lessons present it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_AO6dqCck6a",
+      "subject": "Qur'an and Hadith",
+      "domain": "Understanding chosen verses",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "By the end of ages 10 to 12, a child learns the meanings of chosen surahs and how to act on them, and learns about the virtues of the Qur'an.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "pakistan-snc-islamiyat"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_LmK6EJ3vf5",
+      "subject": "Qur'an and Hadith",
+      "domain": "Understanding chosen verses",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "By the end of ages 10 to 12, a child keeps meeting the verse each lesson is built on, and learns about the Qur'an as the final revelation, as the lessons present it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_Ve5fExzB8L",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "By the end of ages 6 to 7, a child learns a few short hadith, three in one syllabus, and learns why hadith and the Sunnah matter, as it is taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "singapore-muis-alive"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_XUSsRapeqg",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "By the end of ages 6 to 7, a child meets one hadith with each lesson, as the lessons present it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_eqtPyCu7m4",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "By the end of ages 8 to 9, a child learns more short hadith on themes such as honesty and kindness. One syllabus counts fifteen over the grades that cover roughly ages 8 to 10.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "canada-school-grade-1-8",
+        "kenya-kicd-ire",
+        "indonesia-pai-2022",
+        "pakistan-snc-islamiyat"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_eUYENwmufD",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "By the end of ages 8 to 9, a child meets one hadith with each lesson, as the lessons present it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_-PLy5se0HF",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "By the end of ages 10 to 12, a child keeps learning short themed hadith, and learns how the Qur'an and hadith relate and who gathered the hadith.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "iqra-weekend-catalogue",
+        "canada-school-grade-1-8"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_i9bYGbTavQ",
+      "subject": "Qur'an and Hadith",
+      "domain": "Hadith",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "By the end of ages 10 to 12, a child meets one hadith with each lesson, including a lesson on the hadith of the two weighty things, as the lessons present it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    }
+  ],
+  "gaps": [
+    {
+      "domain": "Reciting",
+      "ages": "6 to 7",
+      "graph": "shia",
+      "problem": "No Shia source shows reciting from the Qur'an at this age: Tarbiyah has no reading course, and the Tarbiyah Qur'an course (wf-tqc) states no ages and was read only as a page summary. The Shia placement of this base statement is therefore unsupported."
+    },
+    {
+      "domain": "Reciting",
+      "ages": "8 to 9",
+      "graph": "shia",
+      "problem": "wf-tqc states no ages and was read only as a page summary, so placing its marks-and-tajwid levels at 8 to 9 is an inference."
+    },
+    {
+      "domain": "Reciting",
+      "ages": "10 to 12",
+      "graph": "shia",
+      "problem": "wf-tqc states no ages and was read only as a page summary, so placing its reading-from-the-mushaf level at 10 to 12 is an inference. The level documents were not read."
+    },
+    {
+      "domain": "Reciting",
+      "ages": "8 to 9",
+      "graph": "sunni",
+      "problem": "Reading amounts differ widely between Sunni documents (some finish the whole Qur'an by about 12 to 13, others set short surahs only); the statement names no amount. The marks for silence and doubled letters are shown by only one Sunni document (Safar, whose own ages are inferred)."
+    },
+    {
+      "domain": "Memorising short surahs",
+      "ages": "6 to 7",
+      "graph": "shia",
+      "problem": "No Shia source shows memorising short surahs: Tarbiyah band B has a lesson on Surah al-Ikhlas and one on Ayat al-Kursi, which the notes do not describe as memorising, and Tarbiyah Qur'an course memorisation targets are not stated. wf-tarbiyah is not cited."
+    },
+    {
+      "domain": "Memorising short surahs",
+      "ages": "8 to 9",
+      "graph": "shia",
+      "problem": "No Shia source shows memorising short surahs at this age; the notes say nothing found."
+    },
+    {
+      "domain": "Memorising short surahs",
+      "ages": "10 to 12",
+      "graph": "shia",
+      "problem": "No Shia source shows memorising short surahs at this age; the notes mention only a lesson on Surah ad-Dahr and a note on reciting short surahs in prayer."
+    },
+    {
+      "domain": "Memorising short surahs",
+      "ages": "6 to 7",
+      "graph": "sunni",
+      "problem": "Sunni lists differ in which surahs come first (for example one starts with al-Fatihah, al-Falaq and an-Nas, another with al-Asr, al-Falaq, al-Lahab and an-Nasr), so the statement names none."
+    },
+    {
+      "domain": "Understanding chosen verses",
+      "ages": "6 to 7",
+      "graph": "sunni",
+      "problem": "Marked not taught from Safar's note (nothing found for this age). The other Sunni documents show nothing at this age either, but several were read only in part."
+    },
+    {
+      "domain": "Understanding chosen verses",
+      "ages": "8 to 9",
+      "graph": "shia",
+      "problem": "Tarbiyah notes show each lesson built on a verse, not what a child is expected to explain about it. Lesson contents were not read."
+    },
+    {
+      "domain": "Understanding chosen verses",
+      "ages": "8 to 9",
+      "graph": "sunni",
+      "problem": "Ages for Indonesia (phase B) and Pakistan (grades 3 to 5) are inferred and straddle 8 to 10."
+    },
+    {
+      "domain": "Understanding chosen verses",
+      "ages": "10 to 12",
+      "graph": "sunni",
+      "problem": "Ages for Safar's Qur'an virtues unit and Pakistan's grades 6 to 8 meanings are inferred."
+    },
+    {
+      "domain": "Hadith",
+      "ages": "6 to 7",
+      "graph": "sunni",
+      "problem": "The notes name no hadith collection for any Sunni document, and the number of hadith is given by one document only (Pakistan, three). Singapore's age-7 item is about why hadith matter."
+    },
+    {
+      "domain": "Hadith",
+      "ages": "8 to 9",
+      "graph": "sunni",
+      "problem": "The count of fifteen is Pakistan's, over grades 3 to 5; no other Sunni document gives a count. Collections are not named in the notes."
+    },
+    {
+      "domain": "Hadith",
+      "ages": "10 to 12",
+      "graph": "sunni",
+      "problem": "IQRA' grade 4 (ages 9 to 10) straddles 8 to 9 and 10 to 12; placing the compilers item here is an inference. Talimi's forty hadith over the years has no stated grade split."
+    },
+    {
+      "domain": "Hadith",
+      "ages": "6 to 7",
+      "graph": "shia",
+      "problem": "Tarbiyah lesson contents were not read: how many hadith there are, which collections they come from, and how they are taught are not known. The notes do not say whether a child learns them by heart."
+    },
+    {
+      "domain": "Hadith",
+      "ages": "10 to 12",
+      "graph": "shia",
+      "problem": "The hadith of the two weighty things is named only as a lesson title in band D module 3; the notes do not show what a child is asked to do with it."
+    },
+    {
+      "domain": "Hadith",
+      "ages": "6 to 7",
+      "graph": "sunni",
+      "problem": "Kenya lists hadith themes (obedience, cleanliness and others) with no grade, so no theme is named for this age."
+    },
+    {
+      "domain": "Reciting",
+      "ages": "10 to 12",
+      "graph": "sunni",
+      "problem": "Safar shows stopping at the end of a word and stop signs, but no Shia note does, so they are left out of the base statement."
+    },
+    {
+      "domain": "Reciting",
+      "ages": "8 to 9",
+      "graph": "sunni",
+      "problem": "Safar also shows the lengths of stretching, left out because no Shia note shows it."
+    }
+  ],
+  "proposals": [
+    "Reviewers: for Tarbiyah Qur'an course (wf-tqc), please say at what ages each level is usually taught, and whether any level has memorising targets. The base statements for Reciting depend on it.",
+    "Shia reviewer: please say which short surahs a child learns by heart at each age band, and whether Surah al-Ikhlas and Surah al-Fatihah are among them. Sunni notes list al-Fatihah, al-Ikhlas, al-Falaq and an-Nas early, but the Shia notes list neither as memorised.",
+    "Memorising short surahs is a base strand, so it cannot hold a tradition's own list. If the lists differ, the owner may want to change this strand's home to both.",
+    "Owner: the Hadith strand's two sides name no collection. Decide whether the outline should name the collections each tradition draws on, once the reviewers say which.",
+    "Sunni reviewer: no Companion is named in these statements, so no honorific form is needed here. If one is added later, please say which form to use."
+  ]
+}

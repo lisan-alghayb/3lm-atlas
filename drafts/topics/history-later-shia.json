@@ -1,0 +1,997 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: History, Later history, Shia graph. Not reviewed, not published. Human reviewers must accept or reject every item. Each claim cites a registered work at a place read on a public page; see drafts/trace/history-later-shia.md.",
+  "topics": [
+    {
+      "id": "bt_uABD_SNnqw",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Names the twelve Imams in order",
+      "description": "The child says the names of the twelve Imams (as) one after another, from Imam Ali (as) to Imam al-Mahdi (as).",
+      "evidence": [
+        "Says the twelve names in order without skipping one",
+        "Gives the first three after Imam Ali (as) as al-Hasan, al-Husayn and Ali ibn al-Husayn",
+        "Says that Imam al-Mahdi (as) is the twelfth"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the names of the twelve Imams (as) in order, as far as they can. Help with a name if they stop, and note where they stopped.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "The work gives a chapter to the birth of each Imam (as) in turn: Ali, al-Hasan, al-Husayn, Ali ibn al-Husayn, Muhammad ibn Ali, Ja'far ibn Muhammad, Musa ibn Ja'far, Ali ibn Musa, Muhammad ibn Ali the second, Ali ibn Muhammad, al-Hasan ibn Ali, and last the Possessor of Divine Authority.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), chapter titles 113 and 115 to 125, in order (chapter 114 is Fatima)"
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_GKKmvYHr91",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells the story of Imam Ali (as)",
+      "description": "The child tells, in order, what the class learned of Imam Ali (as): that he was first to believe, that he took part in the battles beside Prophet Muhammad ﷺ, and how his life ended.",
+      "evidence": [
+        "Says that Imam Ali (as) was the first to believe",
+        "Names two or three battles in which he took part, such as Badr, Uhud or Khaybar",
+        "Says that he was struck in the mosque at Kufa and died two days later",
+        "Says where he is buried"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you the story of Imam Ali (as) as they remember it: what he is known for, then how his life ended.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "The work gathers reports that Imam Ali (as) was the first of all responsible people to believe in God and His Messenger.",
+          "source": {
+            "work": "irshad",
+            "locator": "Part 1, Chapter II, \"Reports of his Priority in Belief in God and His Apostle and of his Being the First of all Responsible Men in (Faith)\" (the page prints no page numbers)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "The work has a chapter on his part in the campaigns beside the Prophet ﷺ, taking in Badr, Uhud, Khaybar, the conquest of Makkah, Hunayn and Tabuk.",
+          "source": {
+            "work": "irshad",
+            "locator": "Part 1, Chapter III, \"The Military Exploits of the Commander of the Faithful\", sections on Badr, Uhud and Khaybar (the page prints no page numbers)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "Imam Ali (as) was struck by Ibn Muljam in the mosque of Kufa on the night of 19 Ramadan, 40 AH, and he died on 21 Ramadan.",
+          "source": {
+            "work": "irshad",
+            "locator": "Part 1, Chapter I, \"Virtues, Qualities and Achievements of the Commander of the Faithful\", Introduction"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "Imam Ali (as) was buried at al-Ghari, at Najaf in Kufa.",
+          "source": {
+            "work": "irshad",
+            "locator": "Part 1, Chapter I, \"Reports about the Place of the Grave of the Commander of the Faithful, Peace be on him, and an Explanation of the Circumstances of his Burial\", and the Introduction"
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah",
+        "kisa-steps-to-perfection"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_y53SNWwIps",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells the story of Imam al-Hasan (as)",
+      "description": "The child tells who Imam al-Hasan (as) was, how he became Imam after his father, and how his life ended.",
+      "evidence": [
+        "Says that Imam al-Hasan (as) was the son of Imam Ali (as) and Sayeda Fatima al-Zahra (as)",
+        "Says that the people gave him their pledge after his father's death",
+        "Says that he died of poison and was buried at al-Baqi' in Madinah"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you who Imam al-Hasan (as) was and what happened to him at the end of his life.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Imam al-Hasan (as) was born in Madinah in Ramadan, a son of Sayeda Fatima al-Zahra (as), the Prophet's ﷺ daughter, and the Prophet ﷺ named him al-Hasan.",
+          "source": {
+            "work": "irshad",
+            "locator": "The Imamate of al-Hasan (as), Howard edition pp. 279 to 289 (the range the page prints; no page number per section), opening section"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "After the death of his father Imam Ali (as), the people gave their pledge to Imam al-Hasan (as) on a Friday in Ramadan of 40 AH.",
+          "source": {
+            "work": "irshad",
+            "locator": "The Imamate of al-Hasan (as), Howard edition pp. 279 to 289 (the range the page prints; no page number per section), \"Al-Hasan's Succession to the Caliphate and his Abdication\""
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "Imam al-Hasan (as) was poisoned, died in Madinah in Safar, and was buried at al-Baqi' beside Fatima bint Asad (as).",
+          "source": {
+            "work": "irshad",
+            "locator": "The Imamate of al-Hasan (as), Howard edition pp. 279 to 289 (the range the page prints; no page number per section), \"Reports of the Cause of the Death of al-Hasan, Peace be on him, and of Mu'awiya Poisoning him, the Story of his Burial and the Actions and Statements Concerning that\""
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "The report names Ja'da bint al-Ash'ath as the one who gave him the poison that caused his death.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 115, no. 3"
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_JHKFu7D8GI",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells the story of Imam al-Husayn (as)",
+      "description": "The child tells who Imam al-Husayn (as) was and why he left Madinah for Makkah when Yazid asked for his pledge.",
+      "evidence": [
+        "Says that Imam al-Husayn (as) was a son of Sayeda Fatima al-Zahra (as)",
+        "Says that Prophet Muhammad ﷺ named him",
+        "Says that he refused to give his pledge to Yazid",
+        "Says that he left Madinah for Makkah"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you who Imam al-Husayn (as) was and what he did when Yazid asked for his pledge.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Imam al-Husayn (as) was born in Madinah, a son of Sayeda Fatima al-Zahra (as), the Prophet's ﷺ daughter; the Prophet ﷺ named him Husayn, and his kunya was Abu Abd Allah.",
+          "source": {
+            "work": "irshad",
+            "locator": "The Life of Imam Husayn (an extract of al-Irshad, Howard edition; the page prints no page numbers), section \"Imam al-Husayn ibn Ali\""
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "When Mu'awiya died in Rajab of 60 AH, Yazid asked for the pledge of Imam al-Husayn (as); he did not give it and left Madinah for Makkah.",
+          "source": {
+            "work": "irshad",
+            "locator": "The Life of Imam Husayn (an extract of al-Irshad, Howard edition; the page prints no page numbers), section \"The Account of the Martyrdom of al-Husayn\", opening, and the account of his refusal"
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_pqYq3ypVsS",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells the events that led to Karbala",
+      "description": "The child tells, in order, what happened from the people of Kufa's letters to the day Imam al-Husayn (as) was stopped on the road.",
+      "evidence": [
+        "Says that the people of Kufa wrote to invite Imam al-Husayn (as)",
+        "Says that he sent his cousin Muslim ibn Aqil ahead and that Muslim was killed in Kufa",
+        "Says that he left Makkah for Iraq and was stopped on the way by al-Hurr's horsemen",
+        "Says that he told his companions they were free to leave"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you, in order, what happened after Imam al-Husayn (as) left Madinah, up to the point where he was stopped on the road.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Supporters in Kufa wrote to invite Imam al-Husayn (as); he sent his cousin Muslim ibn Aqil ahead, Muslim was killed in Kufa, and he then set out for Iraq.",
+          "source": {
+            "work": "irshad",
+            "locator": "The Life of Imam Husayn (an extract of al-Irshad, Howard edition; the page prints no page numbers), sections on the letters from Kufa and Muslim ibn Aqil"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "He left Makkah for Iraq on the day of Tarwiya, 8 Dhu al-Hijja of 60 AH.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"The Journey of Imam Husayn\" (al-Irshad, Howard edition pp. 305 to 326, the range the page prints), section \"Imam Husayn (as) sets out on his Journey\""
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "At Zubala he told the people with him they were free to leave, and most of them dispersed, leaving his own followers from Madinah and a small group.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"The Journey of Imam Husayn\" (al-Irshad, Howard edition pp. 305 to 326, the range the page prints), section \"Imam Husayn (as) sets out on his Journey\""
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "Al-Hurr ibn Yazid came with about one thousand horsemen, said he was ordered not to leave Imam al-Husayn (as) until he brought him to Ibn Ziyad in Kufa and not to fight him, and travelled alongside him.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"The Journey of Imam Husayn\" (al-Irshad, Howard edition pp. 305 to 326, the range the page prints), section \"The Continuation of the Journey\""
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_ytzDwXV-jR",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells what happened to Imam al-Husayn (as) at Karbala",
+      "description": "The child tells that Imam al-Husayn (as) was martyred at Karbala on the day of Ashura, and that his camp was kept from water.",
+      "evidence": [
+        "Says that Imam al-Husayn (as) was martyred at Karbala on the day of Ashura",
+        "Says that it was in Muharram of the year 61 AH",
+        "Says that his camp was kept from water"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you in a few sentences what happened to Imam al-Husayn (as) at Karbala. Listen for the day of Ashura and the water.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Imam al-Husayn (as) was killed at Karbala in Muharram of 61 AH, by forces under Ubayd Allah ibn Ziyad and Umar ibn Sa'd, and Imam al-Sadiq (as) says it was the day of Ashura.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 116, no. 0 (the chapter's opening note) and no. 1"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "On 2 Muharram of 61 AH Umar ibn Sa'd set out from Kufa with about four thousand horsemen, and Ibn Ziyad ordered that Imam al-Husayn (as) and his followers be kept from water.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"The Journey of Imam Husayn\" (al-Irshad, Howard edition pp. 305 to 326, the range the page prints), section \"The Continuation of the Journey\""
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_BGODoe9uWO",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells of the companions of Imam al-Husayn (as)",
+      "description": "The child names some of those who stayed with Imam al-Husayn (as) and tells how they spent the night before Ashura.",
+      "evidence": [
+        "Says that Imam al-Husayn (as) told his companions they were free to leave",
+        "Says that they refused to leave",
+        "Says that they spent the night in prayer",
+        "Names one or two companions, such as Zuhayr ibn al-Qayn or al-Abbas"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you what Imam al-Husayn (as) said to his companions on the last night and what they answered. Ask them to name one companion.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 10,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "On the last night Imam al-Husayn (as) spoke to his companions and released them from their oath, they refused to leave, and they spent the night in prayer.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"The Journey of Imam Husayn\" (al-Irshad, Howard edition pp. 305 to 326, the range the page prints), the account of the last night (9 Muharram)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "The account names Zuhayr ibn al-Qayn, who at first held back and then chose to go with Imam al-Husayn (as), and names al-Abbas, who was the first to say they would not leave him and who went out to meet the other side's horsemen and ask for time.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"The Journey of Imam Husayn\" (al-Irshad, Howard edition pp. 305 to 326, the range the page prints), the account of the last night (9 Muharram)"
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_e8RhMO1WY2",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells how Imam al-Hasan (as) made a peace treaty",
+      "description": "The child tells why Imam al-Hasan (as) accepted a truce with Mu'awiya and what the terms were.",
+      "evidence": [
+        "Says that Mu'awiya marched toward Iraq against Imam al-Hasan (as)",
+        "Says that many in his army turned away from him",
+        "Says that he accepted a truce",
+        "Names one term, such as safety for his followers"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you why Imam al-Hasan (as) made a truce with Mu'awiya, and one thing the truce promised.",
+      "ageRangeStart": 12,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Mu'awiya advanced toward Iraq, Imam al-Hasan (as) gathered an army of mixed loyalties, and many in it doubted him or turned away.",
+          "source": {
+            "work": "irshad",
+            "locator": "The Imamate of al-Hasan (as), Howard edition pp. 279 to 289 (the range the page prints; no page number per section), \"Al-Hasan's Succession to the Caliphate and his Abdication\""
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "Facing desertions, Imam al-Hasan (as) accepted a truce whose terms included an end to the cursing of his father, safety for his followers and the restoring of their rights, after which he returned to Madinah.",
+          "source": {
+            "work": "irshad",
+            "locator": "The Imamate of al-Hasan (as), Howard edition pp. 279 to 289 (the range the page prints; no page number per section), \"Al-Hasan's Succession to the Caliphate and his Abdication\""
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_Fohv9sa15K",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells the story of Imam Zayn al-Abidin (as)",
+      "description": "The child tells who Imam Zayn al-Abidin (as) was, how long he led, and some of what he is remembered for.",
+      "evidence": [
+        "Says that Imam Zayn al-Abidin (as) was the son of Imam al-Husayn (as)",
+        "Says that he was born in Madinah and died there",
+        "Tells that he worshipped for long periods",
+        "Tells that he forgave a man who insulted him"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you who Imam Zayn al-Abidin (as) was and one thing he is remembered for.",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Ali ibn al-Husayn, known as Imam Zayn al-Abidin (as), was a son of Imam al-Husayn (as), born in Madinah in 38 AH; he lived with his father for twenty-three years and led for thirty-four years after him.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"Imam Ali Ibn al Husayn (as)\", opening account (the page prints no page numbers)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "He died in Madinah in 95 AH and was buried at al-Baqi' beside his uncle Imam al-Hasan (as).",
+          "source": {
+            "work": "irshad",
+            "locator": "\"Imam Ali Ibn al Husayn (as)\", opening account (the page prints no page numbers)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "The reports tell of his long worship, his forgiving a man who insulted him, and his freeing a maidservant who had hurt him by accident.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"Imam Ali Ibn al Husayn (as)\", section \"A Brief Survey of the Reports about Ali Ibn al-Husayn, Peace be on them\" (the page prints no page numbers)"
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_PS7518v1rh",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells the story of Imam al-Baqir (as)",
+      "description": "The child tells who Imam al-Baqir (as) was, where he lived, and what he was known for.",
+      "evidence": [
+        "Says that Imam al-Baqir (as) was the son of Imam Zayn al-Abidin (as)",
+        "Says that he was born in Madinah and buried there",
+        "Says that he was known for his knowledge",
+        "Says that he was known for his generosity"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you who Imam al-Baqir (as) was and what he was known for.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Imam Muhammad ibn Ali (as), called Abu Ja'far, was born in Madinah in 57 AH, led for nineteen years after his father Imam Ali ibn al-Husayn (as), died in 114 AH, and was buried at al-Baqi' in Madinah.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"The Infallibles: Imam Muhammad ibn Ali al Baqir (as)\", the opening account before the section on his brothers (the page prints no page numbers)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "He was renowned for his knowledge of religion, the Sunnah and the Qur'an, scholars narrated from him, and he gave generously to the poor and to visitors.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"The Infallibles: Imam Muhammad ibn Ali al Baqir (as)\", the opening account before the section on his brothers (the page prints no page numbers)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "The same birth, death and burial are given there, and his mother was a daughter of Imam al-Hasan (as).",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 118, no. 0 (the chapter's opening note)"
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_UixAwzWXLk",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells the story of Imam al-Sadiq (as)",
+      "description": "The child tells who Imam al-Sadiq (as) was and that many students learned from him.",
+      "evidence": [
+        "Says that Imam al-Sadiq (as) was the son of Imam al-Baqir (as)",
+        "Says that he lived in Madinah",
+        "Says that very many people learned from him",
+        "Says where he was buried"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you who Imam al-Sadiq (as) was and what people came to him for.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Imam Ja'far ibn Muhammad (as), called Abu Abd Allah, was born in Madinah in 83 AH, led for thirty-four years, died in Shawwal 148 AH, and was buried at al-Baqi' in Madinah.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"The Infallibles: Imam Ja'far ibn Muhammad al Sadiq (as)\", the opening account (the page prints no page numbers)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "About four thousand men are named as having narrated on his authority.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"The Infallibles: Imam Ja'far ibn Muhammad al Sadiq (as)\", the opening account (the page prints no page numbers)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "The same birth, death and burial are given there, beside his father, grandfather and Imam al-Hasan ibn Ali (as).",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 119, no. 0 (the chapter's opening note)"
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_fUwkZbGxzw",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells the story of Imam Musa al-Kadhim (as)",
+      "description": "The child tells who Imam Musa al-Kadhim (as) was, what he was like, and how he spent his last years.",
+      "evidence": [
+        "Says that Imam Musa al-Kadhim (as) was the son of Imam al-Sadiq (as)",
+        "Says that he was known for patience, generosity and night prayer",
+        "Says that he was arrested and held in prison",
+        "Says that he died in Baghdad"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you who Imam Musa al-Kadhim (as) was and what happened to him at the end of his life.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Imam Musa ibn Ja'far (as), called al-Kazim, was born at al-Abwa' in 128 AH and led for thirty-five years after his father.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"The Infallibles: Imam al Musa al Kazim (A.S)\", the opening account (the page prints no page numbers)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "He was known for piety, generosity, night worship, care for the poor and his family, and patience in the face of wrong.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"The Infallibles: Imam al Musa al Kazim (A.S)\", section \"A Sample of his Virtues, Outstanding Qualities and Merits by which he was distinguished from others\""
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "Harun al-Rashid had him arrested in Madinah during the pilgrimage season; he died in prison in Baghdad in 183 AH and was buried in the Quraysh cemetery there.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"The Infallibles: Imam al Musa al Kazim (A.S)\", section \"Report about the Reason for him Being Killed and a Sample of the Accounts about that\""
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "The same birth place, death in prison in Baghdad in 183 AH and burial in the Quraysh cemetery are given there.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 120, no. 0 (the chapter's opening note)"
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_-YHs9GzzrM",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells the story of Imam Ali ar-Rida (as)",
+      "description": "The child tells who Imam Ali ar-Rida (as) was, how he came to Khurasan, and where he is buried.",
+      "evidence": [
+        "Says that Imam Ali ar-Rida (as) was the son of Imam Musa al-Kadhim (as)",
+        "Says that al-Ma'mun brought him from Madinah to Khurasan",
+        "Says that he was made heir on the condition that he held no power",
+        "Says that he is buried near Tus"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you who Imam Ali ar-Rida (as) was and how he came to Khurasan.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Imam Ali ibn Musa al-Rida (as) was born in 148 AH, was brought by al-Ma'mun from Madinah, and is buried at Sanabad near Nawqan in Tus.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 121, no. 0 (the chapter's opening note) and no. 7"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "The reports give his death in Safar of 203 AH in one place and 202 AH in another.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 121, no. 0 (the chapter's opening note) and no. 11"
+          },
+          "grade": "varies"
+        },
+        {
+          "text": "Al-Ma'mun wrote to him to come to Khurasan and offered him the post of crown prince, which he accepted on the condition that he issue no orders and make no appointments.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 121, no. 7"
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_NEV10VGLJ2",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells the story of Imam Muhammad at-Taqi (as)",
+      "description": "The child tells who Imam Muhammad at-Taqi (as) was, how young he was, and how his life ended in Baghdad.",
+      "evidence": [
+        "Says that Imam Muhammad at-Taqi (as) was the son of Imam Ali ar-Rida (as)",
+        "Says that he was only about twenty-five when he died",
+        "Says that al-Ma'mun married his daughter to him",
+        "Says where he is buried"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you who Imam Muhammad at-Taqi (as) was and how old he was when he died.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Imam Muhammad ibn Ali the second (as) was born in Ramadan 195 AH, was summoned to Baghdad by al-Mu'tasim, died in 220 AH aged about twenty-five, and was buried in Baghdad near his grandfather Imam Musa ibn Ja'far (as).",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 122, no. 0 (the chapter's opening note)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "The reports differ on the month of his death and on his exact age.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 122, no. 0 (the chapter's opening note) and no. 12"
+          },
+          "grade": "varies"
+        },
+        {
+          "text": "Al-Ma'mun married his daughter to him.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 122, no. 4"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "A group put many questions to him when he was ten years old, and he answered them all.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 122, no. 7"
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_VxsEttksGf",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells the story of Imam Ali an-Naqi (as)",
+      "description": "The child tells who Imam Ali an-Naqi (as) was and that he was called from Madinah to Samarra.",
+      "evidence": [
+        "Says that Imam Ali an-Naqi (as) was the son of Imam Muhammad at-Taqi (as)",
+        "Says that al-Mutawakkil called him from Madinah to Samarra",
+        "Says that he died in Samarra and was buried in his house"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you who Imam Ali an-Naqi (as) was and where he spent the end of his life.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Imam Ali ibn Muhammad (as) was called by al-Mutawakkil from Madinah to Samarra, where he died and was buried in his house.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 123, no. 0 (the chapter's opening note) and no. 7"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "The reports give his birth as 212 AH or 214 AH, and his death as 252 AH or 254 AH.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 123, no. 0 (the chapter's opening note)"
+          },
+          "grade": "varies"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_l4xSHZHvZG",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells the story of Imam Hasan al-Askari (as)",
+      "description": "The child tells who Imam Hasan al-Askari (as) was and where he lived and was buried.",
+      "evidence": [
+        "Says that Imam Hasan al-Askari (as) was the son of Imam Ali an-Naqi (as)",
+        "Says that he died at twenty-eight",
+        "Says that he was buried in his house in Samarra, in the house where his father was buried"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you who Imam Hasan al-Askari (as) was and where he is buried.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Imam al-Hasan ibn Ali (as) was born in 232 AH, died on a Friday, 8 Rabi' al-Awwal 260 AH, aged 28, and was buried in his house in Samarra, the house where his father was buried.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 124, no. 0 (the chapter's opening note)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "During his imprisonment a hostile jailer came to treat him with deep respect.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 124, no. 8"
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_U6UlSwr1Mz",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Tells the story of Sayeda Fatima al-Zahra (as)",
+      "description": "The child tells who Sayeda Fatima al-Zahra (as) was: the daughter of Prophet Muhammad ﷺ, whom an angel told the Prophet ﷺ to join in marriage with Imam Ali (as), and the mother of Imam al-Hasan (as) and Imam al-Husayn (as).",
+      "evidence": [
+        "Says that she was the daughter of Prophet Muhammad ﷺ",
+        "Says that an angel told the Prophet ﷺ that she and Imam Ali (as) were to be married",
+        "Names her two sons, Imam al-Hasan (as) and Imam al-Husayn (as)",
+        "Says that she died soon after her father"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you who Sayeda Fatima al-Zahra (as) was and who her family were.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Sayeda Fatima al-Zahra (as) was born five years after the Prophet's ﷺ mission began and died seventy-five days after her father.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 114, no. 0 (the chapter's opening note)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "An angel told the Prophet ﷺ that he had been sent to join Sayeda Fatima al-Zahra (as) and Imam Ali (as) in marriage.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 114, no. 8"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "Imam al-Hasan (as) was a son of Sayeda Fatima al-Zahra (as), the Prophet's ﷺ daughter, and the Prophet ﷺ named him al-Hasan.",
+          "source": {
+            "work": "irshad",
+            "locator": "The Imamate of al-Hasan (as), Howard edition pp. 279 to 289 (the range the page prints; no page number per section), opening section"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "The mother of Imam al-Husayn (as) was Sayeda Fatima al-Zahra (as), the Prophet's ﷺ daughter.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 116, no. 0 (the chapter's opening note)"
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_717IXFsPxr",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Later history",
+      "name": "Names where ten of the Imams are buried",
+      "description": "The child names the place where each of ten Imams (as) is buried, from Imam Ali (as) to Imam Hasan al-Askari (as).",
+      "evidence": [
+        "Says that Imam Ali (as) is buried near Kufa, at Najaf",
+        "Says that Imams al-Hasan, Zayn al-Abidin, al-Baqir and al-Sadiq (as) are buried at al-Baqi' in Madinah",
+        "Says that Imam Musa al-Kadhim (as) and Imam Muhammad at-Taqi (as) are buried in Baghdad",
+        "Says that Imam Ali ar-Rida (as) is buried near Tus, and that Imam Ali an-Naqi (as) and Imam Hasan al-Askari (as) are buried in Samarra"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say where each Imam (as) is buried, as far as they can. Say the Imam's name and let them name the place.",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Imam Ali (as) was buried at al-Ghari, at Najaf in Kufa.",
+          "source": {
+            "work": "irshad",
+            "locator": "Part 1, Chapter I, \"Reports about the Place of the Grave of the Commander of the Faithful, Peace be on him, and an Explanation of the Circumstances of his Burial\", and the Introduction"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "Imam al-Hasan, Imam Ali ibn al-Husayn, Imam Muhammad ibn Ali and Imam Ja'far ibn Muhammad (as) were each buried at al-Baqi' in Madinah.",
+          "source": {
+            "work": "irshad",
+            "locator": "Each Imam's own section: The Imamate of al-Hasan (as), Howard edition pp. 279 to 289 (the range the page prints; no page number per section), \"Reports of the Cause of the Death of al-Hasan ...\"; \"Imam Ali Ibn al Husayn (as)\", opening account; \"The Infallibles: Imam Muhammad ibn Ali al Baqir (as)\", opening account; \"The Infallibles: Imam Ja'far ibn Muhammad al Sadiq (as)\", opening account"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "Imam Musa ibn Ja'far (as) was buried in the Quraysh cemetery in Baghdad.",
+          "source": {
+            "work": "irshad",
+            "locator": "\"The Infallibles: Imam al Musa al Kazim (A.S)\", section \"Report about the Reason for him Being Killed and a Sample of the Accounts about that\""
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "Imam Muhammad ibn Ali the second (as) was buried in Baghdad near his grandfather Imam Musa ibn Ja'far (as).",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 122, no. 0 (the chapter's opening note)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "Imam Ali ibn Musa al-Rida (as) is buried at Sanabad near Nawqan in Tus.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 121, no. 0 (the chapter's opening note)"
+          },
+          "grade": "narrated"
+        },
+        {
+          "text": "Imam Ali ibn Muhammad and Imam al-Hasan ibn Ali (as) were buried in their house in Samarra.",
+          "source": {
+            "work": "kafi",
+            "locator": "Vol. 1, Book of Divine Authority (thaqalayn 1/4), ch. 123, no. 0 (the chapter's opening note) and ch. 124, no. 0 (the chapter's opening note)"
+          },
+          "grade": "narrated"
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-taleem-guidelines-2026"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

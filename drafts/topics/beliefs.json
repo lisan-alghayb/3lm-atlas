@@ -1,0 +1,801 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Beliefs. Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; where a source prints no age the age is inferred (see drafts/trace/beliefs.md).",
+  "topics": [
+    {
+      "id": "bt_R8SxkYkaQL",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "name": "Says that Allah is one",
+      "description": "The child says in their own words that Allah is one, and knows which surah the class learned about it.",
+      "evidence": [
+        "Says that Allah is one when asked who Allah is or how many there are",
+        "Names Surah al-Ikhlas as the surah the class learned about Allah being one"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you in their own words that Allah is one. Then ask which surah they learned that goes with it.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "pakistan-snc-islamiyat",
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "icm-weekend-school-maryland"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_V42AUJRngn",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "name": "Says that Allah is the Creator",
+      "description": "The child says that Allah made things, and names some of the things Allah made.",
+      "evidence": [
+        "Says that Allah is the Creator",
+        "Names some things that Allah made",
+        "Answers 'Who made this?' about something the class talked about"
+      ],
+      "assessmentPrompt": "Point to something the class has talked about, such as an animal. Ask {{name}} who made it and what else Allah made.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "talimi-board-kzn",
+        "wf-tarbiyah",
+        "icm-weekend-school-maryland",
+        "weekend-learning-publishers"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_uqEPhU5i3K",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "name": "Says what a name of Allah tells us",
+      "description": "The child takes one name or attribute of Allah and says in their own words what it tells us about Allah.",
+      "evidence": [
+        "Picks a name or attribute of Allah that the class learned",
+        "Says what it means in their own words"
+      ],
+      "assessmentPrompt": "Ask {{name}} to choose one name of Allah and tell you what it tells us about Allah. If you do not read Arabic, ask someone who does to check the name.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "safar-learn-about-islam",
+        "wf-tarbiyah",
+        "malaysia-kssr-pendidikan-islam-y5-y6",
+        "weekend-learning-publishers",
+        "kisa-steps-to-perfection"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_o99MJD6nEe",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Prophets and revelation",
+      "name": "Says that Allah sent prophets",
+      "description": "The child says that Allah sent prophets to people, and names a prophet.",
+      "evidence": [
+        "Says that Allah sent prophets",
+        "Names a prophet the class has learned about",
+        "Uses the word prophet correctly when speaking of them"
+      ],
+      "assessmentPrompt": "Ask {{name}} what a prophet is and to name one the class has learned about.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "safar-learn-about-islam",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017",
+        "icm-weekend-school-maryland"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_FaL918ldcD",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Prophets and revelation",
+      "name": "Says that Allah sent holy books",
+      "description": "The child says that Allah sent holy books, and names the Qur'an as one of them.",
+      "evidence": [
+        "Says that Allah sent holy books",
+        "Names the Qur'an as one of Allah's books"
+      ],
+      "assessmentPrompt": "Ask {{name}} what the books of Allah are, and which one they know best.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "pakistan-snc-islamiyat",
+        "safar-learn-about-islam",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_IlIxj9yfh4",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Prophets and revelation",
+      "name": "Says what prophets are for",
+      "description": "The child gives a reason why prophets were needed and says what a prophet's role is.",
+      "evidence": [
+        "Gives a reason why prophets were sent",
+        "Says in their own words what a prophet's role is"
+      ],
+      "assessmentPrompt": "Ask {{name}} why people needed prophets and what a prophet does.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "pakistan-snc-islamiyat",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_lFRekCvqkt",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "The Hereafter",
+      "name": "Says there is a Day of Judgement",
+      "description": "The child says that there is a Day of Judgement and uses its name correctly.",
+      "evidence": [
+        "Says that there is a Day of Judgement",
+        "Uses the name of the Day correctly",
+        "Says in a simple sentence what the Day is, as the class was taught"
+      ],
+      "assessmentPrompt": "Ask {{name}} what the Day of Judgement is, in their own words.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "pakistan-snc-islamiyat",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017",
+        "weekend-learning-publishers"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_goCAvcLZO1",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "The Hereafter",
+      "name": "Speaks about Paradise",
+      "description": "The child names Paradise and says in their own words what it is, as their lessons teach it.",
+      "evidence": [
+        "Names Paradise (Jannah)",
+        "Says in their own words what Paradise is, as the class was taught"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you about Paradise, in their own words.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "pakistan-snc-islamiyat",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_4jaoHBC1kA",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "The Hereafter",
+      "name": "Speaks about Hell",
+      "description": "The child names Hell and says in simple words what it is, as their lessons teach it.",
+      "evidence": [
+        "Names Hell",
+        "Says in their own words what Hell is, as the class was taught"
+      ],
+      "assessmentPrompt": "Ask {{name}} what Hell is, in their own words.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 12
+        },
+        "shia": {
+          "start": 10,
+          "end": 12
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "wf-tarbiyah",
+        "an-nasihah-syllabus-chart"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_w9Nik-I8sB",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "The Hereafter",
+      "name": "Says there is life after death",
+      "description": "The child says that there is life after death and uses the word for it that the class learned.",
+      "evidence": [
+        "Says that there is life after death",
+        "Uses the word the class learned for the life after death"
+      ],
+      "assessmentPrompt": "Ask {{name}} what happens after a person dies, as their class was taught.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_Q7zuM9U-F5",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "The Hereafter",
+      "name": "Speaks about barzakh",
+      "description": "The child uses the word barzakh and says in their own words what it is, as their lessons teach it.",
+      "evidence": [
+        "Uses the word barzakh correctly",
+        "Says in their own words what barzakh is",
+        "Says where it comes in what the class learned about death and the Hereafter"
+      ],
+      "assessmentPrompt": "Ask {{name}} what barzakh is, in their own words.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 12
+        },
+        "shia": {
+          "start": 10,
+          "end": 12
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_vGqO4td5QH",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "name": "Says the kalimah and what it means",
+      "description": "The child says the kalimah tayyibah aloud and says what it means.",
+      "evidence": [
+        "Says the kalimah tayyibah aloud",
+        "Says what it means in their own words"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the kalimah tayyibah and then to tell you what it means. If you do not read Arabic, ask someone who does to listen.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes teach the kalimah tayyibah in the first year (Talimi grade 1, Pakistan grade 1). The Shia notes name the Kalima at ages 4 to 5 and a lesson on the Kalimah in SIM Class 4 (age 7 to 8) but do not show what it contains, so the two are not drawn as one.",
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "pakistan-snc-islamiyat"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_yRCqopH4oc",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Prophets and revelation",
+      "name": "Says Prophet Muhammad ﷺ is the last prophet",
+      "description": "The child says that Prophet Muhammad ﷺ is the last prophet and that Prophet Adam was the first.",
+      "evidence": [
+        "Says that Prophet Muhammad ﷺ is the last prophet",
+        "Says that Prophet Adam was the first prophet"
+      ],
+      "assessmentPrompt": "Ask {{name}} who was the first prophet and who is the last.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes teach the finality of prophethood in the first year and repeat it in later years (Pakistan grades 1 and 5, ICM grade 1). The Shia notes show no lesson on it at these ages.",
+      "counterpart": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "icm-weekend-school-maryland"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_6072bfIyUD",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "name": "Names the articles of faith",
+      "description": "The child names the things a Muslim is taught to believe in, as their class's list gives them.",
+      "evidence": [
+        "Names the articles of faith one after another",
+        "Says how many articles their class counts"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name the articles of faith they learned, and to say how many there are.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes teach a list of articles of faith from the first books (Safar book 1: six; Pakistan: five; Talimi grade 6: seven numbered beliefs). The Shia notes teach the roots of religion (five) and the branches of the faith instead.",
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "canada-school-grade-1-8",
+        "indonesia-pai-2022"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_yqTjcsrQ_t",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "name": "Names the four main angels",
+      "description": "The child names the four main angels and says what each one does, as the lesson teaches it.",
+      "evidence": [
+        "Names the four main angels",
+        "Says what each of the four does, as the lesson taught",
+        "Matches a job to the angel who does it"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name the four main angels and tell you what each one does. If you do not read Arabic, ask someone who does to check the names.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes have a lesson on the four main angels at about ages 6 to 7 (Talimi grade 2; a Safar book 1 worksheet). The Shia notes show angels as a lesson (Tarbiyah 1B02, SIM Class 1) with no lesson on four main angels.",
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "safar-learn-about-islam"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_sBotrxBi--",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "name": "Speaks about taqdir, Allah's decree",
+      "description": "The child names taqdir (decree) as one of the things a Muslim believes in and says what it means, as their lessons teach it.",
+      "evidence": [
+        "Names taqdir (also called qadar) as a belief the class learned",
+        "Says in their own words what it means, as taught",
+        "Says where it comes in the class's list of beliefs"
+      ],
+      "assessmentPrompt": "Ask {{name}} what taqdir is and where it comes in the things a Muslim believes.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes teach decree from about ages 8 to 9 (Talimi grade 4) and again at 10 to 12 (Talimi grade 6, An Nasihah, Canada, Indonesia, Malaysia, ICM). The Shia notes show no lesson on it; they teach divine justice (adalah) at 9 to 12.",
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart",
+        "canada-school-grade-1-8",
+        "kenya-kicd-ire",
+        "indonesia-pai-2022",
+        "malaysia-kssr-pendidikan-islam-y5-y6",
+        "icm-weekend-school-maryland"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_qaBzPRZWxH",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "name": "Names signs of the Last Day",
+      "description": "The child names signs that come before the Last Day, as their lessons list them.",
+      "evidence": [
+        "Names some of the signs the class learned",
+        "Says which signs their lessons call minor and which major",
+        "Says in a few words what one of the major signs is"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name some signs of the Last Day and tell you about one of them.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes teach the signs of the Last Day from about ages 8 to 9 (Safar book 4, An Nasihah C3, Canada) and in detail at 10 to 12 (Talimi grade 6, An Nasihah C4). The Shia notes show no lesson on these signs; they teach signs of the Imam's reappearance at age 12 (5E05).",
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "canada-school-grade-1-8"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_hy9Lj-bUWh",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "name": "Says what shirk is",
+      "description": "The child says in their own words what shirk is, as their lessons teach it, and links it to the oneness of Allah.",
+      "evidence": [
+        "Says in their own words what shirk is",
+        "Uses the word shirk correctly",
+        "Links shirk to tawhid, the oneness of Allah, as their lessons do"
+      ],
+      "assessmentPrompt": "Ask {{name}} what shirk is, in their own words.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes teach shirk from about ages 8 to 9, beside kufr (Talimi grade 3, ICM grade 3), and pair it with tawhid at 10 to 12 (Safar book 6). The Shia notes name one lesson on tawhid and shirk at age 10 to 11 (SIM Class 7) and give no detail, so the two may or may not match.",
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "safar-learn-about-islam",
+        "icm-weekend-school-maryland"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_aqg_97CnUO",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "God and His oneness",
+      "name": "Explains how a person is connected to Allah",
+      "description": "The child says in their own words that every person comes from Allah and returns to Him, and that each person has their own relationship with Him.",
+      "evidence": [
+        "Says in their own words that we are from Allah and return to Him",
+        "Says that each person has their own relationship with Allah",
+        "Gives more than one way of speaking to Allah, formal and informal"
+      ],
+      "assessmentPrompt": "Ask {{name}} how a person is connected to Allah, and what ways they know of speaking to Him.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes have a lesson on this with stated objectives (Tarbiyah 1D02, age 10). The Sunni notes show no lesson of this kind.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_I_mr0Pp2hn",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Prophets and revelation",
+      "name": "Tells where Allah's guidance comes from",
+      "description": "The child names sources of Allah's guidance with an example of each, says why guidance matters, and says how it goes with Allah's justice.",
+      "evidence": [
+        "Names sources of Allah's guidance and gives an example of each",
+        "Says why guidance from Allah matters",
+        "Says in their own words how Allah's justice and His guidance go together"
+      ],
+      "assessmentPrompt": "Ask {{name}} where Allah's guidance comes from and to give an example. Then ask why it matters.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes have a lesson on this with stated objectives (Tarbiyah 2D01, age 10), which links guidance to divine justice. The Sunni notes teach guidance through prophets and books and show no lesson that links it to justice.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_2ZlwA9zKNi",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "name": "Names the roots of religion",
+      "description": "The child names the five roots of religion (tawhid, 'adalah, nubuwwah, Imamah, qiyamah) and says in simple words what each means.",
+      "evidence": [
+        "Names the roots of religion from memory",
+        "Says in simple words what one root means"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name the roots of religion and tell you in simple words what one of them is.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes teach five roots of religion from age 4 to 5 and name them in SIM Class 3 and 4 (age 6 to 8). The Sunni notes teach a list of articles of faith instead.",
+      "counterpart": null,
+      "drawnFrom": [
+        "sim-stanmore-teachers-notes-2017",
+        "wf-taleem-guidelines-2026",
+        "wf-tarbiyah",
+        "kisa-steps-to-perfection"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_FxdFeY7oXa",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "name": "Names the branches of the faith",
+      "description": "The child names the branches of the faith (Furu ad-Din) and says in simple words what each is.",
+      "evidence": [
+        "Names the branches of the faith from memory",
+        "Says in simple words what one branch is"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name the branches of the faith and tell you in simple words what one of them is.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes teach the branches of the faith at age 6 to 7 (Ta'leem 6B02) and list them as ten in SIM Class 4. The Sunni notes teach the five pillars of Islam as a set and show no list of branches.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-taleem-guidelines-2026",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_3TINb_Hgmd",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "name": "Says that Allah chooses the Imams",
+      "description": "The child says that Allah chooses the Imams and that an Imam is a guide and a leader.",
+      "evidence": [
+        "Says that Allah is the one who chooses the Imams",
+        "Says that an Imam is a guide and a leader",
+        "Uses the word ma'sum when speaking of the Imams, as the class does"
+      ],
+      "assessmentPrompt": "Ask {{name}} who chooses the Imams and what an Imam is for.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes teach that the Imams are chosen by Allah (SIM Class 3; Tarbiyah 4C03 in the first edition; Kisa grade 2). The Sunni notes show no lesson of this kind.",
+      "counterpart": null,
+      "drawnFrom": [
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah",
+        "kisa-steps-to-perfection"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_eU7rbD_YNK",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "name": "Says Imam al-Mahdi (as) is in ghaybah",
+      "description": "The child says that Imam al-Mahdi (as) is in ghaybah and says what believers do while they wait.",
+      "evidence": [
+        "Says that Imam al-Mahdi (as) is in ghaybah",
+        "Names Ghaybat as-Sughra, the shorter ghaybah, as part of what they learned",
+        "Says that believers pray for him and wait for him"
+      ],
+      "assessmentPrompt": "Ask {{name}} where Imam al-Mahdi (as) is and what believers do while they wait.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes teach ghaybah at ages 8 to 9 (Tarbiyah 5C01 to 5C11). The Sunni notes show no lesson on it; they name the Mahdi only among the signs of the Last Day.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_BvS_Xd6ZA_",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "name": "Speaks about what believers do during ghaybah",
+      "description": "The child says what believers are responsible for while Imam al-Mahdi (as) is in ghaybah, as their lessons teach it.",
+      "evidence": [
+        "Says what believers are responsible for during ghaybah",
+        "Says how a believer can be a helper of Imam al-Mahdi (as)",
+        "Says how believers keep in touch with the Imam and receive guidance during ghaybah"
+      ],
+      "assessmentPrompt": "Ask {{name}} what a believer should do while the Imam is in ghaybah, and how they can help him.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes teach this at ages 10 to 11 (Tarbiyah 5D03 to 5D11) and return to it at 12 (5E). The Sunni notes show no lesson on it.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_sEgo3I7hgy",
+      "type": "CONCEPTUAL",
+      "subject": "Beliefs",
+      "domain": "Distinctive creed and pillars",
+      "name": "Speaks about Allah's justice",
+      "description": "The child says what 'adalah, Allah's justice, is and that people are asked to act with justice too.",
+      "evidence": [
+        "Says what 'adalah means in their own words",
+        "Names 'adalah as one of the roots of religion",
+        "Says that people are asked to act with justice"
+      ],
+      "assessmentPrompt": "Ask {{name}} what Allah's justice is and what it asks of people.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes teach 'adalah as a root of religion (SIM Class 6, age 9 to 10; Tarbiyah 2D07 and 2D08, age 11). The Sunni notes show no lesson on it.",
+      "counterpart": null,
+      "drawnFrom": [
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

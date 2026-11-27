@@ -1,0 +1,20 @@
+{
+  "_note": "Historical curation updates already merged into data/; archived so future merges do not replay stale overwrites.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bt_2gnUrF4Kym",
+      "set": {
+        "counterpart": "bt_J0YtpMxQW3"
+      },
+      "why": "The Shia-view topic on the two calls to prayer is this topic's counterpart; both carry a difference line."
+    },
+    {
+      "id": "bt_J0YtpMxQW3",
+      "set": {
+        "counterpart": "bt_2gnUrF4Kym"
+      },
+      "why": "The Sunni-view topic on the two calls to prayer, added on 2026-11-22, is this topic's counterpart; both carry a difference line."
+    }
+  ]
+}

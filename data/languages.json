@@ -1,0 +1,22 @@
+{
+  "version": "v1",
+  "defaultLanguage": "en",
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "nativeName": "English",
+      "dir": "ltr",
+      "script": "Latn",
+      "publish": true
+    },
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "nativeName": "العربية",
+      "dir": "rtl",
+      "script": "Arab",
+      "publish": true
+    }
+  ]
+}

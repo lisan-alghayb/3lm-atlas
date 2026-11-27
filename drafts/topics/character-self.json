@@ -1,0 +1,477 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Character (example, self, health). Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; ages are inferred from grades unless a source prints them.",
+  "topics": [
+    {
+      "id": "bt_haqfHilO3Z",
+      "type": "PROCEDURAL",
+      "subject": "Character",
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "name": "Names a quality of the Prophet ﷺ and copies it",
+      "description": "The child names a quality taught as belonging to Prophet Muhammad ﷺ, such as truthfulness or gentleness, and says one thing they do to copy it.",
+      "evidence": [
+        "Names one quality taught as his",
+        "Says what the quality looks like in a child's day",
+        "Gives one thing they do to copy it"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name one quality of Prophet Muhammad ﷺ and show or tell you one way they copy it this week.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "singapore-muis-alive"
+      ],
+      "claims": [],
+      "difference": "Sunni-side notes teach his qualities at 6 to 7. The Shia-side notes carry them at 4 to 5 and, at 6 to 7, pair each Imam with a virtue.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_dfpd8lQVhv",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "name": "Says that the Prophet ﷺ is the example to follow",
+      "description": "The child says that Prophet Muhammad ﷺ is the example Muslims follow, names one thing they do to follow it, and says one way to show love for him.",
+      "evidence": [
+        "Says that he is the example to follow",
+        "Names one thing they do to follow his example",
+        "Names one way to show love for him"
+      ],
+      "assessmentPrompt": "Ask {{name}}: who is the best example for Muslims to follow? What is one thing you do to follow it, and one way you show love for him?",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": "Taught from the Sunni-side notes only at 8 to 9 (a lesson on the best example; a week on love for him). The Shia-side notes carry nothing matching at 8 to 9.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_Osjz9PkfJg",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "name": "Gives examples of tolerance, as taught from the Prophet's ﷺ example",
+      "description": "The child says what tolerance is, as taught from the example of Prophet Muhammad ﷺ, and gives an example of being tolerant in their own life.",
+      "evidence": [
+        "Says in their own words what tolerance is",
+        "Gives an example of tolerance at home or school",
+        "Says it is a quality to follow from his example"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you what tolerance means and a time they were tolerant.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat"
+      ],
+      "claims": [],
+      "difference": "Pakistan grade 3 pairs tolerance with patience; patience is held in its own topic. Sunni-side notes only.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_Js9vx59J_0",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "name": "Names qualities taught as the Prophet's ﷺ character",
+      "description": "The child can say that the character of Prophet Muhammad ﷺ is the example to follow, names qualities taught as his, and gives an example of acting on one.",
+      "evidence": [
+        "Says his character is the example to follow",
+        "Names more than one quality taught as his",
+        "Gives an example of a child acting on one",
+        "Chooses one to work on this week"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name some qualities of Prophet Muhammad ﷺ and to say how a child could show one of them.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "safar-learn-about-islam",
+        "icm-weekend-school-maryland",
+        "malaysia-kssr-pendidikan-islam-y5-y6"
+      ],
+      "claims": [],
+      "difference": "Sunni-side notes teach his character at 10 to 12 (a unit on his character; Malaysia Years 5 and 6 teach a named quality each). His physical description, taught with it in some books, is not drafted. The Shia-side notes carry nothing equivalent at 10 to 12.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_wOcaZ3r8Ix",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "name": "Explains doing work with excellence, as taught from the Prophet's ﷺ example",
+      "description": "The child explains doing work well and carefully as a quality taught from Prophet Muhammad ﷺ and gives an example from their own work.",
+      "evidence": [
+        "Says in their own words what doing work with excellence means",
+        "Gives an example from their own schoolwork or chores",
+        "Says it is a quality to follow from his example",
+        "Names one task they will do better"
+      ],
+      "assessmentPrompt": "Ask {{name}} what it means to do a job with excellence, and to give an example from their own work.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "malaysia-kssr-pendidikan-islam-y5-y6"
+      ],
+      "claims": [],
+      "difference": "Taught in one national curriculum (Malaysia Year 5) only.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_c_uUMqPXKM",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Following the example of the Prophet Muhammad ﷺ",
+      "name": "Names the virtue taught with each of six Imams (as)",
+      "description": "The child names the virtue taught with Imam Musa al-Kadhim (as), Imam Ali ar-Rida (as), Imam Muhammad at-Taqi (as), Imam Ali an-Naqi (as), Imam Hasan al-Askari (as) and Imam al-Mahdi (as), and gives an example of one.",
+      "evidence": [
+        "Names will power with Imam Musa al-Kadhim (as) and contentment with Imam Ali ar-Rida (as)",
+        "Names generosity with Imam Muhammad at-Taqi (as) and organisation with Imam Ali an-Naqi (as)",
+        "Names love with Imam Hasan al-Askari (as) and justice with Imam al-Mahdi (as)",
+        "Gives an example of one virtue in their own day"
+      ],
+      "assessmentPrompt": "Ask {{name}} which virtue goes with each of these six Imams (as): Imam Musa al-Kadhim (as), Imam Ali ar-Rida (as), Imam Muhammad at-Taqi (as), Imam Ali an-Naqi (as), Imam Hasan al-Askari (as) and Imam al-Mahdi (as). Then ask for an example of one in their own day.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Shia-side notes pair each Imam with a virtue at 6 to 7. The Sunni-side notes teach the Prophet's qualities, not a virtue for each of the Imams.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_k5cjuF0s5A",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "name": "Gives examples of telling the truth and being honest",
+      "description": "The child gives examples of telling the truth and being honest.",
+      "evidence": [
+        "Says what it is to tell the truth",
+        "Gives an example of being honest",
+        "Says a time they told the truth"
+      ],
+      "assessmentPrompt": "Ask {{name}} for two examples of being honest, one from their own day.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland",
+        "weekend-learning-publishers",
+        "singapore-muis-alive"
+      ],
+      "claims": [],
+      "difference": "Truthfulness and honesty are taught at 6 to 7 in Sunni-side notes. The Shia-side notes carry truthfulness only at 4 to 5 and personal integrity at 11 to 12.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_WT-Y-_uBir",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "name": "Thanks people and thanks Allah, with own examples",
+      "description": "The child gives examples of thanking people and thanking Allah.",
+      "evidence": [
+        "Gives an example of thanking a person",
+        "Gives an example of thanking Allah",
+        "Says whom they thanked this week",
+        "Says one thing they are thankful for"
+      ],
+      "assessmentPrompt": "Ask {{name}}: whom did you thank today, and what do you thank Allah for?",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "an-nasihah-syllabus-chart",
+        "weekend-learning-publishers"
+      ],
+      "claims": [],
+      "difference": "Gratitude is taught at 6 to 7 in Sunni-side notes (thanking Allah as a lesson; being thankful in a chart). The Shia-side notes carry thanks as phrases at 4 to 5 and one storybook saying about thanking people and Allah, in a lesson on those who care for the child (age 6). Not judged the same lesson.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_RRZ-U_krUa",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "name": "Gives an example of holding back anger",
+      "description": "The child gives an example of holding back anger and says what they do when they feel angry.",
+      "evidence": [
+        "Says what anger is",
+        "Gives an example of holding back anger",
+        "Names what they do when they feel angry"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you about a time they felt angry and what they did.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 10
+        },
+        "shia": {
+          "start": 9,
+          "end": 11
+        }
+      },
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "iqra-weekend-catalogue",
+        "icm-weekend-school-maryland",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_KDejV6n_oN",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "name": "Gives examples of patience",
+      "description": "The child gives examples of patience in their own life.",
+      "evidence": [
+        "Says what patience is",
+        "Gives an example of waiting patiently",
+        "Gives an example of bearing something hard patiently",
+        "Names a time they were patient"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you about a time they were patient and what it took.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "pakistan-snc-islamiyat"
+      ],
+      "claims": [],
+      "difference": "Patience is taught at 10 to 11 in Sunni-side notes. The Shia-side notes name patience once, at 12, as sabr within self-purification: not judged the same lesson.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_YGm07R6ytN",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "name": "Names signs of pride and what to do instead",
+      "description": "The child says what pride is, names signs of it, and says what to do instead.",
+      "evidence": [
+        "Says what pride is",
+        "Names a sign of pride",
+        "Names something to do instead of acting proud",
+        "Says one they will work on"
+      ],
+      "assessmentPrompt": "Ask {{name}} how they can tell when they are being proud, and what to do instead.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 12
+        },
+        "shia": {
+          "start": 10,
+          "end": 10
+        }
+      },
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland",
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_HR8ZCzqjUq",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "name": "Says what envy is and gives an example",
+      "description": "The child says what envy is and gives an example of it.",
+      "evidence": [
+        "Says what envy is",
+        "Names a sign of it",
+        "Gives an example from a child's day"
+      ],
+      "assessmentPrompt": "Ask {{name}} what envy is and for an example of it.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland",
+        "talimi-board-kzn"
+      ],
+      "claims": [],
+      "difference": "Sunni-side notes only (a chart item at 11 to 12, a grade 5 lesson on jealousy, a grade 4 hadith on it). The Shia-side notes carry no lesson on envy at 6 to 12.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_KN75zQ4Rm1",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Knowing and bettering oneself",
+      "name": "Explains hypocrisy and gives examples",
+      "description": "The child says what hypocrisy is and gives an example of it.",
+      "evidence": [
+        "Says what hypocrisy is",
+        "Gives an example of it",
+        "Says it is something to avoid"
+      ],
+      "assessmentPrompt": "Ask {{name}} what hypocrisy is and to give an example.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "claims": [],
+      "difference": "Taught as a lesson in Shia-side notes (a lesson at 10; a lesson at 11 to 12). Not a lesson in the Sunni-side notes.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_gnBPxsdXX2",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Health, animals and the environment",
+      "name": "Says how to be kind to animals",
+      "description": "The child says how to be kind to animals.",
+      "evidence": [
+        "Names ways to be kind to an animal",
+        "Gives an example of being kind to an animal",
+        "Names something that is not done to an animal"
+      ],
+      "assessmentPrompt": "Ask {{name}} how they would be kind to an animal, and for a time they were.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "an-nasihah-syllabus-chart",
+        "kenya-kicd-ire",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_SePGCLijf5",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Health, animals and the environment",
+      "name": "Gives examples of habits that keep the body healthy",
+      "description": "The child gives examples of looking after the body.",
+      "evidence": [
+        "Names habits that look after the body",
+        "Says which ones they keep",
+        "Names one to start"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name two things they do to look after their body.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "weekend-learning-publishers",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

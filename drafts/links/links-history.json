@@ -1,0 +1,505 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-22: links for the History subject (Stories of the prophets, Seerah, Later history), drawn from the topics' own name, description, evidence and claims. Reasons are worded as a learning order, not as a statement of history. Not reviewed, not published. Human reviewers must accept or reject every item.",
+  "dependencies": [
+    {
+      "id": "bl_HO5CtSUYcQ",
+      "topicId": "bt_kpYjBoHnMc",
+      "prerequisiteId": "bt_k5LMZAQoVw",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the story of Prophet Adam, where the angels were told to bow, can follow the story of Iblis, who refused to bow.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_2jftXNWqJE",
+      "topicId": "bt_zEAZFjzWfp",
+      "prerequisiteId": "bt_k5LMZAQoVw",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the story of Prophet Adam knows who he is before hearing the story of his two sons.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_IZikcN4p1I",
+      "topicId": "bt_rBN_cgFMiP",
+      "prerequisiteId": "bt_CEjWKDjbGT",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the story of Prophet Yusuf can follow what Prophet Ya'qub said about the dream and his patience when Prophet Yusuf was lost.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_hO1PZSoDOP",
+      "topicId": "bt_u7wXb5RqEf",
+      "prerequisiteId": "bt_u909ssFFns",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the story of Prophet Ibrahim can follow the news given to Prophet Ibrahim and his wife about Prophet Ishaq.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_5dZxvT8bvQ",
+      "topicId": "bt_ntFvPgyka3",
+      "prerequisiteId": "bt_u909ssFFns",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the story of Prophet Ibrahim can follow what is told of Prophet Isma'il, who helped raise the House with him.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_VpSzDJohYG",
+      "topicId": "bt_60c4pFuryV",
+      "prerequisiteId": "bt_ntFvPgyka3",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows who Prophet Isma'il was can follow the telling of how he and Prophet Ibrahim raised the foundations of the House.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_i5HB72hzLf",
+      "topicId": "bt_mB17g9Al0x",
+      "prerequisiteId": "bt_u909ssFFns",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the story of Prophet Ibrahim knows him before hearing of his dream and how he and his son submitted.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_DC1DVLf44k",
+      "topicId": "bt_Y5moU3b0Zh",
+      "prerequisiteId": "bt_mnFm-TEH3S",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the story of Maryam, who was given news of her son and whose baby spoke, can follow the story of Prophet Isa, who spoke as a baby.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_zzP5fCnxUG",
+      "topicId": "bt_qMG83GLslR",
+      "prerequisiteId": "bt_t2gHzKjOUQ",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the story of Prophet Musa and the rescue can follow what is told of the Children of Israel after they were saved from Pharaoh.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_LrrL9Ab71f",
+      "topicId": "bt_TOhwXhIbST",
+      "prerequisiteId": "bt_t2gHzKjOUQ",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the story of Prophet Musa knows who he is before following the journey in which he asked to learn from a servant of Allah.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_k6RsGnmWv4",
+      "topicId": "bt_lCGbZAOnZ1",
+      "prerequisiteId": "bt_o99MJD6nEe",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows that Allah sent prophets can follow the story of Prophet Nuh, who called his people to Allah.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_CRx5DxZ0r0",
+      "topicId": "bt_t2gHzKjOUQ",
+      "prerequisiteId": "bt_o99MJD6nEe",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows that Allah sent prophets can follow the story of Prophet Musa, who was called by Allah and sent to Pharaoh.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_gWlFiP32tz",
+      "topicId": "bt_UpztRYpADC",
+      "prerequisiteId": "bt_qMG83GLslR",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has heard what Prophet Musa asked Prophet Harun, and what Prophet Harun answered, can follow the talk at Tabuk that names Prophet Harun and Prophet Musa.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_Xxm-k2GpT4",
+      "topicId": "bt_Wp8EoTZyJp",
+      "prerequisiteId": "bt_Y5moU3b0Zh",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the story of Prophet Isa can follow the Mubahilah, in which a delegation from Najran disputed with the Prophet ﷺ about Prophet Isa.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_lH3sA5_ZSG",
+      "topicId": "bt_Wp8EoTZyJp",
+      "prerequisiteId": "bt_U6UlSwr1Mz",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows who Sayeda Fatima al-Zahra (as) and her two sons are can recognise those whom the Prophet ﷺ brought to the Mubahilah.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_eP97mvFGUE",
+      "topicId": "bt_wLwkbGiZ-6",
+      "prerequisiteId": "bt_13TMpOIdM8",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows Surah al-Fil by heart can follow the telling of the companions of the elephant, which is told from the Qur'an.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_p0fVvZBl0U",
+      "topicId": "bt_u0s0d_l494",
+      "prerequisiteId": "bt_jpIJ3gGapu",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows how the clans quarrelled over the Black Stone when the Ka'bah was rebuilt can follow the Black Stone story in which Quraysh called him the trustworthy.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_8QTeO422UL",
+      "topicId": "bt_zcaUKZTWXv",
+      "prerequisiteId": "bt_FaL918ldcD",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows that Allah sent holy books, and that the Qur'an is one of them, can follow the story of the first words of the Qur'an coming to Prophet Muhammad ﷺ.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_M0VEbArUOR",
+      "topicId": "bt_U7I5grfOJz",
+      "prerequisiteId": "bt_zcaUKZTWXv",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows how the revelation began can follow how he was told to warn his nearest kin and called Quraysh together.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_GQuiByZm3I",
+      "topicId": "bt_faAxKERKf4",
+      "prerequisiteId": "bt_-Ssk3bqLm1",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows the story of the valley of Abu Talib (as) knows who Abu Talib (as) is before hearing of the journey to Ta'if after he died.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_141Z_81mw7",
+      "topicId": "bt_rFDvfDauIt",
+      "prerequisiteId": "bt_i5NU33x8bq",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the five daily prayers can follow what is told of the daily prayers being made required on the Night Journey.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_F804R6YNgV",
+      "topicId": "bt_l-WfBklaYd",
+      "prerequisiteId": "bt_zcaUKZTWXv",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows how the revelation began, and that he went to Sayeda Khadija (as), can follow the account of who believed in him first.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_LegSLHOarm",
+      "topicId": "bt_buqxX2AcSe",
+      "prerequisiteId": "bt_XFjBjDV8ka",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows the Hijrah journey made towards Madinah can follow the arrival at Quba and Madinah.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_qGgoVd7UyS",
+      "topicId": "bt_XhtW2Eqqgg",
+      "prerequisiteId": "bt_buqxX2AcSe",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows that he came to Madinah can follow how he paired the Muhajirin, who had left Makkah, with the Ansar of Madinah as brothers.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_XVh6vNuO_o",
+      "topicId": "bt_zZs5bK7C-c",
+      "prerequisiteId": "bt_buqxX2AcSe",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows how he arrived in Madinah can follow the story of the masjid he ordered built there after arriving.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_g7yHCUTfqL",
+      "topicId": "bt_okThb_67M-",
+      "prerequisiteId": "bt_buqxX2AcSe",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows how he came to Madinah can follow the story of the trench the Muslims dug around Madinah.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_-8HEG_EsXb",
+      "topicId": "bt_cgKgaFvJgb",
+      "prerequisiteId": "bt_XhtW2Eqqgg",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows who the Ansar were can follow the day of Hunayn, when the Prophet ﷺ called out and the Ansar answered.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_zoI8GJ7W7o",
+      "topicId": "bt_opwNnrX9SF",
+      "prerequisiteId": "bt_XhtW2Eqqgg",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows how the Prophet ﷺ paired the Muhajirin and the Ansar as brothers can follow how he took Imam Ali (as) as his own brother.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_y-y9yHDLQK",
+      "topicId": "bt_-1KF-rr2fD",
+      "prerequisiteId": "bt_P4aetjZI_Y",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who knows that people in Makkah worshipped idols and stones can follow the telling that the idols at the Ka'bah were struck down.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_SjaPVwLZUa",
+      "topicId": "bt_WLu4DXp4py",
+      "prerequisiteId": "bt_WOYtL5jQkx",
+      "graph": "sunni",
+      "strength": "hard",
+      "reason": "A child cannot follow the return for Umrah the year after without knowing that the Muslims were stopped at Hudaybiyyah and were to return the next year.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_vzgSz9G51H",
+      "topicId": "bt_qMyEVC-HVQ",
+      "prerequisiteId": "bt_hsugIKWtrS",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows that Abu Bakr was among the first to believe can follow how he is named among the first followers in the story of Abu Bakr as leader.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_w6YrN2z9c8",
+      "topicId": "bt_T3jALO-pVX",
+      "prerequisiteId": "bt_XqFNFpLzEB",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows how Umar accepted Islam can follow the story of Umar as leader, which says the Muslims felt stronger after it.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_wIcXPleT0q",
+      "topicId": "bt_lvcu84Ftx5",
+      "prerequisiteId": "bt_T3jALO-pVX",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who knows the story of Umar as leader, which says he named six men, can follow how Uthman was chosen from them.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_zp2aSkq2P7",
+      "topicId": "bt_GKKmvYHr91",
+      "prerequisiteId": "bt_l-WfBklaYd",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has been told who believed first can recognise this in the story of Imam Ali (as), which begins with his being first to believe.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_t6aEbIUv_f",
+      "topicId": "bt_GKKmvYHr91",
+      "prerequisiteId": "bt_EkWEF7Q9Y_",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the battle of Badr can recognise it among the battles named in the story of Imam Ali (as).",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_wWBuNXvolo",
+      "topicId": "bt_GKKmvYHr91",
+      "prerequisiteId": "bt_noBhwaxMBE",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the battle of Uhud can recognise it among the battles named in the story of Imam Ali (as).",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_s6AHn1SEdB",
+      "topicId": "bt_y53SNWwIps",
+      "prerequisiteId": "bt_GKKmvYHr91",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the story of Imam Ali (as) can follow the story of his son Imam al-Hasan (as), to whom the people gave their pledge after his father.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_sMgl6cIK9Y",
+      "topicId": "bt_y53SNWwIps",
+      "prerequisiteId": "bt_U6UlSwr1Mz",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the story of Sayeda Fatima al-Zahra (as) knows who the mother of Imam al-Hasan (as) is before hearing his story.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_b0Xzi6r8AD",
+      "topicId": "bt_JHKFu7D8GI",
+      "prerequisiteId": "bt_U6UlSwr1Mz",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the story of Sayeda Fatima al-Zahra (as) knows who the mother of Imam al-Husayn (as) is before hearing his story.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_kU3BnPxDYv",
+      "topicId": "bt_e8RhMO1WY2",
+      "prerequisiteId": "bt_y53SNWwIps",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the story of Imam al-Hasan (as) can follow the telling of how he made a peace treaty.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_bqUXSfHNj4",
+      "topicId": "bt_pqYq3ypVsS",
+      "prerequisiteId": "bt_JHKFu7D8GI",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows who Imam al-Husayn (as) was and that he left Madinah for Makkah can follow the events from the letters of Kufa to the day he was stopped on the road.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_TAoo3XX5zk",
+      "topicId": "bt_ytzDwXV-jR",
+      "prerequisiteId": "bt_pqYq3ypVsS",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the events told up to the day Imam al-Husayn (as) was stopped on the road can follow what is told of him at Karbala.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_vM02eHAZOt",
+      "topicId": "bt_BGODoe9uWO",
+      "prerequisiteId": "bt_pqYq3ypVsS",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the events told up to the day Imam al-Husayn (as) was stopped on the road knows who was with him before hearing the story of those who stayed.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_tz4mKswxBi",
+      "topicId": "bt_Fohv9sa15K",
+      "prerequisiteId": "bt_JHKFu7D8GI",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the story of Imam al-Husayn (as) knows who the father of Imam Zayn al-Abidin (as) is before hearing his story.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_P-YuymuP5x",
+      "topicId": "bt_fUwkZbGxzw",
+      "prerequisiteId": "bt_UixAwzWXLk",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the story of Imam al-Sadiq (as) knows who the father of Imam Musa al-Kadhim (as) is before hearing his story.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_75pQWWI-F-",
+      "topicId": "bt_-YHs9GzzrM",
+      "prerequisiteId": "bt_fUwkZbGxzw",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the story of Imam Musa al-Kadhim (as) knows who the father of Imam Ali ar-Rida (as) is before hearing his story.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_eZ0gzBUMTX",
+      "topicId": "bt_NEV10VGLJ2",
+      "prerequisiteId": "bt_-YHs9GzzrM",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the story of Imam Ali ar-Rida (as) knows who the father of Imam Muhammad at-Taqi (as) is before hearing his story.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_hxuK0deGMN",
+      "topicId": "bt_VxsEttksGf",
+      "prerequisiteId": "bt_NEV10VGLJ2",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the story of Imam Muhammad at-Taqi (as) knows who the father of Imam Ali an-Naqi (as) is before hearing his story.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_B0AubxvWXT",
+      "topicId": "bt_l4xSHZHvZG",
+      "prerequisiteId": "bt_VxsEttksGf",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the story of Imam Ali an-Naqi (as) knows who the father of Imam Hasan al-Askari (as) is before hearing his story.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_2zrSA3zOpE",
+      "topicId": "bt_717IXFsPxr",
+      "prerequisiteId": "bt_uABD_SNnqw",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who knows the twelve Imams (as) in order can follow naming where each of ten of them is buried, from Imam Ali (as) to Imam Hasan al-Askari (as).",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

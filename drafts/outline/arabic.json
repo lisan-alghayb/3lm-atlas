@@ -1,0 +1,45 @@
+{
+  "_note": "Draft outline statements for Arabic. Not reviewed. Not published.",
+  "subject": "Arabic",
+  "statements": [
+    {"id":"bo__zS8O4o0en","subject":"Arabic","domain":"Reading the script","ageRangeStart":6,"ageRangeEnd":7,"graph":"base",
+     "summary":"By the end of ages 6 to 7, a child can name and read the Arabic letters on their own, see how their shapes change when joined in a word, and read first simple words with the short and long vowel marks.",
+     "notTaught":false,"authority":null,"drawnFrom":["safar-learn-about-islam","indonesia-pai-2022","wf-tqc"],"claims":[],"difference":null,"draftSince":null,"reviews":{}},
+    {"id":"bo_p4d8c01gr7","subject":"Arabic","domain":"Reading the script","ageRangeStart":8,"ageRangeEnd":9,"graph":"base",
+     "summary":"By the end of ages 8 to 9, a child can read words that carry the marks for a silent letter (sukun) and a doubled letter (shaddah), and can read short groups of two or three words.",
+     "notTaught":false,"authority":null,"drawnFrom":["safar-learn-about-islam","wf-tqc"],"claims":[],"difference":null,"draftSince":null,"reviews":{}},
+    {"id":"bo_QjqchL1zEh","subject":"Arabic","domain":"Reading the script","ageRangeStart":10,"ageRangeEnd":12,"graph":"base",
+     "summary":"By the end of ages 10 to 12, a child can read a full line of Arabic and is ready to move from the reading primer to reading from a printed copy of the Qur'an, which is taught under Qur'an and Hadith.",
+     "notTaught":false,"authority":null,"drawnFrom":["safar-learn-about-islam","wf-tqc"],"claims":[],"difference":null,"draftSince":null,"reviews":{}},
+    {"id":"bo_-lgssUPpcf","subject":"Arabic","domain":"Vocabulary","ageRangeStart":6,"ageRangeEnd":7,"graph":"base",
+     "summary":"A child meets the Arabic key words that come with each lesson.",
+     "notTaught":false,"authority":null,"drawnFrom":["wf-tarbiyah"],"claims":[],"difference":null,"draftSince":null,"reviews":{}},
+    {"id":"bo_h071tKZNCj","subject":"Arabic","domain":"Vocabulary","ageRangeStart":8,"ageRangeEnd":9,"graph":"base",
+     "summary":"A child keeps meeting the Arabic key words that come with each lesson.",
+     "notTaught":false,"authority":null,"drawnFrom":["wf-tarbiyah"],"claims":[],"difference":null,"draftSince":null,"reviews":{}},
+    {"id":"bo_-qoqNgYhe5","subject":"Arabic","domain":"Vocabulary","ageRangeStart":10,"ageRangeEnd":12,"graph":"base",
+     "summary":"A child keeps meeting the Arabic key words that come with each lesson.",
+     "notTaught":false,"authority":null,"drawnFrom":["wf-tarbiyah"],"claims":[],"difference":null,"draftSince":null,"reviews":{}}
+  ],
+  "gaps": [
+    {"domain":"Reading the script","ages":"6 to 7","graph":"shia","problem":"The notes on the Qur'an-reading course (wf-tqc) state no ages, so placing its letters, joining and vowels levels at 6 to 7 is an inference."},
+    {"domain":"Reading the script","ages":"8 to 9","graph":"shia","problem":"The course's level for the marks sukun and shaddah is placed at 8 to 9 by inference only; no ages are stated, and the notes come from a web page summary."},
+    {"domain":"Reading the script","ages":"10 to 12","graph":"shia","problem":"Reading from the printed Qur'an and the transition book are placed at 10 to 12 by inference only; no ages are stated."},
+    {"domain":"Reading the script","ages":"8 to 9","graph":"sunni","problem":"Only the Safar notes show the marks and word groups at this age; other Sunni notes (talimi, Canada, Pakistan) show moving on to Qur'an reading, which belongs to another subject."},
+    {"domain":"Reading the script","ages":"10 to 12","graph":"sunni","problem":"Only the Safar notes show this age; they also show stopping at the end of a word, stop signs, and drills on heavy and light letters, left out because the Shia notes do not show them."},
+    {"domain":"Reading the script","ages":"6 to 7","graph":"base","problem":"Sunni notes also show writing from right to left (Kenya); the Shia notes do not mention writing, so it is left out."},
+    {"domain":"Understanding what is read","ages":"6 to 7","graph":"base","problem":"No statement written: the Sunni Learn Arabic series was not readable and the other Sunni notes show no Arabic language teaching; the Shia notes found no Arabic language course."},
+    {"domain":"Understanding what is read","ages":"8 to 9","graph":"base","problem":"No statement written: same as 6 to 7."},
+    {"domain":"Understanding what is read","ages":"10 to 12","graph":"base","problem":"No statement written: same as 6 to 7."},
+    {"domain":"Vocabulary","ages":"6 to 7","graph":"sunni","problem":"No Sunni source shows vocabulary teaching; the Safar Learn Arabic series was unread. The statement rests on the Shia notes alone, so it is not yet shown to be shared."},
+    {"domain":"Vocabulary","ages":"8 to 9","graph":"sunni","problem":"No Sunni source shows vocabulary teaching; the statement rests on the Shia notes alone."},
+    {"domain":"Vocabulary","ages":"10 to 12","graph":"sunni","problem":"No Sunni source shows vocabulary teaching; the statement rests on the Shia notes alone."},
+    {"domain":"Vocabulary","ages":"6 to 7, 8 to 9, 10 to 12","graph":"shia","problem":"The Shia notes show only that key words come with every lesson at every age; no progression, word lists, or sign that meanings are taught. The three statements differ only in light wording."}
+  ],
+  "proposals": [
+    "Understanding what is read has no statements. Owner: keep this strand in the base, mark it not taught for the Shia side, or wait until the Safar Learn Arabic books are read?",
+    "Vocabulary rests on the Shia notes alone. Reviewers: keep it in the base, or move it to the Shia graph only?",
+    "Reading the script: should stopping at the end of a word and stop signs (Safar notes) go to a Sunni statement, which needs the strand's home changed from base to both?",
+    "Where this strand ends and Qur'an and Hadith (Reciting) begins is a judgement call: the 10 to 12 statement stops at readiness to read from the printed Qur'an."
+  ]
+}

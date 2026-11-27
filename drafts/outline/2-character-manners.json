@@ -1,0 +1,29 @@
+{
+  "_note": "Draft outline statements for Character (manners, dealing with others). Not reviewed. Not published.",
+  "subject": "Character",
+  "statements": [
+    {
+      "id": "bo_UvAwmlSC-e",
+      "subject": "Character",
+      "domain": "Manners",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can say how they have been taught to use a phone and the internet, how to live in moderation, and why keeping to time matters.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "malaysia-kssr-pendidikan-islam-y5-y6",
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland",
+        "weekend-learning-publishers",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "_note": "v0.1 standalone assessment clarity audit across all 65 selfContainedAssessment=false topics (FR-006): 64/65 already explicitly instruct checking against the class book/list/checklist; bt_p0kt6CkyBz lacked the explicit class-book check clause.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bt_p0kt6CkyBz",
+      "expectedHash": "ed66fffdd939ad12e1ada4639e2f98f5b902bcbffc4e64dba3d585d455698a20",
+      "set": {
+        "assessmentPrompt": "Ask {{name}} to tell what happened at Ghadir Khumm and what Prophet Muhammad ﷺ said, and check against their class book."
+      },
+      "why": "FR-006 standalone assessment audit: selfContainedAssessment is false because verbatim speech wording is not typed into the graph, so the prompt must tell the parent or teacher to check against the pupil's class book (and use exact Charter honorific)."
+    }
+  ]
+}

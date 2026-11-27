@@ -1,0 +1,29 @@
+{
+  "_note": "Corroborate single-voice (O-05) outline statements from the newly read syllabuses after independent second-reader check (2026-11-25): cut all notTaught omissions, unverified level-to-age mappings, and Pre-K surah placements.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bo_z3A3KwGyRV",
+      "expectedHash": "ce67caf960450303c27a7a827ab8819982a71ce4767bd07d2ac6f20c04267e28",
+      "set": {
+        "drawnFrom": [
+          "talimi-board-kzn",
+          "uae-moe-islamic-education-2011"
+        ]
+      },
+      "why": "UAE MoE Grades 1-2 (primary years 1-2, ages 6-7) explicitly require memorising all five named surahs (al-Masad, an-Nasr, al-Fil, and Quraysh in Grade 1, and al-'Asr in Grade 2)."
+    },
+    {
+      "id": "bo_2eCLWKg7Ka",
+      "expectedHash": "9e496c75d99f4f193c9b1f1a39480ac6885814b662efb51515a7d9b2e3e5531b",
+      "set": {
+        "drawnFrom": [
+          "icm-weekend-school-maryland",
+          "uae-moe-islamic-education-2011",
+          "ad-duha-scope-and-sequence"
+        ]
+      },
+      "why": "UAE MoE Grades 1-2 and Ad-Duha Level B (printed ages 6-7, 1st-2nd Grade) both explicitly pair memorising short Juz Amma surahs at ages 6 to 7 with learning their overall meanings."
+    }
+  ]
+}

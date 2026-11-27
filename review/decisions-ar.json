@@ -1,0 +1,6405 @@
+{
+  "language": "ar",
+  "decisions": [
+    {
+      "language": "ar",
+      "id": "bo__zS8O4o0en",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "e6937cc752940615aa31b7b4fd1849a1531bcddf40761e8ca3989b9c5dcd5659"
+    },
+    {
+      "language": "ar",
+      "id": "bo__zS8O4o0en",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "e6937cc752940615aa31b7b4fd1849a1531bcddf40761e8ca3989b9c5dcd5659"
+    },
+    {
+      "language": "ar",
+      "id": "bo_FSO--2rRPw",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "0c828442d6fea3f219a677872db4f3529b0b5392b808b77730be55082d07d5bd"
+    },
+    {
+      "language": "ar",
+      "id": "bo_FSO--2rRPw",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "0c828442d6fea3f219a677872db4f3529b0b5392b808b77730be55082d07d5bd"
+    },
+    {
+      "language": "ar",
+      "id": "bo_IrQHsJJhOJ",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "12e41d0289cb6e4d2cadafd6b283db7d3186055507952db61164d3b13eaeda12"
+    },
+    {
+      "language": "ar",
+      "id": "bo_IrQHsJJhOJ",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "12e41d0289cb6e4d2cadafd6b283db7d3186055507952db61164d3b13eaeda12"
+    },
+    {
+      "language": "ar",
+      "id": "bo_rimzBq7DOs",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "38b84dcec1e896a1c0225e111eff7e3b831cf1a91a41cf72eb1f7edd72fdc41b"
+    },
+    {
+      "language": "ar",
+      "id": "bo_rimzBq7DOs",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "38b84dcec1e896a1c0225e111eff7e3b831cf1a91a41cf72eb1f7edd72fdc41b"
+    },
+    {
+      "language": "ar",
+      "id": "bo_uVPNi6tg8G",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "7db8295a807079f5536c075ca6cf381c5505671ec19ecfe032f941df7e207803"
+    },
+    {
+      "language": "ar",
+      "id": "bo_uVPNi6tg8G",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "7db8295a807079f5536c075ca6cf381c5505671ec19ecfe032f941df7e207803"
+    },
+    {
+      "language": "ar",
+      "id": "bo_uLHmmyYRBw",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "3557e31a18bae7cdba91b4104a2f8d8c46162572f459453f6a0299431248c739"
+    },
+    {
+      "language": "ar",
+      "id": "bo_uLHmmyYRBw",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "3557e31a18bae7cdba91b4104a2f8d8c46162572f459453f6a0299431248c739"
+    },
+    {
+      "language": "ar",
+      "id": "bo_5waWgL-I_d",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "3df686e65a3212e3a51e9df3a2ef4c515f55ea70b834c485d33bf4e2b396a0ec"
+    },
+    {
+      "language": "ar",
+      "id": "bo_5waWgL-I_d",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "3df686e65a3212e3a51e9df3a2ef4c515f55ea70b834c485d33bf4e2b396a0ec"
+    },
+    {
+      "language": "ar",
+      "id": "bo_3phHRimIbD",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "a067c926be112c76aeeeb8a6bfe98539c3e329414da326b597ca96e70e314c03"
+    },
+    {
+      "language": "ar",
+      "id": "bo_KkmyJwQuWM",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "bd307d74f8b78cd2bd2049a8da85b10d9f6af3605178af2f2b3c1831d82b95e5"
+    },
+    {
+      "language": "ar",
+      "id": "bo_FEviar78N6",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "f4ae433f091475849f9f485c74ab01eca0d55aba174c3f3ed510eca9f409843b"
+    },
+    {
+      "language": "ar",
+      "id": "bo_FEviar78N6",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "f4ae433f091475849f9f485c74ab01eca0d55aba174c3f3ed510eca9f409843b"
+    },
+    {
+      "language": "ar",
+      "id": "bo_zxyzW-p3VW",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "01a1df57727ca132d77d567766621316f7a50ef7063bdb935e794bbe193bfa89"
+    },
+    {
+      "language": "ar",
+      "id": "bo_oPiew-Y7hZ",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "2d22a403159bd02fff651875c959f95025af8f2812a39fe60fcb530d723b3cfa"
+    },
+    {
+      "language": "ar",
+      "id": "bo_4rOWUaBOid",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "177cfbfeba8b6d5c82b5678ef79192f460cda397817950672dc5642771c6327f"
+    },
+    {
+      "language": "ar",
+      "id": "bo_4LHlv0mUrl",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "fe455b9a817479b33c7d6d7145c6ae54690df9a443e27beb66548fe6e22552dc"
+    },
+    {
+      "language": "ar",
+      "id": "bo_yddhCIjIiO",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "2f32687aaa5c2623d94610062300e6dd4fbe32b789039e49f25a3dd308cb9781"
+    },
+    {
+      "language": "ar",
+      "id": "bo_yddhCIjIiO",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "2f32687aaa5c2623d94610062300e6dd4fbe32b789039e49f25a3dd308cb9781"
+    },
+    {
+      "language": "ar",
+      "id": "bo_9fUpKHhE4z",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "07a9e33fa91bd35d4c0bf8da1330e02739f33f6d7b75e69cd585446ad92e7eea"
+    },
+    {
+      "language": "ar",
+      "id": "bo_9fUpKHhE4z",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "07a9e33fa91bd35d4c0bf8da1330e02739f33f6d7b75e69cd585446ad92e7eea"
+    },
+    {
+      "language": "ar",
+      "id": "bo_Gjj_tChCOs",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "4e751a24f38dfa4c2eab5a5921f2f91c731d8768911a309c8cb30b662f60d6c2"
+    },
+    {
+      "language": "ar",
+      "id": "bo_Gjj_tChCOs",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "4e751a24f38dfa4c2eab5a5921f2f91c731d8768911a309c8cb30b662f60d6c2"
+    },
+    {
+      "language": "ar",
+      "id": "bo_z3A3KwGyRV",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "6cc5ba1b37ed12dde869d3644dddd3513cd20d251d6b151ce6d2a79404da2eee"
+    },
+    {
+      "language": "ar",
+      "id": "bo_2eCLWKg7Ka",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "8df7869c7a2af6280d15caa3840f3129a14e2a4c07ebc1a1d19191e055da08bb"
+    },
+    {
+      "language": "ar",
+      "id": "bo_VrIM19LJA6",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "7edc7f537fdaa9d46c0583c0c92dac37215ef6382553bb90c29eda95c92847b2"
+    },
+    {
+      "language": "ar",
+      "id": "bo_Ve5fExzB8L",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "e13133cc173c17e66067d7440cac60227adca1ef29492060c656edf6c89b43bc"
+    },
+    {
+      "language": "ar",
+      "id": "bo_XUSsRapeqg",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "8d854f992ec09d604eab56fabf6fdf4941417d3bd8089b0596036ff03bfc1e16"
+    },
+    {
+      "language": "ar",
+      "id": "bo_pAmpwbnRlq",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "ff6e2672981eff978301f6e1098be01c5ac07425491bba115fbeaf00df97c174"
+    },
+    {
+      "language": "ar",
+      "id": "bo_pAmpwbnRlq",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "ff6e2672981eff978301f6e1098be01c5ac07425491bba115fbeaf00df97c174"
+    },
+    {
+      "language": "ar",
+      "id": "bo_aLmAIXtVbC",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "a7fcb93850bb467e10345ae187b0310d9d8ea3c4072b5757503d2f75f2e8fa0f"
+    },
+    {
+      "language": "ar",
+      "id": "bo_h48cawuoho",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "ed3416ad87f5b950ab720684485152bae58612bff0236bbc49e4196ab6c1fdc5"
+    },
+    {
+      "language": "ar",
+      "id": "bo_CEO2GxqPq9",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "6def56941a4a0c0877e6a3016a884176ffb8a0b93729e0705671d18c6d560714"
+    },
+    {
+      "language": "ar",
+      "id": "bo_CEO2GxqPq9",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "6def56941a4a0c0877e6a3016a884176ffb8a0b93729e0705671d18c6d560714"
+    },
+    {
+      "language": "ar",
+      "id": "bo_ZJMqjtLTLD",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "fbadc36c2dda34789862d35f899163d863b3c5dafce353e7c36dd38117c45450"
+    },
+    {
+      "language": "ar",
+      "id": "bo_uicqyxJCVm",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "a41b2c2627905fe40d5a1d666f409ad17c7b327dbd6b130f485d307daaabc116"
+    },
+    {
+      "language": "ar",
+      "id": "bo_uicqyxJCVm",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "a41b2c2627905fe40d5a1d666f409ad17c7b327dbd6b130f485d307daaabc116"
+    },
+    {
+      "language": "ar",
+      "id": "bo_k-bOJgXmCy",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "a74cf07a51a045d4e8c09714d309d129432fe849089c6f56ff16f275dac65d7d"
+    },
+    {
+      "language": "ar",
+      "id": "bo_k-bOJgXmCy",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "a74cf07a51a045d4e8c09714d309d129432fe849089c6f56ff16f275dac65d7d"
+    },
+    {
+      "language": "ar",
+      "id": "bo_ecvuN9tD4y",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "e79903f2867e6a31ba1396885d798df97b8a791d7de6f64c089a9bb645049b9c"
+    },
+    {
+      "language": "ar",
+      "id": "bo_SLl-Ag6xgs",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "b8107dc1199640e20d0b0483ef361956d635894f5eae5573e61f0692662b84bc"
+    },
+    {
+      "language": "ar",
+      "id": "bo_8HuXp-XVJQ",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "b59d7c563047c2a88a22aa486d5b1d6c26044ffa2c0d9557c4be566c833d9173"
+    },
+    {
+      "language": "ar",
+      "id": "bo_Rq5dW36AT7",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "3da20bed8aa5178b727835746250ef9d7fd4ed11918f7390b2d97c606e688fc7"
+    },
+    {
+      "language": "ar",
+      "id": "bo_e6W1d8Xt7H",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "1eda971bb7af6f8e9efc7a6b77ccc07de77d5b02f7afcc69c10329f7363a95b6"
+    },
+    {
+      "language": "ar",
+      "id": "bo_e6W1d8Xt7H",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "1eda971bb7af6f8e9efc7a6b77ccc07de77d5b02f7afcc69c10329f7363a95b6"
+    },
+    {
+      "language": "ar",
+      "id": "bo_ez0_C_B4K5",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "36e133b39dc958c194a7aa0dbc82c38c24459f524847d0c73ca2be0f7618b736"
+    },
+    {
+      "language": "ar",
+      "id": "bo_bkNr1WDBcd",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "daa195f0f7fda84605eb91e472c5ea51e1c83de22957b4eb919f2c13c527e206"
+    },
+    {
+      "language": "ar",
+      "id": "bo_cKLGkFfk8Q",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "b2130ba6ee695888dadd9cd6bc1142d153b1a00315d2d3ad39d0dcc56b8ddb01"
+    },
+    {
+      "language": "ar",
+      "id": "bo_cKLGkFfk8Q",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "b2130ba6ee695888dadd9cd6bc1142d153b1a00315d2d3ad39d0dcc56b8ddb01"
+    },
+    {
+      "language": "ar",
+      "id": "bo_fJrX0CsYRw",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "28e19a54cd7a44d8628481cf0bf9b2ddde043beee5a1e8ff56e71c5464128868"
+    },
+    {
+      "language": "ar",
+      "id": "bo_YnrhauTWWX",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "310f562ddac316c51f14b09e25738034cb32996d34a39fd11f9d37bb1fe2e3ef"
+    },
+    {
+      "language": "ar",
+      "id": "bo_j-Zec9SzPa",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "876cc430cb0e2aeea458f9f405e4183d5fcf9eeca6c4a24a8ba2795516f71977"
+    },
+    {
+      "language": "ar",
+      "id": "bo_j-Zec9SzPa",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "876cc430cb0e2aeea458f9f405e4183d5fcf9eeca6c4a24a8ba2795516f71977"
+    },
+    {
+      "language": "ar",
+      "id": "bo_l_Cm5LZfIb",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "76bba6543976b43cf060b3a186de9fd4490a764a34f3e1ac4330f4f025329494"
+    },
+    {
+      "language": "ar",
+      "id": "bo_DXJTDLMdGv",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "f9e2723c54c68ee12e5b1d083a1712a3da37f172fa9fac30116f429bcde319a5"
+    },
+    {
+      "language": "ar",
+      "id": "bo_PsVG_zxW4J",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "7ab37b8aedbcb28569026b0a81cdeb573122a4acc622a1a30ab06c3d84ce918b"
+    },
+    {
+      "language": "ar",
+      "id": "bo_PsVG_zxW4J",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "7ab37b8aedbcb28569026b0a81cdeb573122a4acc622a1a30ab06c3d84ce918b"
+    },
+    {
+      "language": "ar",
+      "id": "bo_XBxK81wXvf",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "8b17bd115b30575b289fac1555de639ad8af23840005b8ab5085c0b3da71613c"
+    },
+    {
+      "language": "ar",
+      "id": "bo_wv1z7qbgol",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "246d2713c4c1d33e003105e7cc06f005bb093161fff7816029f742441de76119"
+    },
+    {
+      "language": "ar",
+      "id": "bo_KpOgcXq2Mh",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "622df45ae33f3102a276df529a6cb8f9e4f40dd16bc3ea392066206399712580"
+    },
+    {
+      "language": "ar",
+      "id": "bo_mH-P58F-g_",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "a5ba50184b787313321f549ca4d71e96dc2b9f1b5965ba05647033ebdc4d264a"
+    },
+    {
+      "language": "ar",
+      "id": "bo_i2thRXQMsV",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "eefb539d404bd2597348b91dacddfd74814938e3cd177370e8dea09c7cb7c6ce"
+    },
+    {
+      "language": "ar",
+      "id": "bo_i2thRXQMsV",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "eefb539d404bd2597348b91dacddfd74814938e3cd177370e8dea09c7cb7c6ce"
+    },
+    {
+      "language": "ar",
+      "id": "bo_qLBW2B0cr7",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "8fd8085e9e8aca78acc98a1c61e44bf7853c7000bac46123d47c5357c8485d81"
+    },
+    {
+      "language": "ar",
+      "id": "bo_IZ_5TFmJaA",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "857f38f024ad5499d93a61511d982717655ee74d117da8e35e8eaa33dc90ca26"
+    },
+    {
+      "language": "ar",
+      "id": "bo_2sU2-kZjnJ",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "2641435f858a964c6e64b64f81986ef4f67fee06f0148706b76d58051c2ffaa8"
+    },
+    {
+      "language": "ar",
+      "id": "bo_2sU2-kZjnJ",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "2641435f858a964c6e64b64f81986ef4f67fee06f0148706b76d58051c2ffaa8"
+    },
+    {
+      "language": "ar",
+      "id": "bo_FpohRJ794l",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "19e80188ff824aaff0b59becc0085bcecd4d163cd6ab7ac579893b2f7403cd73"
+    },
+    {
+      "language": "ar",
+      "id": "bo_8BXI5JGrBv",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "3de902c99b66c8ef4e4bf941a7598ecbfce9d3e334d1246410b981eab4b749e1"
+    },
+    {
+      "language": "ar",
+      "id": "bo_NlcLgYoGns",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "a110b236818703dbb257932434865e889759f3c84af22248d63aaf41ed05c13e"
+    },
+    {
+      "language": "ar",
+      "id": "bo_NlcLgYoGns",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "a110b236818703dbb257932434865e889759f3c84af22248d63aaf41ed05c13e"
+    },
+    {
+      "language": "ar",
+      "id": "bo_PdHVKwB7TT",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "51f4ae936446675ae3add383af99096e0dd60df11831f05623756717a802bc11"
+    },
+    {
+      "language": "ar",
+      "id": "bo_iSB3pAj3Qx",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "9e677844522f5ffc5f412c06916013eeabfb1cee6a8435280738c3dfd2f5f3bc"
+    },
+    {
+      "language": "ar",
+      "id": "bo_6cIy2b08N3",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "e8ff0cdea9f757aa4befacfc4443eff356c742b531fe8a18d6d152b0070fbe29"
+    },
+    {
+      "language": "ar",
+      "id": "bo_6cIy2b08N3",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "e8ff0cdea9f757aa4befacfc4443eff356c742b531fe8a18d6d152b0070fbe29"
+    },
+    {
+      "language": "ar",
+      "id": "bo_jEHh4t5fFm",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "1f20f9a8cc5a7394bb1fc0351c10a086ce4bfb1566e425b10d5c95fa3f05a370"
+    },
+    {
+      "language": "ar",
+      "id": "bo_jp5bvnJXbz",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "218a0d8ff2fe1d7a1a07e1d7dccb4f6e370265b90e911108793972eba2e6c957"
+    },
+    {
+      "language": "ar",
+      "id": "bo_vbK93sOCtV",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "1c0b853b79ca7b90286e6e573f62d23a4f667d7f22c4ecac8bf51941bf708d60"
+    },
+    {
+      "language": "ar",
+      "id": "bo_L3A8kL73gm",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "2a44ac52fe9c416f805a4e8c35c5fc77310083ef7b9f56ab6641398511d11bb3"
+    },
+    {
+      "language": "ar",
+      "id": "bo_joOzRJEiKB",
+      "kind": "statement",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "5994626bb127b08f78deb2b5d1e1a2f5382d25984f152626a81132a5ce8460fe"
+    },
+    {
+      "language": "ar",
+      "id": "bo_joOzRJEiKB",
+      "kind": "statement",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "5994626bb127b08f78deb2b5d1e1a2f5382d25984f152626a81132a5ce8460fe"
+    },
+    {
+      "language": "ar",
+      "id": "bt_h20lhpmOUT",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "7f3d14636856e32889639915328fc853bdab7ef2c63936518ef608dac4befe49"
+    },
+    {
+      "language": "ar",
+      "id": "bt_h20lhpmOUT",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "7f3d14636856e32889639915328fc853bdab7ef2c63936518ef608dac4befe49"
+    },
+    {
+      "language": "ar",
+      "id": "bt_rR-B2L6sNo",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "bda0e8939d7f2ee07dec280bbec4ff660f50ee8c836068ef00b491ec4bad6989"
+    },
+    {
+      "language": "ar",
+      "id": "bt_rR-B2L6sNo",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "bda0e8939d7f2ee07dec280bbec4ff660f50ee8c836068ef00b491ec4bad6989"
+    },
+    {
+      "language": "ar",
+      "id": "bt_nAUxe-Zh6f",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "0e6e36b913b98589082ea3d14c919885e49637265d38bb0fbb6f8c696c86faf1"
+    },
+    {
+      "language": "ar",
+      "id": "bt_nAUxe-Zh6f",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "0e6e36b913b98589082ea3d14c919885e49637265d38bb0fbb6f8c696c86faf1"
+    },
+    {
+      "language": "ar",
+      "id": "bt_sLIPBbzc2T",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "4a03895875958123d9c606ba27986c851f382ab99e2c96b6ae5fb449e9ed35a6"
+    },
+    {
+      "language": "ar",
+      "id": "bt_sLIPBbzc2T",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "4a03895875958123d9c606ba27986c851f382ab99e2c96b6ae5fb449e9ed35a6"
+    },
+    {
+      "language": "ar",
+      "id": "bt_7DBw6EY4ks",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "610bd829e6556f24ea130e404121e116f3fd350a4db6a7acd7b1e11d5fd0c1b4"
+    },
+    {
+      "language": "ar",
+      "id": "bt_7DBw6EY4ks",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "610bd829e6556f24ea130e404121e116f3fd350a4db6a7acd7b1e11d5fd0c1b4"
+    },
+    {
+      "language": "ar",
+      "id": "bt_0zrpaUD86O",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "ada0eb9ba4a32a779ba1b2f7f400d2dc4dfa50b8b9f1d22e56b06bba68712e53"
+    },
+    {
+      "language": "ar",
+      "id": "bt_0zrpaUD86O",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "ada0eb9ba4a32a779ba1b2f7f400d2dc4dfa50b8b9f1d22e56b06bba68712e53"
+    },
+    {
+      "language": "ar",
+      "id": "bt_JLnLEfn72d",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "abda72b4e11560dc05b2b9f85288d25977bc611dd3508eb85380bb50ab894856"
+    },
+    {
+      "language": "ar",
+      "id": "bt_JLnLEfn72d",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "abda72b4e11560dc05b2b9f85288d25977bc611dd3508eb85380bb50ab894856"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Klc8UetI7O",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "10ec3b00cdc6d277167a3200deb740df623cd26b5139ff2cc73c9fbdab4f0e79"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Klc8UetI7O",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "10ec3b00cdc6d277167a3200deb740df623cd26b5139ff2cc73c9fbdab4f0e79"
+    },
+    {
+      "language": "ar",
+      "id": "bt_29KhDJ21ct",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "38abe9dc68d1c0e9f1c69749cdea0dfee39fd8341158423eef331a7ea76a4415"
+    },
+    {
+      "language": "ar",
+      "id": "bt_29KhDJ21ct",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "38abe9dc68d1c0e9f1c69749cdea0dfee39fd8341158423eef331a7ea76a4415"
+    },
+    {
+      "language": "ar",
+      "id": "bt_O6TygPrKCH",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "a647302423ed965f3da662875f6b3cae42406aab62202458ea9acc5b1ae8c912"
+    },
+    {
+      "language": "ar",
+      "id": "bt_O6TygPrKCH",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "a647302423ed965f3da662875f6b3cae42406aab62202458ea9acc5b1ae8c912"
+    },
+    {
+      "language": "ar",
+      "id": "bt_0we7KSSj07",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "f6417c61cf31724fc7adf83701e071d3749104a4e1549bfaf8d5a42b2fffb1fd"
+    },
+    {
+      "language": "ar",
+      "id": "bt_0we7KSSj07",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "f6417c61cf31724fc7adf83701e071d3749104a4e1549bfaf8d5a42b2fffb1fd"
+    },
+    {
+      "language": "ar",
+      "id": "bt_obRLWQrdaG",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "581cda9070e4dd9bfbd510c41885640461d611df5579d16c017ee1fae0362ebc"
+    },
+    {
+      "language": "ar",
+      "id": "bt_obRLWQrdaG",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "581cda9070e4dd9bfbd510c41885640461d611df5579d16c017ee1fae0362ebc"
+    },
+    {
+      "language": "ar",
+      "id": "bt_nyRopkaqaU",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "69faa62473e1b5991fe476cc617265ff5507bec760a402172c498918c70f04cc"
+    },
+    {
+      "language": "ar",
+      "id": "bt_nyRopkaqaU",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "69faa62473e1b5991fe476cc617265ff5507bec760a402172c498918c70f04cc"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Wpxx4tSE2w",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "b0bf95b64d86f52fef39461889ba5d427f2987cd06ab5cf85cc230dad518ba43"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Wpxx4tSE2w",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "b0bf95b64d86f52fef39461889ba5d427f2987cd06ab5cf85cc230dad518ba43"
+    },
+    {
+      "language": "ar",
+      "id": "bt_n908S-R-Ez",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "fc9466d2434d44feb914c599454f78678498e5e8806c88cb4a2425f5a85accba"
+    },
+    {
+      "language": "ar",
+      "id": "bt_n908S-R-Ez",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "fc9466d2434d44feb914c599454f78678498e5e8806c88cb4a2425f5a85accba"
+    },
+    {
+      "language": "ar",
+      "id": "bt_-q4PfESF0B",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "a6379952b1151d42383770a62c16399945a5be3c018da3b9a9891080bf70784d"
+    },
+    {
+      "language": "ar",
+      "id": "bt_-q4PfESF0B",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "a6379952b1151d42383770a62c16399945a5be3c018da3b9a9891080bf70784d"
+    },
+    {
+      "language": "ar",
+      "id": "bt_FWwCFwinMf",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "1d83a261b339d614851e6d21d84902a6aea53045801559a762bca547fc2746d8"
+    },
+    {
+      "language": "ar",
+      "id": "bt_FWwCFwinMf",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "1d83a261b339d614851e6d21d84902a6aea53045801559a762bca547fc2746d8"
+    },
+    {
+      "language": "ar",
+      "id": "bt_WG1qdE6Eq8",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "f9ae20e06a12ac154640d7aa8b8f21eab491249240eec9557a687b5a1d6665de"
+    },
+    {
+      "language": "ar",
+      "id": "bt_WG1qdE6Eq8",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "f9ae20e06a12ac154640d7aa8b8f21eab491249240eec9557a687b5a1d6665de"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Qrk-lcDS6d",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "668d11a41b6bc992528a6f379b330408da5ea8a87d8d092255cfc78c33d51ab0"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Qrk-lcDS6d",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "668d11a41b6bc992528a6f379b330408da5ea8a87d8d092255cfc78c33d51ab0"
+    },
+    {
+      "language": "ar",
+      "id": "bt_55s2ljQqGe",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "25f8772e1d73b9a9af7087eb9f55946341d482cee3d25159abbf990abf355188"
+    },
+    {
+      "language": "ar",
+      "id": "bt_55s2ljQqGe",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "25f8772e1d73b9a9af7087eb9f55946341d482cee3d25159abbf990abf355188"
+    },
+    {
+      "language": "ar",
+      "id": "bt_u3VZxCLR55",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "6e3724b44930ec5b683a970d1183948fb6a54f036292d43cde6f1a8ad4fba21f"
+    },
+    {
+      "language": "ar",
+      "id": "bt_u3VZxCLR55",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "6e3724b44930ec5b683a970d1183948fb6a54f036292d43cde6f1a8ad4fba21f"
+    },
+    {
+      "language": "ar",
+      "id": "bt_qUT6YGyHQs",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "286c03d8c7372c76c77ecaac58d9f78dbe0c53fbf67d6b5efce9167a1fe1efd1"
+    },
+    {
+      "language": "ar",
+      "id": "bt_qUT6YGyHQs",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "286c03d8c7372c76c77ecaac58d9f78dbe0c53fbf67d6b5efce9167a1fe1efd1"
+    },
+    {
+      "language": "ar",
+      "id": "bt_3tbKusRylR",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "0d06b6b2c9c3c4788b2e43ea816c219a984196044c021e93ac2b23d8782bf540"
+    },
+    {
+      "language": "ar",
+      "id": "bt_3tbKusRylR",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "0d06b6b2c9c3c4788b2e43ea816c219a984196044c021e93ac2b23d8782bf540"
+    },
+    {
+      "language": "ar",
+      "id": "bt_ZJLlhvvUYc",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "942ac2477ce958c85bb804548e1d0907d4a5efd6c2c1770d7cb740a2560ee69f"
+    },
+    {
+      "language": "ar",
+      "id": "bt_ZJLlhvvUYc",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "942ac2477ce958c85bb804548e1d0907d4a5efd6c2c1770d7cb740a2560ee69f"
+    },
+    {
+      "language": "ar",
+      "id": "bt_5z8XZ2_nR4",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "7d4d506cb90235a33202e3dda3de5ed8301157449e84f826a89a9238f4cb955b"
+    },
+    {
+      "language": "ar",
+      "id": "bt_5z8XZ2_nR4",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "7d4d506cb90235a33202e3dda3de5ed8301157449e84f826a89a9238f4cb955b"
+    },
+    {
+      "language": "ar",
+      "id": "bt_-OKI8nGWfL",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "b52d52a3d49a251dadfd4d262b1b7ac1d678ac8f2b1e40413f71d979bd789936"
+    },
+    {
+      "language": "ar",
+      "id": "bt_-OKI8nGWfL",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "b52d52a3d49a251dadfd4d262b1b7ac1d678ac8f2b1e40413f71d979bd789936"
+    },
+    {
+      "language": "ar",
+      "id": "bt_xqIiHYj3g8",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "80a05d07fff86d69e92ad819c16485800c5b4b61117a6db011bdf523b1db9a23"
+    },
+    {
+      "language": "ar",
+      "id": "bt_xqIiHYj3g8",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "80a05d07fff86d69e92ad819c16485800c5b4b61117a6db011bdf523b1db9a23"
+    },
+    {
+      "language": "ar",
+      "id": "bt_eRpkeazRvZ",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "286e215771da1dca62113420891c84db221175cac9522982b42ce0127afe3804"
+    },
+    {
+      "language": "ar",
+      "id": "bt_eRpkeazRvZ",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "286e215771da1dca62113420891c84db221175cac9522982b42ce0127afe3804"
+    },
+    {
+      "language": "ar",
+      "id": "bt_kpYjBoHnMc",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "06b8bdfeb3a1cb090615a5b4d37c8c0de016342c88ef8221ed813a5662e13f6a"
+    },
+    {
+      "language": "ar",
+      "id": "bt_kpYjBoHnMc",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "06b8bdfeb3a1cb090615a5b4d37c8c0de016342c88ef8221ed813a5662e13f6a"
+    },
+    {
+      "language": "ar",
+      "id": "bt_mnFm-TEH3S",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "f5218d9ebaf94fc0949c292009ffb771b49d0eef7bd514e58eb356c8b0ac8656"
+    },
+    {
+      "language": "ar",
+      "id": "bt_mnFm-TEH3S",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "f5218d9ebaf94fc0949c292009ffb771b49d0eef7bd514e58eb356c8b0ac8656"
+    },
+    {
+      "language": "ar",
+      "id": "bt_k5LMZAQoVw",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "87092c93c43e66dcc9c1341a4427ffa80f8996783b3fe2eaa8306755c3359968"
+    },
+    {
+      "language": "ar",
+      "id": "bt_k5LMZAQoVw",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "87092c93c43e66dcc9c1341a4427ffa80f8996783b3fe2eaa8306755c3359968"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Kg55ta6SQ2",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "b99578d15bb5d78df08f9ab8fca90a9c18057582a307ba06e4a19f0bd53329b2"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Kg55ta6SQ2",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "b99578d15bb5d78df08f9ab8fca90a9c18057582a307ba06e4a19f0bd53329b2"
+    },
+    {
+      "language": "ar",
+      "id": "bt_u909ssFFns",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "33a1f1ea007f4a06bd769c17fefd797f9c66ef88c485fada79d7be58bd0086de"
+    },
+    {
+      "language": "ar",
+      "id": "bt_u909ssFFns",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "33a1f1ea007f4a06bd769c17fefd797f9c66ef88c485fada79d7be58bd0086de"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Y5moU3b0Zh",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "433c2e0e8c65f7428d0643d24eeb00cbeecb16c6e14b4432655263481428ed84"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Y5moU3b0Zh",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "433c2e0e8c65f7428d0643d24eeb00cbeecb16c6e14b4432655263481428ed84"
+    },
+    {
+      "language": "ar",
+      "id": "bt_t2gHzKjOUQ",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "386e42fde8d6263c08bbcf4a04e548e000829b39f765f5062cf9ba11381e757f"
+    },
+    {
+      "language": "ar",
+      "id": "bt_t2gHzKjOUQ",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "386e42fde8d6263c08bbcf4a04e548e000829b39f765f5062cf9ba11381e757f"
+    },
+    {
+      "language": "ar",
+      "id": "bt_lCGbZAOnZ1",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "d3bbde0f8d5a1dfc9f823a11521f5199ecd4395fe833fea4b7644a33c73652af"
+    },
+    {
+      "language": "ar",
+      "id": "bt_lCGbZAOnZ1",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "d3bbde0f8d5a1dfc9f823a11521f5199ecd4395fe833fea4b7644a33c73652af"
+    },
+    {
+      "language": "ar",
+      "id": "bt_QlJcUroEUa",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "1ac0897866892610395d099342af09cad68855300afc336700cf81aea0800e18"
+    },
+    {
+      "language": "ar",
+      "id": "bt_QlJcUroEUa",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "1ac0897866892610395d099342af09cad68855300afc336700cf81aea0800e18"
+    },
+    {
+      "language": "ar",
+      "id": "bt_R94AbNCOku",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "f10562fe0df3c9e78793cbd17b9e192865de4bb80ff28ed058c0e93bd036727a"
+    },
+    {
+      "language": "ar",
+      "id": "bt_R94AbNCOku",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "f10562fe0df3c9e78793cbd17b9e192865de4bb80ff28ed058c0e93bd036727a"
+    },
+    {
+      "language": "ar",
+      "id": "bt_rBN_cgFMiP",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "69c2dbd050897f32cde0ed355bf0430244cabfeb3bde674caa951ea8f72666a8"
+    },
+    {
+      "language": "ar",
+      "id": "bt_rBN_cgFMiP",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "69c2dbd050897f32cde0ed355bf0430244cabfeb3bde674caa951ea8f72666a8"
+    },
+    {
+      "language": "ar",
+      "id": "bt_54wcxTSDio",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "a41248ea07b5c6def78c04ed115ef823a1c713e594ec3b27dddf7a10a57380ff"
+    },
+    {
+      "language": "ar",
+      "id": "bt_54wcxTSDio",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "a41248ea07b5c6def78c04ed115ef823a1c713e594ec3b27dddf7a10a57380ff"
+    },
+    {
+      "language": "ar",
+      "id": "bt_CEjWKDjbGT",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "313200dd1cad6cfae22f2a11740fb2f675723351a90a71750ea98b5958042b01"
+    },
+    {
+      "language": "ar",
+      "id": "bt_CEjWKDjbGT",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "313200dd1cad6cfae22f2a11740fb2f675723351a90a71750ea98b5958042b01"
+    },
+    {
+      "language": "ar",
+      "id": "bt_zEAZFjzWfp",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "fee36e8972b18bf7f44bcabbaa4f6f14f8557d746eab888201fd76e2f4a61627"
+    },
+    {
+      "language": "ar",
+      "id": "bt_zEAZFjzWfp",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "fee36e8972b18bf7f44bcabbaa4f6f14f8557d746eab888201fd76e2f4a61627"
+    },
+    {
+      "language": "ar",
+      "id": "bt_XqFNFpLzEB",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "9bb4b6d84d9cae6987b975eb277324e6daf0dbab6e05111462ff029312d00e2b"
+    },
+    {
+      "language": "ar",
+      "id": "bt_jpIJ3gGapu",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "c6eb9230aff15f8a03be81e4cc487245cf2a49d21bb38c065ce97a6fbc337ddc"
+    },
+    {
+      "language": "ar",
+      "id": "bt_zcaUKZTWXv",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "17b3c26f5dba55c029b3d794c9a542af76021ad767eff10db0bae66b901937e4"
+    },
+    {
+      "language": "ar",
+      "id": "bt_zcaUKZTWXv",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "17b3c26f5dba55c029b3d794c9a542af76021ad767eff10db0bae66b901937e4"
+    },
+    {
+      "language": "ar",
+      "id": "bt_wLwkbGiZ-6",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "bf18cdb50c9c53590af3f0e7e978e5aa489f45c1221277022688a99cdad731f8"
+    },
+    {
+      "language": "ar",
+      "id": "bt_XFjBjDV8ka",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "4f888f43fdc58676f8da8e65ab26b1c3ac0de33bc007b5c9a9103b3152804225"
+    },
+    {
+      "language": "ar",
+      "id": "bt_XFjBjDV8ka",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "4f888f43fdc58676f8da8e65ab26b1c3ac0de33bc007b5c9a9103b3152804225"
+    },
+    {
+      "language": "ar",
+      "id": "bt_hsugIKWtrS",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "f07322593ed68347ec559c67c1475f96d4733691215670f9a011cfefbf53fd3b"
+    },
+    {
+      "language": "ar",
+      "id": "bt_l-WfBklaYd",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "07afedcd81d2d7dc5212f1f16ce7f257e7c5189b6e53a48bcc584bb2d81fce39"
+    },
+    {
+      "language": "ar",
+      "id": "bt_u0s0d_l494",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "81e22edfe8f70ec1e7ff98b42b1db4fcd05f9e23832e86b0cccd39bbec570f9e"
+    },
+    {
+      "language": "ar",
+      "id": "bt_4a5B-6AhvZ",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "f4c92081ece9ce9203b161d2d98a5cfdfae0af068db4e9f948f773f0ce480d7f"
+    },
+    {
+      "language": "ar",
+      "id": "bt_P4aetjZI_Y",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "c96af67b6ffac0dd3d5dc49906d4a5712382669321191f7e1cf55ef636cd28d6"
+    },
+    {
+      "language": "ar",
+      "id": "bt_P4aetjZI_Y",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "c96af67b6ffac0dd3d5dc49906d4a5712382669321191f7e1cf55ef636cd28d6"
+    },
+    {
+      "language": "ar",
+      "id": "bt_uABD_SNnqw",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "728f064ce64c2e9633cd9d4435a19c5f77510c59cbac2b94517a22a3ed645dd7"
+    },
+    {
+      "language": "ar",
+      "id": "bt_VxsEttksGf",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "43b5496e023db082d2cbe361419f85715f5b9724c0cef95180a3b568b3ea4226"
+    },
+    {
+      "language": "ar",
+      "id": "bt_-YHs9GzzrM",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "f440e04ffb661767986087e153cfed095f39ac9d5235445b70b9a9f602fa87b5"
+    },
+    {
+      "language": "ar",
+      "id": "bt_l4xSHZHvZG",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "3912eeeb0d1db14381c64b11d5bd34483dbab95aa690c4bda905a336e2ba2051"
+    },
+    {
+      "language": "ar",
+      "id": "bt_NEV10VGLJ2",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "8b1148a8ace3f66e0a4d08ceaf673cd52ba2830ba231941dc60beb2e6c0067c5"
+    },
+    {
+      "language": "ar",
+      "id": "bt_fUwkZbGxzw",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "36521086ff323722a876d6f315cdf40ad9eab154ff42d7cee57f10af405116d5"
+    },
+    {
+      "language": "ar",
+      "id": "bt_UixAwzWXLk",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "a593c30abb50292275912e4c0d93f9aa9f278d85e7fe8d9dadddf0a665a0c57c"
+    },
+    {
+      "language": "ar",
+      "id": "bt_U6UlSwr1Mz",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "1cbc0b4550bfde427749e17abe559b0e76525d91f4942d69e75af16a6ee9fbcc"
+    },
+    {
+      "language": "ar",
+      "id": "bt_bRFJFS8mEK",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "c0e794a326e1990a5605cb76bccf8024fe33195855eb9593a81ac30a6b476b65"
+    },
+    {
+      "language": "ar",
+      "id": "bt_bRFJFS8mEK",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "c0e794a326e1990a5605cb76bccf8024fe33195855eb9593a81ac30a6b476b65"
+    },
+    {
+      "language": "ar",
+      "id": "bt__-PdDsFzUB",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "2c2490bed441e4cbbedc1d93f7e1a164194eff0f6e63b01777c33c0ef6999eae"
+    },
+    {
+      "language": "ar",
+      "id": "bt__-PdDsFzUB",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "2c2490bed441e4cbbedc1d93f7e1a164194eff0f6e63b01777c33c0ef6999eae"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Bv1MA6W10f",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "92de122c363fa8225710daed9f2084d7c45d392e141360e2bde5053a73544bbe"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Bv1MA6W10f",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "92de122c363fa8225710daed9f2084d7c45d392e141360e2bde5053a73544bbe"
+    },
+    {
+      "language": "ar",
+      "id": "bt_FiOudAFQE3",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "0b0caf0ae825e437faeb26cbd6994f430629f62560888ffb3d663221b85b8f2e"
+    },
+    {
+      "language": "ar",
+      "id": "bt_FiOudAFQE3",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "0b0caf0ae825e437faeb26cbd6994f430629f62560888ffb3d663221b85b8f2e"
+    },
+    {
+      "language": "ar",
+      "id": "bt_1-FCge8An4",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "0e547216a9e932db5f175036f04185e597f21eeaafb174b81bb103ccf30a4b38"
+    },
+    {
+      "language": "ar",
+      "id": "bt_1-FCge8An4",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "0e547216a9e932db5f175036f04185e597f21eeaafb174b81bb103ccf30a4b38"
+    },
+    {
+      "language": "ar",
+      "id": "bt_LpRaXBhGlW",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "0e3c4db6dd3deb4bfc9db9c974cc41df5e8bc01d1b029c295e41aa080d108d25"
+    },
+    {
+      "language": "ar",
+      "id": "bt_ojxfQvdadv",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "01cee3e7a4c2f5f09001050260e36be5146312d17d0ee9e338d39c464ec57e38"
+    },
+    {
+      "language": "ar",
+      "id": "bt_7Lvayy3Vsa",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "a4edab29012492b0aa44323f355f2256363c1f936fda39d930b74c6745c0c475"
+    },
+    {
+      "language": "ar",
+      "id": "bt_7Lvayy3Vsa",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "a4edab29012492b0aa44323f355f2256363c1f936fda39d930b74c6745c0c475"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Wdaje75B7D",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "12633a60699af86732c8d9c7ee77c28d739c7ba4b73d02ef16ce72d5894b211e"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Wdaje75B7D",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "12633a60699af86732c8d9c7ee77c28d739c7ba4b73d02ef16ce72d5894b211e"
+    },
+    {
+      "language": "ar",
+      "id": "bt_13TMpOIdM8",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "d4dcfd0b1e510dfd0c53b7f27e3c4ccd97683e10a7cd1ab53419b004645c3985"
+    },
+    {
+      "language": "ar",
+      "id": "bt_BLliYpwpdp",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "5bafb20f77b9e3acce952acf769c07994ffe604b22842df99b2fb53294191667"
+    },
+    {
+      "language": "ar",
+      "id": "bt_BLliYpwpdp",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "5bafb20f77b9e3acce952acf769c07994ffe604b22842df99b2fb53294191667"
+    },
+    {
+      "language": "ar",
+      "id": "bt_ZjxUxEhpFe",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "481ec84da5fce908c4afec005ce77ca23e3167cf9350fe7f2b3c5f69a98f14a2"
+    },
+    {
+      "language": "ar",
+      "id": "bt_ZjxUxEhpFe",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "481ec84da5fce908c4afec005ce77ca23e3167cf9350fe7f2b3c5f69a98f14a2"
+    },
+    {
+      "language": "ar",
+      "id": "bt_6z6JYyy1iV",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "36fb885ac90595331a4b89f816ec6be70aaa921fc78534a194e3cb06bb79d030"
+    },
+    {
+      "language": "ar",
+      "id": "bt_6z6JYyy1iV",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "36fb885ac90595331a4b89f816ec6be70aaa921fc78534a194e3cb06bb79d030"
+    },
+    {
+      "language": "ar",
+      "id": "bt_NTVa6CGOx_",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "067914468fa7a2145fb4078f871d40fa2b91af45445ceb6759b3aef31626262f"
+    },
+    {
+      "language": "ar",
+      "id": "bt_NTVa6CGOx_",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "067914468fa7a2145fb4078f871d40fa2b91af45445ceb6759b3aef31626262f"
+    },
+    {
+      "language": "ar",
+      "id": "bt_foaR60YNkJ",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "169672bcc9b109c614b8c491516f5efc4ce1d706548f448d96de5952394d76dd"
+    },
+    {
+      "language": "ar",
+      "id": "bt_YrUuF3k7eS",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "8d4d509d50ffbfe6f71476b3e6539f979e053a519ce496b56013d1f0e84d5749"
+    },
+    {
+      "language": "ar",
+      "id": "bt_YrUuF3k7eS",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "8d4d509d50ffbfe6f71476b3e6539f979e053a519ce496b56013d1f0e84d5749"
+    },
+    {
+      "language": "ar",
+      "id": "bt_IYvGb5SYEa",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "7f94183353926684d34243b2ef393eba5eeb90d9e46e33fe6ee6a6ad3bac2253"
+    },
+    {
+      "language": "ar",
+      "id": "bt_IYvGb5SYEa",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "7f94183353926684d34243b2ef393eba5eeb90d9e46e33fe6ee6a6ad3bac2253"
+    },
+    {
+      "language": "ar",
+      "id": "bt_t4Igb5kU7p",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "5c62e4c85ce5e8fe5b6fd0fea90371d7fa82fda45eab06786d92c8c6fb89161c"
+    },
+    {
+      "language": "ar",
+      "id": "bt_SnfS49PR7u",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "c15613cb9120f2a8e8b6c93c384ac520e92fb9064d68202ca0f801abd523acbe"
+    },
+    {
+      "language": "ar",
+      "id": "bt_SnfS49PR7u",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "c15613cb9120f2a8e8b6c93c384ac520e92fb9064d68202ca0f801abd523acbe"
+    },
+    {
+      "language": "ar",
+      "id": "bt_8cNFURT8S5",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "fd964d631fe1a95da6757258a20c72dff0b6e8663153ad5a37fc6aa1f106b2da"
+    },
+    {
+      "language": "ar",
+      "id": "bt_8cNFURT8S5",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "fd964d631fe1a95da6757258a20c72dff0b6e8663153ad5a37fc6aa1f106b2da"
+    },
+    {
+      "language": "ar",
+      "id": "bt_QukLE7Mu5z",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "9ffeeef7865adc8a1873ddc9833bec7c95cd561e4e76a4a00728f935a0266127"
+    },
+    {
+      "language": "ar",
+      "id": "bt_QukLE7Mu5z",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "9ffeeef7865adc8a1873ddc9833bec7c95cd561e4e76a4a00728f935a0266127"
+    },
+    {
+      "language": "ar",
+      "id": "bt_BLclYoatxc",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "d0ced90da80a224648eec01656c35c2945f80c98cef13cf5d8240cfc65de1f24"
+    },
+    {
+      "language": "ar",
+      "id": "bt_BLclYoatxc",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "d0ced90da80a224648eec01656c35c2945f80c98cef13cf5d8240cfc65de1f24"
+    },
+    {
+      "language": "ar",
+      "id": "bt_fxkFTQX6Xt",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "a83b655138fa4dbda5f99df272858d1ccd07a66e2d2dce0bb845e128828d4d1b"
+    },
+    {
+      "language": "ar",
+      "id": "bt_0b6pWJbuhP",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "3a5f3b72d5ffab319faef9fabb607ddeac4ef500906bcd0126bc7c81c76106ff"
+    },
+    {
+      "language": "ar",
+      "id": "bt_wULrJy3hVG",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "3c1bac91755168d4731b3e724398bdef4a69dd6d29f722158309a59a1b8813da"
+    },
+    {
+      "language": "ar",
+      "id": "bt_-cP4_COHEO",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "77d09abb97397b090e5d33c6f5f1f23a056d26dc042ad005d0b97b6b3a0026bc"
+    },
+    {
+      "language": "ar",
+      "id": "bt_MQzgk-FU2u",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "01bdb0e6b45639357ed05538e5fa2feb1e882d897ced159331bd9ebcbb71c86d"
+    },
+    {
+      "language": "ar",
+      "id": "bt_nEE4uTLWt0",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "003b4dbce455977ebff4fa27e262561d4423beef49919ea0b5dbc1a755ead392"
+    },
+    {
+      "language": "ar",
+      "id": "bt_79xGn4xp6J",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "1f8a1297465d8230c6acd7110f2665f882f9861d71f1d36354ad2f1d85f2b15e"
+    },
+    {
+      "language": "ar",
+      "id": "bt_BXCoP6Zeri",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "80930e11283b5e80ecbae4b5322e7a52bab7c658e6169b2c06e5ac63ea213b34"
+    },
+    {
+      "language": "ar",
+      "id": "bt_R8SxkYkaQL",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "8123a9ec07756ab35ab69c4a7fe97a4c76faafc4c4b9aaf8ecf0316f9618ab02"
+    },
+    {
+      "language": "ar",
+      "id": "bt_R8SxkYkaQL",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "8123a9ec07756ab35ab69c4a7fe97a4c76faafc4c4b9aaf8ecf0316f9618ab02"
+    },
+    {
+      "language": "ar",
+      "id": "bt_V42AUJRngn",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "8ebf803c74db8366a763af0998592fb1dafa88ba980daaeb2fe9d9d331971744"
+    },
+    {
+      "language": "ar",
+      "id": "bt_V42AUJRngn",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "8ebf803c74db8366a763af0998592fb1dafa88ba980daaeb2fe9d9d331971744"
+    },
+    {
+      "language": "ar",
+      "id": "bt_vGqO4td5QH",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "eba55e1afd6959b20a2074f123918a5b96c34bbce50165813e0c0edf382c1c5a"
+    },
+    {
+      "language": "ar",
+      "id": "bt_yRCqopH4oc",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "85eee1fc44693e9211baec5a26de5dc3baaddc3710476edd04f32216482eacfe"
+    },
+    {
+      "language": "ar",
+      "id": "bt_FaL918ldcD",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "03b2f30e8a077106a364e7d753f833e7879424d5b2260a75dc454f8450ea7ed7"
+    },
+    {
+      "language": "ar",
+      "id": "bt_FaL918ldcD",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "03b2f30e8a077106a364e7d753f833e7879424d5b2260a75dc454f8450ea7ed7"
+    },
+    {
+      "language": "ar",
+      "id": "bt_o99MJD6nEe",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "d9267bbd7bb4bf11be1fe1acc25c9448ea3c17acb26b41e37d24eb63a310b68c"
+    },
+    {
+      "language": "ar",
+      "id": "bt_o99MJD6nEe",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "d9267bbd7bb4bf11be1fe1acc25c9448ea3c17acb26b41e37d24eb63a310b68c"
+    },
+    {
+      "language": "ar",
+      "id": "bt_lFRekCvqkt",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "b318a53b0bce7d34423fee33743b79e36d135a3a9303b0ee3e3cb94678e9fabe"
+    },
+    {
+      "language": "ar",
+      "id": "bt_lFRekCvqkt",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "b318a53b0bce7d34423fee33743b79e36d135a3a9303b0ee3e3cb94678e9fabe"
+    },
+    {
+      "language": "ar",
+      "id": "bt_4jaoHBC1kA",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "ed5f08b4b1c8d2deaa854850bf4c2fda411ff9aa10309fbe4572aa92a9e73bec"
+    },
+    {
+      "language": "ar",
+      "id": "bt_4jaoHBC1kA",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "ed5f08b4b1c8d2deaa854850bf4c2fda411ff9aa10309fbe4572aa92a9e73bec"
+    },
+    {
+      "language": "ar",
+      "id": "bt_goCAvcLZO1",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "cea026427fc0710235d1575348a949c92867b66ba6c05b8db04145c65c251351"
+    },
+    {
+      "language": "ar",
+      "id": "bt_goCAvcLZO1",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "cea026427fc0710235d1575348a949c92867b66ba6c05b8db04145c65c251351"
+    },
+    {
+      "language": "ar",
+      "id": "bt_6072bfIyUD",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "a3fc404af046ff9473b3f0128de543375647dddb8c6dda982bfdde86a95b2239"
+    },
+    {
+      "language": "ar",
+      "id": "bt_FxdFeY7oXa",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "33110057243e2193bcd56d9faa7528a596f4d990ede9c1218291cf1710e788a5"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Ll_uKyZ48D",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "2333cdb475e64ac27888997e82b5378209aac88103fbcdcd118f53d3b2096549"
+    },
+    {
+      "language": "ar",
+      "id": "bt_yqTjcsrQ_t",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "0d9cc1391f98c54e1308ee0991d6e177913942a1115c2d1fff5afc24436c78a5"
+    },
+    {
+      "language": "ar",
+      "id": "bt_2ZlwA9zKNi",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "028d612a7f510bcdbd799a65f410f5b577e4040aac05109f2b11340446bf6586"
+    },
+    {
+      "language": "ar",
+      "id": "bt_3TINb_Hgmd",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "921a24e82c24e44727c3bcf0f776525863184da77d7f3b889e6c83813a620f0b"
+    },
+    {
+      "language": "ar",
+      "id": "bt_TdgKKAgnVX",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "5275d56a21ed8a0ff460dd3cbab45116f6b65c974ba509e5d54bf21bfc7412f3"
+    },
+    {
+      "language": "ar",
+      "id": "bt_rjyWZdNEUo",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "0d1e4385887b74c0a0af61d4ac225335e87004c326522c987945d5bdba94fbf5"
+    },
+    {
+      "language": "ar",
+      "id": "bt_xBYX3aJnZI",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "22679564eca575f34157cc3ff9b1c28f14a35a4de35a32905ea043c8a5637d38"
+    },
+    {
+      "language": "ar",
+      "id": "bt_i5NU33x8bq",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "b4a1f31c94a6978a9adab8ae5fc89af76ea8327f1096c26996d17b2df983662f"
+    },
+    {
+      "language": "ar",
+      "id": "bt_i5NU33x8bq",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "b4a1f31c94a6978a9adab8ae5fc89af76ea8327f1096c26996d17b2df983662f"
+    },
+    {
+      "language": "ar",
+      "id": "bt_eouU_1sHNs",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "e719a99c8e52cecac05eb2fcd6d439dde48a74c00e1be2a4a7df23c62b045466"
+    },
+    {
+      "language": "ar",
+      "id": "bt_MI9wz6TFoe",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "69835f32f40eb91d7befd1dce2a08ffe971fd18c883f1588d6a0a717729b3b3b"
+    },
+    {
+      "language": "ar",
+      "id": "bt_2gnUrF4Kym",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "4d30630aed82093a29590032a642682124f0eebd31ce40653d56f2c44ba2ff3c"
+    },
+    {
+      "language": "ar",
+      "id": "bt_LugP0MmUET",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "3d6183fc2c2cb652e444a87bf8ca4f2e7f6ab2f37242ff83ba07504cd42af3de"
+    },
+    {
+      "language": "ar",
+      "id": "bt_J0YtpMxQW3",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "292b9ff8a277c663b27484b1033993e649ccadf8dcef7bea5672aff354b700e1"
+    },
+    {
+      "language": "ar",
+      "id": "bt__RVBHpq8xJ",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "2b34d2a1ccc20c21d7229f0bd4e7d1bbc1ec1525d863a7b6535901260db6bd9e"
+    },
+    {
+      "language": "ar",
+      "id": "bt_BqSKpyqiI9",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "4756c8c8b9ab1acd4915d760791d119f420e8114ccb7bb21178160b46707769d"
+    },
+    {
+      "language": "ar",
+      "id": "bt_BqSKpyqiI9",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "4756c8c8b9ab1acd4915d760791d119f420e8114ccb7bb21178160b46707769d"
+    },
+    {
+      "language": "ar",
+      "id": "bt_jE99c_FZKX",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "b3025e6e84e7ed5de7231bb77ceea3d7b152ca9449aac79ea03d507199ef0314"
+    },
+    {
+      "language": "ar",
+      "id": "bt_dhXS4nMiNo",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "4182d8ec6cd7af1535a65521f1945a17c17f080762ea9525d66e921946e10ecc"
+    },
+    {
+      "language": "ar",
+      "id": "bt_dhXS4nMiNo",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "4182d8ec6cd7af1535a65521f1945a17c17f080762ea9525d66e921946e10ecc"
+    },
+    {
+      "language": "ar",
+      "id": "bt_1rw0S4LNOD",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "d8c2dada3f80afba93b639db27795bb24cadb7008a882aa28ab50114858cd4f9"
+    },
+    {
+      "language": "ar",
+      "id": "bt_1rw0S4LNOD",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "d8c2dada3f80afba93b639db27795bb24cadb7008a882aa28ab50114858cd4f9"
+    },
+    {
+      "language": "ar",
+      "id": "bt_Mv9WDqf5Vf",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "39df8fd44881c00c619419aecfb36076fa44cbf9703a5930ece9c118e839c00f"
+    },
+    {
+      "language": "ar",
+      "id": "bt_jA5i7Cg5-v",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "93f97088b48d63ac33c6addaccec989803fa34ac378115e5e4ac0c4616266d61"
+    },
+    {
+      "language": "ar",
+      "id": "bt_LEMv4BsdEB",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "1dd02162e0719ce96a6304626a169fff9e6ef5d060d4a524d61ebd9b62ea200b"
+    },
+    {
+      "language": "ar",
+      "id": "bt_LRgU2zRzGJ",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "bb782cd357a81a17f1e6bf6f54e0414a0a80546fee1062f0ef3ff28fa9ef5825"
+    },
+    {
+      "language": "ar",
+      "id": "bt_VuP44ZR-Rf",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "387987bc9e45c5978e99bfc44cdf7b733b795436b1674cb3783fbfc913bcf9de"
+    },
+    {
+      "language": "ar",
+      "id": "bt_9wKsvsmAbU",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "67296fc9ed1055bcf3e02bd64fb549e73bb669ac913c4df26597421fc0296c43"
+    },
+    {
+      "language": "ar",
+      "id": "bt_cIaRjhvcEP",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "d5e8e5aa3808c2ac0a334dc3be097617b9d8f05f863c8b09a90236d76685309a"
+    },
+    {
+      "language": "ar",
+      "id": "bt_cIaRjhvcEP",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "d5e8e5aa3808c2ac0a334dc3be097617b9d8f05f863c8b09a90236d76685309a"
+    },
+    {
+      "language": "ar",
+      "id": "bt_YUnCzSe12i",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "24f499d9e6353e05229eccebafa858057067b8d5b82f76b2a67ccda915371172"
+    },
+    {
+      "language": "ar",
+      "id": "bt_chER89zRdk",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "59630a90a85004724de02a5c97503c4f005351f5d52445f30cf0b75c3fa9fa86"
+    },
+    {
+      "language": "ar",
+      "id": "bt_chER89zRdk",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "59630a90a85004724de02a5c97503c4f005351f5d52445f30cf0b75c3fa9fa86"
+    },
+    {
+      "language": "ar",
+      "id": "bt_cVzdckIwQh",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "1eff3c05569f36b9f1facfecdcd0ed1f5bed68c40008f77ac94ba387bbaf1a1f"
+    },
+    {
+      "language": "ar",
+      "id": "bt_9lX6N5YnCn",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "626811a926e83cbaf3922f5f8ec60e98ac570f475e0b644cac378420ca732604"
+    },
+    {
+      "language": "ar",
+      "id": "bt_qa33EbenJg",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "bf22d0b2776c1b49a73efa7da92d1ee29b291c884a7908fa9233a3c32d8193a9"
+    },
+    {
+      "language": "ar",
+      "id": "bt_qa33EbenJg",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "bf22d0b2776c1b49a73efa7da92d1ee29b291c884a7908fa9233a3c32d8193a9"
+    },
+    {
+      "language": "ar",
+      "id": "bt_5mmsUHBJvy",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "4e724a864007da0a5c48ff2a17cc3722732c385aadcd3d54d0ff2fd900a30a85"
+    },
+    {
+      "language": "ar",
+      "id": "bt_5mmsUHBJvy",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "4e724a864007da0a5c48ff2a17cc3722732c385aadcd3d54d0ff2fd900a30a85"
+    },
+    {
+      "language": "ar",
+      "id": "bt_lQf5VmnGkj",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "ccbe40ba97de07f5a87eecba0a15f6c38dcb12b45bdec653f8b8b73ba20a88ae"
+    },
+    {
+      "language": "ar",
+      "id": "bt_lQf5VmnGkj",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "ccbe40ba97de07f5a87eecba0a15f6c38dcb12b45bdec653f8b8b73ba20a88ae"
+    },
+    {
+      "language": "ar",
+      "id": "bt_QnRnpiwiix",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "67ad44a3c31e4de033fed44dbe16b238d8df11ecda78fafc16188ee7f2152ee7"
+    },
+    {
+      "language": "ar",
+      "id": "bt_D8HT3khqqP",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "d2067f084a6b32cb0ba08ed10b5dcee345aac9e400f5ad8e6af6c29c6cf85afa"
+    },
+    {
+      "language": "ar",
+      "id": "bt_D8HT3khqqP",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "d2067f084a6b32cb0ba08ed10b5dcee345aac9e400f5ad8e6af6c29c6cf85afa"
+    },
+    {
+      "language": "ar",
+      "id": "bt_jNDo9iM0qW",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "609d48eb8744498fcbd49488572d0cce8093b395e453c72b0a76dcdf34dac625"
+    },
+    {
+      "language": "ar",
+      "id": "bt_jNDo9iM0qW",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "609d48eb8744498fcbd49488572d0cce8093b395e453c72b0a76dcdf34dac625"
+    },
+    {
+      "language": "ar",
+      "id": "bt_haqfHilO3Z",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "4aab30d2f8d74b2fdc079e4d1fadf9a7f3a956dfc2ab5c70489ffeeb90a81930"
+    },
+    {
+      "language": "ar",
+      "id": "bt_haqfHilO3Z",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "4aab30d2f8d74b2fdc079e4d1fadf9a7f3a956dfc2ab5c70489ffeeb90a81930"
+    },
+    {
+      "language": "ar",
+      "id": "bt_c_uUMqPXKM",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "6c67f53281c2c5542c9437cbffea4ddadbf069a5a35b3c1838db020c00b072f1"
+    },
+    {
+      "language": "ar",
+      "id": "bt_k5cjuF0s5A",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "d2cfbd83f266b7037dd418d57d441e5461a723491814d04f2df66d1e23b784b1"
+    },
+    {
+      "language": "ar",
+      "id": "bt_k5cjuF0s5A",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "d2cfbd83f266b7037dd418d57d441e5461a723491814d04f2df66d1e23b784b1"
+    },
+    {
+      "language": "ar",
+      "id": "bt_WT-Y-_uBir",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "a2a5910aa8a4d9ec82813371186564d4c352e39ea5bf0c887f3ee78ac144bfc9"
+    },
+    {
+      "language": "ar",
+      "id": "bt_gnBPxsdXX2",
+      "kind": "topic",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "ef7dafe8112e15bde48b3efd37e5e987c7a5626dad5ccfc9c5e677d707f5e813"
+    },
+    {
+      "language": "ar",
+      "id": "bt_gnBPxsdXX2",
+      "kind": "topic",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "placement",
+        "sources"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "ef7dafe8112e15bde48b3efd37e5e987c7a5626dad5ccfc9c5e677d707f5e813"
+    },
+    {
+      "language": "ar",
+      "id": "bl_-GCWd7Zw7j",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "9622ca1c6b149c5d5810db9a050236b4f14dfca0bd98fef547928e53607fb4a8"
+    },
+    {
+      "language": "ar",
+      "id": "bl_-GCWd7Zw7j",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "9622ca1c6b149c5d5810db9a050236b4f14dfca0bd98fef547928e53607fb4a8"
+    },
+    {
+      "language": "ar",
+      "id": "bl_khPRIma0b9",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "718abde37c70523dbe24f7a0fda991b3f6d83ab60424b56d1e8671c51fb0268c"
+    },
+    {
+      "language": "ar",
+      "id": "bl_khPRIma0b9",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "718abde37c70523dbe24f7a0fda991b3f6d83ab60424b56d1e8671c51fb0268c"
+    },
+    {
+      "language": "ar",
+      "id": "bl_75pQWWI-F-",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "3d49ed4d6e262a3a0fc69408c930a25644f09a34f0f4a1b8f6437ce3136046bc"
+    },
+    {
+      "language": "ar",
+      "id": "bl_jNR8Rcte5R",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "c24d4fc75bc83398fc3ff50dd559f8af148b1c9555cac2c5ab0c297a64653aa3"
+    },
+    {
+      "language": "ar",
+      "id": "bl_RsaSEDL-MA",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "ef1335a91db2d929c2b594617ca29fd2d455c7539bba9faa24d71110bff720a9"
+    },
+    {
+      "language": "ar",
+      "id": "bl_RsaSEDL-MA",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "ef1335a91db2d929c2b594617ca29fd2d455c7539bba9faa24d71110bff720a9"
+    },
+    {
+      "language": "ar",
+      "id": "bl_Cu-lh2sxmn",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "85d994151db1eebc244dad40083677b398fec9dc54098d06750d945d3cd89b47"
+    },
+    {
+      "language": "ar",
+      "id": "bl_Cu-lh2sxmn",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "85d994151db1eebc244dad40083677b398fec9dc54098d06750d945d3cd89b47"
+    },
+    {
+      "language": "ar",
+      "id": "bl_dl69yk6MrJ",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "fd71f9825ec56e5d05b9242ac5a856cfb30ffaf0b7afec6b5e84daff876b224e"
+    },
+    {
+      "language": "ar",
+      "id": "bl_NVsnSgHFs6",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "c7a66d5ab1be8bdfa32f775777ce3926303e4189afa2df96c5d07af3a9b8f234"
+    },
+    {
+      "language": "ar",
+      "id": "bl_NVsnSgHFs6",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "c7a66d5ab1be8bdfa32f775777ce3926303e4189afa2df96c5d07af3a9b8f234"
+    },
+    {
+      "language": "ar",
+      "id": "bl_PxMiJ-CjFw",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "3ba1c1c82ffbf4f94ff48430d5fa3dd9be1ba3ad070bfb5076dba40c8703dca6"
+    },
+    {
+      "language": "ar",
+      "id": "bl_mltvJfUxzT",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "ea8f598dcc4b9e93a196f83d938d3e9fd2076765ad07a37a9401bd38ae774075"
+    },
+    {
+      "language": "ar",
+      "id": "bl_jAd2jfMU0a",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "9dd81be6faabf683952f51db36797f1229119f91fa40688267c0a9c16c146053"
+    },
+    {
+      "language": "ar",
+      "id": "bl_jAd2jfMU0a",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "9dd81be6faabf683952f51db36797f1229119f91fa40688267c0a9c16c146053"
+    },
+    {
+      "language": "ar",
+      "id": "bl_bdUURcxMjI",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "ab3fe2ad929c1cd5861030c2511800c922717411f014d3ce15b1478fab1911bc"
+    },
+    {
+      "language": "ar",
+      "id": "bl_vxVcAISrxL",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "ba95f2889bb61fd588dc2cbf74393cbfb3aa988fa9a0076c97391815132a5bc4"
+    },
+    {
+      "language": "ar",
+      "id": "bl_vxVcAISrxL",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "ba95f2889bb61fd588dc2cbf74393cbfb3aa988fa9a0076c97391815132a5bc4"
+    },
+    {
+      "language": "ar",
+      "id": "bl_dI7ZyV0ixs",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "8a9523533b9a352b2dfd1c32fbdf2383712382bf01e7e001a440542c2efa786e"
+    },
+    {
+      "language": "ar",
+      "id": "bl_dI7ZyV0ixs",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "8a9523533b9a352b2dfd1c32fbdf2383712382bf01e7e001a440542c2efa786e"
+    },
+    {
+      "language": "ar",
+      "id": "bl_68B6QpHDlF",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "fae294aad914ef5dfea4a6f9c6b96036efe48037df95bb75d0be14d9926f0afc"
+    },
+    {
+      "language": "ar",
+      "id": "bl_JndUZv-yyH",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "299f3cff3671851492bed927a33412c4a700bf2ef139b78fa8d3293e9ebac2c0"
+    },
+    {
+      "language": "ar",
+      "id": "bl_JndUZv-yyH",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "299f3cff3671851492bed927a33412c4a700bf2ef139b78fa8d3293e9ebac2c0"
+    },
+    {
+      "language": "ar",
+      "id": "bl__ypYS9O1nD",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "9a1cad1718843b96390df9a66127871e8cb0af6447c15547e33b779d2149c0bb"
+    },
+    {
+      "language": "ar",
+      "id": "bl__ypYS9O1nD",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "9a1cad1718843b96390df9a66127871e8cb0af6447c15547e33b779d2149c0bb"
+    },
+    {
+      "language": "ar",
+      "id": "bl_tpBZ1-V1A0",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "a91cbabdf12a26acabd27aebf961fa9bb87268d516cd90207bc99562fb859885"
+    },
+    {
+      "language": "ar",
+      "id": "bl_IZikcN4p1I",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "f438548de8e7f7314c1bd99437c45e21f52b560a685a674bf593b616cdf66829"
+    },
+    {
+      "language": "ar",
+      "id": "bl_IZikcN4p1I",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "f438548de8e7f7314c1bd99437c45e21f52b560a685a674bf593b616cdf66829"
+    },
+    {
+      "language": "ar",
+      "id": "bl_Vmmm4_oD8V",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "bfd28d47cf4d56249af48564fec5d911ca6396ba9a419e7d08597a4dde79a6a6"
+    },
+    {
+      "language": "ar",
+      "id": "bl_Vmmm4_oD8V",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "bfd28d47cf4d56249af48564fec5d911ca6396ba9a419e7d08597a4dde79a6a6"
+    },
+    {
+      "language": "ar",
+      "id": "bl_JTWmZ2ZPGA",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "c8dffd6157bfd2e0f4418616a5cf2c0d4a9e9a506aa481f5f8242d9d149c8128"
+    },
+    {
+      "language": "ar",
+      "id": "bl_HTvt7Al6LF",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "2efac53c17c97e2362c98fa0bc39e3de28088a5f93e371c36ac002e5a10d633d"
+    },
+    {
+      "language": "ar",
+      "id": "bl_HTvt7Al6LF",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "2efac53c17c97e2362c98fa0bc39e3de28088a5f93e371c36ac002e5a10d633d"
+    },
+    {
+      "language": "ar",
+      "id": "bl_rTASPZQjx5",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "26d347ce1d248d7011959197e7c817792cdbcaa77355b5387f9fb843f9656354"
+    },
+    {
+      "language": "ar",
+      "id": "bl_rTASPZQjx5",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "26d347ce1d248d7011959197e7c817792cdbcaa77355b5387f9fb843f9656354"
+    },
+    {
+      "language": "ar",
+      "id": "bl_A2Vau7Sfes",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "8185d81f76735aa40c104d99aab05eb28150a7b25fdbe5cbe9cbc57f3c132493"
+    },
+    {
+      "language": "ar",
+      "id": "bl_dkECW4Fvwv",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "c5d18ed9bbb2ab1a5234ee209d57f039431f9de1e8cffcd2a59d1969045c6b0e"
+    },
+    {
+      "language": "ar",
+      "id": "bl_G1z2AjvMX0",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "15624ee1e120c1dd6e08c904be62191b72450239209b727abc51c9d0bfbfa35e"
+    },
+    {
+      "language": "ar",
+      "id": "bl_pL0WmY7u4C",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "21cf5be6d53c4a2d378682308b7d029de52977a53abe1cc963daa38ab40b79ca"
+    },
+    {
+      "language": "ar",
+      "id": "bl_pd5tJfHNc7",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "4b9f66e78bfb7d38afa9577bc7e83e148ecc7c52d6a31ec390b06b23ae9fccb6"
+    },
+    {
+      "language": "ar",
+      "id": "bl_LLanIFzSqX",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "36c8d56eda44cb762b9e178d0651a7ec5ceb54e10d4f7592d303262bfaa48fe1"
+    },
+    {
+      "language": "ar",
+      "id": "bl_eZ0gzBUMTX",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "e7ed68d743d8ebd2591342771b01bcad89354a380e791b800e048a21520c8896"
+    },
+    {
+      "language": "ar",
+      "id": "bl_hoBBB3oimO",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "e1a1f33e711c5168863a5f1e1b28802999228650955b07fcb429a70aafe75794"
+    },
+    {
+      "language": "ar",
+      "id": "bl_hoBBB3oimO",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "e1a1f33e711c5168863a5f1e1b28802999228650955b07fcb429a70aafe75794"
+    },
+    {
+      "language": "ar",
+      "id": "bl_Q9hk4Nf6qY",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "21b21a9d526826145ae685f55d7725a5feb73d441ba26f58cd32fdea3bf13bd1"
+    },
+    {
+      "language": "ar",
+      "id": "bl_Q9hk4Nf6qY",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "21b21a9d526826145ae685f55d7725a5feb73d441ba26f58cd32fdea3bf13bd1"
+    },
+    {
+      "language": "ar",
+      "id": "bl_Ltd-Vyp7mg",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "b0d201d80cdbee8af315884237056fb833ceea33be27024ab40d6826ac450d28"
+    },
+    {
+      "language": "ar",
+      "id": "bl_Ltd-Vyp7mg",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "b0d201d80cdbee8af315884237056fb833ceea33be27024ab40d6826ac450d28"
+    },
+    {
+      "language": "ar",
+      "id": "bl_shHUGWVXsd",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "f80e8078db2a4c924b8e7201b8b61c61bb71e1ca04068fe65cb1275883022dd3"
+    },
+    {
+      "language": "ar",
+      "id": "bl_shHUGWVXsd",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "f80e8078db2a4c924b8e7201b8b61c61bb71e1ca04068fe65cb1275883022dd3"
+    },
+    {
+      "language": "ar",
+      "id": "bl_oBSjN2SiSx",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "7e1191d06551d818c05bba3d86162660ad0045d0cb63c734ae04cad8f95d3549"
+    },
+    {
+      "language": "ar",
+      "id": "bl_oBSjN2SiSx",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "7e1191d06551d818c05bba3d86162660ad0045d0cb63c734ae04cad8f95d3549"
+    },
+    {
+      "language": "ar",
+      "id": "bl_QRXgRrgpyq",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "7735cf894691596c554b849989783ddcdfc89c8c9cfd100a211df41dad734ad7"
+    },
+    {
+      "language": "ar",
+      "id": "bl_hxuK0deGMN",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "7525f7821787edcfd51d3b319dcc42abc7aca83b551697167c939547470079fe"
+    },
+    {
+      "language": "ar",
+      "id": "bl_oPMea7tHIc",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "b52833b0268ef2d5df6da03fd3374ad32ca28c245215af7f08efdcd675d07f7e"
+    },
+    {
+      "language": "ar",
+      "id": "bl_DC1DVLf44k",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "740e2530bb4872f21418a2f9f914d3105160565f6b1b34dff228fa91b47ebc8b"
+    },
+    {
+      "language": "ar",
+      "id": "bl_DC1DVLf44k",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "740e2530bb4872f21418a2f9f914d3105160565f6b1b34dff228fa91b47ebc8b"
+    },
+    {
+      "language": "ar",
+      "id": "bl_T_nGLz-icD",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "9579c01d11cd5f94adcc674528f9d43e784a2ead2d4170824c62c16434827020"
+    },
+    {
+      "language": "ar",
+      "id": "bl_T_nGLz-icD",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "9579c01d11cd5f94adcc674528f9d43e784a2ead2d4170824c62c16434827020"
+    },
+    {
+      "language": "ar",
+      "id": "bl_q5dRzOgR_b",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "a4e71dbb81ae91232d282558f87d37cfefe5be262edd6fbb5118815f85a30b7e"
+    },
+    {
+      "language": "ar",
+      "id": "bl_F0n-Ygpnui",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "c4d1f0da63312057dc385d242ac910bf49aa78238318dc548aeb96177073d1d1"
+    },
+    {
+      "language": "ar",
+      "id": "bl_F0n-Ygpnui",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "c4d1f0da63312057dc385d242ac910bf49aa78238318dc548aeb96177073d1d1"
+    },
+    {
+      "language": "ar",
+      "id": "bl_SSwmqmNx0R",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "54da27cad15ae94c5c7dc6264672c429daa56509e774851d01845c7db165f720"
+    },
+    {
+      "language": "ar",
+      "id": "bl_SSwmqmNx0R",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "54da27cad15ae94c5c7dc6264672c429daa56509e774851d01845c7db165f720"
+    },
+    {
+      "language": "ar",
+      "id": "bl_7EmYOC0hle",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "b9b90e1fc305758f4e307e18774d0ed22eac8a1f17970191d1dd9b4eafdc3db9"
+    },
+    {
+      "language": "ar",
+      "id": "bl_7EmYOC0hle",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "b9b90e1fc305758f4e307e18774d0ed22eac8a1f17970191d1dd9b4eafdc3db9"
+    },
+    {
+      "language": "ar",
+      "id": "bl_D9vTsi6xaP",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "bd8f6fba1d1a174c780c608f0ae592896d7f3fc50cb818545d8a0e3b036b263b"
+    },
+    {
+      "language": "ar",
+      "id": "bl_D9vTsi6xaP",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "bd8f6fba1d1a174c780c608f0ae592896d7f3fc50cb818545d8a0e3b036b263b"
+    },
+    {
+      "language": "ar",
+      "id": "bl_9sSa2HPIf-",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "fd9280ac5f1af05fb6b6896ab39f9b605ce363ed562f8712af1108792279f9b1"
+    },
+    {
+      "language": "ar",
+      "id": "bl_4hknrHgBL2",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "fe49a9e3f528b2f82c546327df48187b550dfd4983d6ca5c9cef4657345519d5"
+    },
+    {
+      "language": "ar",
+      "id": "bl_ULO4ID_8lT",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "27e77bbfcda6a63ff9f53ae780aeb1a2fede573e96b49ac69c6b399f3e658c81"
+    },
+    {
+      "language": "ar",
+      "id": "bl_UWMBGzSLUZ",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "04965e3ecf7211d46435de040c544e0935759030180f9ecc87da2544398d7d26"
+    },
+    {
+      "language": "ar",
+      "id": "bl_iS0zOQ_V87",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "ed69b9d3b625ebf9e596988bb191311560fc9b04658c1e2069f017a587c89679"
+    },
+    {
+      "language": "ar",
+      "id": "bl_swcdpzvfXu",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "d7c17efa8dbc0bc1d4f57e583f9f229e573feb99deadf5c8b16a59893e3534d7"
+    },
+    {
+      "language": "ar",
+      "id": "bl_S-IsgFBTxS",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "d1e43ef76593947d0e3bd1f87aefdb79b3c8fde7685da5564724b27cee00f294"
+    },
+    {
+      "language": "ar",
+      "id": "bl_XlQtTqwVyC",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "9926310f8c691949637bae90f7fe1ec789ef10494717f77a22d79eb4a0256d05"
+    },
+    {
+      "language": "ar",
+      "id": "bl_dPj0xlAZyr",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "1003a9965c6457a30782bbc07e4e01278a2c23e21a9fbe718e290c0cfedf89a0"
+    },
+    {
+      "language": "ar",
+      "id": "bl_P-YuymuP5x",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "2139caa5be1aeb2227053b796b92289aa4d7ee71d37b5f5f70747ee9bc01c868"
+    },
+    {
+      "language": "ar",
+      "id": "bl_9-vx8Xza6u",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "b55b28d65e43dc678ebac71a39a9914722fcf825de71ec196f34e076f079d3e6"
+    },
+    {
+      "language": "ar",
+      "id": "bl_m3aruuErOv",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "b4ab324c97c9bab085b4471883795560baffe99daa33238febe76595f4e33f41"
+    },
+    {
+      "language": "ar",
+      "id": "bl__cSxU3zQzk",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "8e915f94f6dcf197e128d014635d3ec8e853284efa7d17781b6edde51de1317a"
+    },
+    {
+      "language": "ar",
+      "id": "bl__cSxU3zQzk",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "8e915f94f6dcf197e128d014635d3ec8e853284efa7d17781b6edde51de1317a"
+    },
+    {
+      "language": "ar",
+      "id": "bl_hCbhQCEWeq",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "0e7d5d67613b8dcdaa7a64743137671a91d5393b9de0d624cecfb7fcf9c8aa94"
+    },
+    {
+      "language": "ar",
+      "id": "bl_hCbhQCEWeq",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "0e7d5d67613b8dcdaa7a64743137671a91d5393b9de0d624cecfb7fcf9c8aa94"
+    },
+    {
+      "language": "ar",
+      "id": "bl_qqfukr6rIR",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "70dba0cfac837d62e17cf9e9bb888aa246206d51c3fe27dddc533f88f1c32b07"
+    },
+    {
+      "language": "ar",
+      "id": "bl_qqfukr6rIR",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "70dba0cfac837d62e17cf9e9bb888aa246206d51c3fe27dddc533f88f1c32b07"
+    },
+    {
+      "language": "ar",
+      "id": "bl_xV8PEdZl6J",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "fa0ddc50d322461bcd0429979f32dfdf660a86750520bcd64c2cca8d17d6a5fe"
+    },
+    {
+      "language": "ar",
+      "id": "bl_xV8PEdZl6J",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "fa0ddc50d322461bcd0429979f32dfdf660a86750520bcd64c2cca8d17d6a5fe"
+    },
+    {
+      "language": "ar",
+      "id": "bl_vi8kDvf5yN",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "03eceff0033943ad2f69075834566a9aeb38818221ebf0d3205efd96e79575c2"
+    },
+    {
+      "language": "ar",
+      "id": "bl_HO5CtSUYcQ",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "145714f1269d5e5749cef9eda7f19be35b8442142ada166a6e84a7654d6bad5c"
+    },
+    {
+      "language": "ar",
+      "id": "bl_HO5CtSUYcQ",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "145714f1269d5e5749cef9eda7f19be35b8442142ada166a6e84a7654d6bad5c"
+    },
+    {
+      "language": "ar",
+      "id": "bl_F804R6YNgV",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "f68e81fa7f08dc70a2e707e1e5899a0e742f44b0110134bb7637c1e6a36053e4"
+    },
+    {
+      "language": "ar",
+      "id": "bl_B0AubxvWXT",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "1c625e5b3ad781a431c6a94276469bd16b46d4311ef1220c9008759fa8f5d385"
+    },
+    {
+      "language": "ar",
+      "id": "bl_k6RsGnmWv4",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "d44029ce3429bd51809b523a5193266d3e671d5a9d724813b087bcb2e8f81c43"
+    },
+    {
+      "language": "ar",
+      "id": "bl_k6RsGnmWv4",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "d44029ce3429bd51809b523a5193266d3e671d5a9d724813b087bcb2e8f81c43"
+    },
+    {
+      "language": "ar",
+      "id": "bl_OV2L2tW9VK",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "72979973b951abea89b238ea02ab765aa44139be9758a19cf6c1a2eeb2ddbebc"
+    },
+    {
+      "language": "ar",
+      "id": "bl_OV2L2tW9VK",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "72979973b951abea89b238ea02ab765aa44139be9758a19cf6c1a2eeb2ddbebc"
+    },
+    {
+      "language": "ar",
+      "id": "bl_jJXS8K92ny",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "3e436f052f955abf5a4a62210bb264b25868e15b0aee179bad4c2e4083f24990"
+    },
+    {
+      "language": "ar",
+      "id": "bl_jJXS8K92ny",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "3e436f052f955abf5a4a62210bb264b25868e15b0aee179bad4c2e4083f24990"
+    },
+    {
+      "language": "ar",
+      "id": "bl_cvwlV_jxqD",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "43a69257ba28364d180429b99a57f41eab9645fff3a7090f382200b4bd8a76b3"
+    },
+    {
+      "language": "ar",
+      "id": "bl_cvwlV_jxqD",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "43a69257ba28364d180429b99a57f41eab9645fff3a7090f382200b4bd8a76b3"
+    },
+    {
+      "language": "ar",
+      "id": "bl_JTFn691557",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "90142ff52e941df6a020c591108b8525dc6721f01d9f9efa641a89ad26df850c"
+    },
+    {
+      "language": "ar",
+      "id": "bl_JTFn691557",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "90142ff52e941df6a020c591108b8525dc6721f01d9f9efa641a89ad26df850c"
+    },
+    {
+      "language": "ar",
+      "id": "bl_vsXdaOU9VX",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "0a539fd545bdeb484f3259e2b843fd3409a5b0b98b33d85b2de8766855b10b86"
+    },
+    {
+      "language": "ar",
+      "id": "bl_Q-wJ65hTdQ",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "6985861dafc8eac0597b90eef0872c1d16b4685bd633aa2dea21c603941a618d"
+    },
+    {
+      "language": "ar",
+      "id": "bl_Q-wJ65hTdQ",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "6985861dafc8eac0597b90eef0872c1d16b4685bd633aa2dea21c603941a618d"
+    },
+    {
+      "language": "ar",
+      "id": "bl_cu0H0kHS0J",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "5a82160d2945868dfa3620ba67abebf6bde9dbb8f8b45376e847c47474ddc6e0"
+    },
+    {
+      "language": "ar",
+      "id": "bl_cu0H0kHS0J",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "5a82160d2945868dfa3620ba67abebf6bde9dbb8f8b45376e847c47474ddc6e0"
+    },
+    {
+      "language": "ar",
+      "id": "bl_qY659RACf5",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "99c345617c19a8e78e0ed30ecc132b4c3c59f39252c1c2bddcbb77eba6cae670"
+    },
+    {
+      "language": "ar",
+      "id": "bl_1HhZsqkbDu",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "10749704e0f49a9e0c294e82c541187cc4d7a50520b97fe5fdc80b2d4170031c"
+    },
+    {
+      "language": "ar",
+      "id": "bl_1HhZsqkbDu",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "10749704e0f49a9e0c294e82c541187cc4d7a50520b97fe5fdc80b2d4170031c"
+    },
+    {
+      "language": "ar",
+      "id": "bl_rQ6eB-8106",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "eaba51c42dab39ed56526ca7cf49ae1d0397056c58082618f1ccc55e90b6bf7f"
+    },
+    {
+      "language": "ar",
+      "id": "bl_rQ6eB-8106",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "eaba51c42dab39ed56526ca7cf49ae1d0397056c58082618f1ccc55e90b6bf7f"
+    },
+    {
+      "language": "ar",
+      "id": "bl_CRx5DxZ0r0",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "ff0fcad4ba7ca4bf53e9cbbd6abdd9bac50ac7a2523e18ca97a3750a6a942884"
+    },
+    {
+      "language": "ar",
+      "id": "bl_CRx5DxZ0r0",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "ff0fcad4ba7ca4bf53e9cbbd6abdd9bac50ac7a2523e18ca97a3750a6a942884"
+    },
+    {
+      "language": "ar",
+      "id": "bl_ybP-huTyy3",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "bb88a5acf5f51f3645c6fb39accf749c1514fb36a23adb2abdeae20b500c6aac"
+    },
+    {
+      "language": "ar",
+      "id": "bl_p0fVvZBl0U",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "3a6dc5548b2b09585b9ca054f4e6e3737edb1ab65f8ce04d4351ffd87698f810"
+    },
+    {
+      "language": "ar",
+      "id": "bl_eP97mvFGUE",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "6446e59a42fc0bc300b8a83439648321d4dd055fab32f9232b61b2a49e10a0d5"
+    },
+    {
+      "language": "ar",
+      "id": "bl_Yd8LJIE88n",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "7b2f3a961b0b1c3a8bdbc424d0db43217b8fbc9fe0823569f881de37571992e2"
+    },
+    {
+      "language": "ar",
+      "id": "bl_2jftXNWqJE",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "6a1d12b024ee483cc62026e4b502946fd2b41ddc266f29a2922602e9f0a3eb74"
+    },
+    {
+      "language": "ar",
+      "id": "bl_2jftXNWqJE",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "6a1d12b024ee483cc62026e4b502946fd2b41ddc266f29a2922602e9f0a3eb74"
+    },
+    {
+      "language": "ar",
+      "id": "bl_8QTeO422UL",
+      "kind": "link",
+      "tradition": "sunni",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Sunni reviewer",
+      "on": "2026-11-25",
+      "hash": "faf3e4fe6e6a872d3a1ec9f5359dc72aed381ab626144144a71e4419b589a240"
+    },
+    {
+      "language": "ar",
+      "id": "bl_8QTeO422UL",
+      "kind": "link",
+      "tradition": "shia",
+      "decision": "accept",
+      "checks": [
+        "teaching",
+        "order"
+      ],
+      "by": "Shia reviewer",
+      "on": "2026-11-25",
+      "hash": "faf3e4fe6e6a872d3a1ec9f5359dc72aed381ab626144144a71e4419b589a240"
+    }
+  ]
+}

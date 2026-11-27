@@ -1,0 +1,37 @@
+3lm Atlas · https://bearwitness.fyi · CC BY-NC-SA 4.0
+
+3lm Atlas is an Islamic learning map for ages 6 to 12. "3lm" is written for 'ilm (knowledge) and is said "ilm".
+
+## Which licence covers what
+
+- Data, documents and text: CC BY-NC-SA 4.0. The full text is in LICENSE. This is free for non-commercial use. For commercial use, see COMMERCIAL.md.
+- Code (the scripts and schemas): Apache License 2.0. The full text is in LICENSE-CODE.
+- Files listed below: CC BY-SA 4.0. The full text is in LICENSE-CONTENT. The licensing of these files is being resolved, and this notice will be updated when it is.
+
+Files under CC BY-SA 4.0:
+
+- scripts/check-schema.mjs
+- scripts/check-dependency-cycles.mjs
+- schema/topics.schema.json
+- schema/dependencies.schema.json
+- schema/outline.schema.json
+- schema/published.schema.json
+- schema/translation.schema.json
+- docs/curation/principles.md
+- .agents/skills/taxonomy-curation/SKILL.md
+
+## Images
+
+- docs/images/preview.gif: a recording of the separate 3D viewer, which is not part of this repository. All rights reserved. It is not covered by the licences above.
+
+## Trademarks
+
+The licences grant no trademark rights. See TRADEMARKS.md.
+
+## Third-party syllabuses
+
+Third-party syllabuses are cited by title and link only. See SOURCES.md. They are not included here, and their text is not copied.
+
+## Contributions
+
+Contributions are accepted under the terms in CLA.md.

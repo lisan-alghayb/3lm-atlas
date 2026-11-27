@@ -1,0 +1,69 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-22: unit fatihah-adhan (owner request: a topic for learning Surah al-Fatihah by heart, and the adhan). Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; ages are inferred from grades in most places (see the trace file).",
+  "topics": [
+    {
+      "id": "bt_Wdaje75B7D",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Memorising short surahs",
+      "name": "Recites Surah al-Fatihah from memory",
+      "description": "The child says Surah al-Fatihah aloud from memory, from the first verse to the last.",
+      "evidence": [
+        "Recites the whole surah without looking at the text",
+        "Goes from the first verse to the last without being prompted",
+        "Recites it again on a later day when asked"
+      ],
+      "assessmentPrompt": "Ask {{name}} to recite Surah al-Fatihah from memory, with the book closed. Did they reach the end without a prompt? If you do not know the surah, follow along in a printed Qur'an or ask someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "icm-weekend-school-maryland",
+        "issv-weekend-school-2015",
+        "pakistan-snc-islamiyat",
+        "talimi-board-kzn",
+        "wf-taleem-guidelines-2026",
+        "haydari-madrasah-quran-reading"
+      ]
+    },
+    {
+      "id": "bt_2gnUrF4Kym",
+      "type": "LANGUAGE",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "name": "Says the two calls to prayer by heart",
+      "description": "The child says the call to prayer (adhan) and the second call (iqamah) by heart.",
+      "evidence": [
+        "Says the call to prayer by heart",
+        "Says the second call by heart",
+        "Goes through each call from start to finish without being prompted"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say the call to prayer and then the second call, with no one prompting. If you do not know the words, do this with someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia-side notes (Ta'leem, Tarbiyah) also ask for the meaning of the two calls at 7 to 8, and the Shia-side topic bt_J0YtpMxQW3 carries that; the Sunni-side notes say the two calls are memorised (ICM) or list them among the supplications to learn (Ta'limi) and do not mention their meaning. The notes set out the words of neither side, so this topic states none; the reviewer of each side judges the words against their own tradition's teaching.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "talimi-board-kzn"
+      ],
+      "authority": "hanafi"
+    }
+  ]
+}

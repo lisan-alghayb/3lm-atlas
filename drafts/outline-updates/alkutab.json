@@ -1,0 +1,31 @@
+{
+  "_note": "Historical curation updates already merged into data/; archived so future merges do not replay stale overwrites.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bo_j-Zec9SzPa",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "singapore-muis-alive",
+          "wf-tarbiyah",
+          "alkutab-programs"
+        ]
+      },
+      "why": "AlKutab Religion R1 (ages 5 to 6): 'Concepts of ... Hajj are introduced'; R2 (ages 7 to 8): 'Introduced to Hajj, Sawm/Fasting'. Overlap with 6 to 7: age 6 (R1) and age 7 (R2). Both Hajj and fasting are named, only as introduced, which is as broad as this statement."
+    },
+    {
+      "id": "bo_rtCL6giQJH",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "iqra-weekend-catalogue",
+          "wf-tarbiyah",
+          "alkutab-programs"
+        ]
+      },
+      "why": "AlKutab Religion R2 (ages 7 to 8): 'Introduced to Hajj, Sawm/Fasting'. Overlap with 8 to 9: age 8. R3 (9 to 12) names neither. The sheet gives no detail, so it supports only that both are taught in simple form."
+    }
+  ]
+}

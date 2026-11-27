@@ -1,0 +1,849 @@
+{
+  "_note": "Draft outline statements for Worship and Rulings. Not reviewed. Not published.",
+  "subject": "Worship and Rulings",
+  "statements": [
+    {
+      "id": "bo_e6W1d8Xt7H",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can talk about keeping the body clean and has begun to learn washing for prayer (wudu), as it is first taught.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "canada-school-grade-1-8",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_ez0_C_B4K5",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "A child can carry out the steps of washing for prayer (wudu) in order, as the Hanafi school teaches them, and learns what ends it. Toilet manners and keeping clean are taught alongside.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "canada-school-grade-1-8"
+      ],
+      "claims": [],
+      "difference": "Adds what ends wudu and toilet manners; the Shia notes instead name taharah and najasah.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_bkNr1WDBcd",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "A child learns washing for prayer (wudu) and hygiene, and the words taharah (what is pure) and najasah (what is impure), following the rulings of Ayatullah Sistani.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds the words taharah and najasah; the Sunni notes instead teach what ends wudu.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_PxzPabarYo",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "A child can name washing for prayer (wudu), full washing (ghusl), and the idea of what is clean and unclean in worship, as these are met at this age.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8",
+        "iqra-weekend-catalogue",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_8PovfIUQAy",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child can carry out a model wudu, learns what ends it, and learns impurity, ghusl and basic tayammum (a further way of becoming pure for prayer), as the Hanafi school teaches them.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "singapore-muis-alive"
+      ],
+      "claims": [],
+      "difference": "Adds a model wudu and basic tayammum; the Shia notes add bulugh.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_C4UzDTEZvD",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child learns what wudu involves and what ends it, what najasah (impurity) is, and ghusl, following the rulings of Ayatullah Sistani. The child is introduced to bulugh, the age of religious maturity.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds bulugh, the age of religious maturity; the Sunni notes add tayammum at this age.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_y159DUDQFo",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "A child can name wudu, ghusl and tayammum as three kinds of purification and learns more about each than before, as the child's tradition teaches.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_RKMsWb8jVJ",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "A child learns which acts of wudu and ghusl the Hanafi school counts as required, as recommended and as disliked, and learns basic tayammum.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": "Sorts the acts of wudu and ghusl into required, recommended and disliked; the Shia notes add purifying agents and the monthly period.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_yXc2QwJHoj",
+      "subject": "Worship and Rulings",
+      "domain": "Purification",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "A child learns the things that purify (purifying agents), tayammum and ghusl, and is introduced to the monthly period as part of purification, following the rulings of Ayatullah Sistani.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds purifying agents and the monthly period; the Sunni notes add sorting the acts of wudu and ghusl.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_cKLGkFfk8Q",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can describe the call to prayer (adhan) and has begun learning how to pray, as the child's tradition teaches.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "singapore-muis-alive",
+        "pakistan-snc-islamiyat",
+        "safar-learn-about-islam",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_fJrX0CsYRw",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "A child can name the five daily prayers and their times, show the positions of prayer, and count the rak'ahs (units) of two-unit and four-unit prayers, as the Hanafi school teaches.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "iqra-weekend-catalogue",
+        "talimi-board-kzn"
+      ],
+      "claims": [],
+      "difference": "Adds the five daily prayers with their times, positions and rak'ahs; the Shia notes add the iqamah and preparing for prayer.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_YnrhauTWWX",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "A child learns the adhan and the iqamah (a second call), how to prepare for prayer and how to pray, following the rulings of Ayatullah Sistani.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds the iqamah and preparing for prayer; the Sunni notes add the five daily prayers with their times, positions and rak'ahs.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_8Tmch4cIsr",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "A child can pray a whole prayer carefully from start to finish, as the child's tradition teaches it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "iqra-weekend-catalogue",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_M8ru62vf8O",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child practises the full prayer and learns what ends it. The child also meets the Sunnah prayers, Witr, and praying in a group, as the Hanafi school teaches them.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "iqra-weekend-catalogue",
+        "singapore-muis-alive"
+      ],
+      "claims": [],
+      "difference": "Adds Sunnah prayers, Witr and group prayer; the Shia notes add the intention (niyyah) and making prayer beautiful.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_CHFnMtEbcG",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child learns to make the intention (niyyah) for prayer, and learns how to pray well and make the prayer beautiful, following the rulings of Ayatullah Sistani.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds the intention (niyyah) and making prayer beautiful; the Sunni notes add Sunnah prayers, Witr and group prayer.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_U-ZavEDUFv",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "A child can describe praying in a group and has met special or voluntary prayers beyond the daily ones, as the child's tradition teaches.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "singapore-muis-alive",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_A_f7iUE3h_",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "A child learns which acts of prayer the Hanafi school counts as required. The child also meets Witr, voluntary prayers, making up missed prayers, the forgetfulness prostration and the funeral prayer.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "singapore-muis-alive",
+        "talimi-board-kzn"
+      ],
+      "claims": [],
+      "difference": "Adds Witr, making up missed prayers, the forgetfulness prostration and the funeral prayer; the Shia notes add doubts in prayer, travel and attention.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_qjw6WMwPEc",
+      "subject": "Worship and Rulings",
+      "domain": "Prayer",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "A child learns the parts of the prayer, doubts in prayer, prayer while travelling, special prayers, and attention in prayer, following the rulings of Ayatullah Sistani.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds the parts of prayer, doubts, travel and attention in prayer; the Sunni notes add Witr, missed prayers, the forgetfulness prostration and the funeral prayer.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_j-Zec9SzPa",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can speak simply about fasting and the pilgrimage (Hajj), as they are first introduced.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "singapore-muis-alive",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_l_Cm5LZfIb",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "A child can name zakah and sadaqah (two kinds of giving) and talk about them simply, as the Hanafi school introduces them.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "iqra-weekend-catalogue",
+        "singapore-muis-alive"
+      ],
+      "claims": [],
+      "difference": "Adds zakah and sadaqah; the Shia notes add a first look at khums and Laylat al-Qadr.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_DXJTDLMdGv",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "A child gets a first look at khums (a kind of giving in Shia rulings) and learns about Laylat al-Qadr, a special night, following the rulings of Ayatullah Sistani.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds a first look at khums and Laylat al-Qadr; the Sunni notes add zakah and sadaqah.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_rtCL6giQJH",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "A child can say in simple form what fasting and the Hajj pilgrimage involve, as the child's tradition teaches.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8",
+        "iqra-weekend-catalogue",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_0nWtbkv8fx",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child learns about fasting and Ramadan, and meets zakah in simple form, as the Hanafi school teaches.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "canada-school-grade-1-8",
+        "indonesia-pai-2022"
+      ],
+      "claims": [],
+      "difference": "Adds Ramadan and zakah in simple form; the Shia notes add the intention (niyyah) for fasting and the Hajj rites through Prophet Ibrahim's story.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_gmGKErOVjL",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child learns the rules of fasting and the intention (niyyah) for it, and learns the rites of Hajj through the story of Prophet Ibrahim, following the rulings of Ayatullah Sistani.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds the intention (niyyah) for fasting and the Hajj rites through Prophet Ibrahim's story; the Sunni notes add Ramadan and zakah in simple form.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_qFkNwt8aR_",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "A child learns the rules of fasting, zakah and Hajj, as the child's tradition teaches them.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "iqra-weekend-catalogue",
+        "canada-school-grade-1-8",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_cNMovEtrcm",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "A child learns the rules and reward of fasting and zakah, and Hajj in more detail, as the Hanafi school teaches. The child also meets Umrah (a pilgrimage other than Hajj).",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "iqra-weekend-catalogue",
+        "singapore-muis-alive"
+      ],
+      "claims": [],
+      "difference": "Adds the reward of fasting, Hajj in more detail and Umrah; the Shia notes add khums and missed fasts.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_QLbtmtYAgG",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "A child learns about zakat and khums, the rules of fasting, missed fasts, Ramadan and Hajj, following the rulings of Ayatullah Sistani.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds khums and missed fasts; the Sunni notes add the reward of fasting and Umrah.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_i2thRXQMsV",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child has begun learning du'as, as part of ordinary lessons and daily life.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_qLBW2B0cr7",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "A child learns du'as set out by occasion, such as eating, sleeping and using the toilet, along with other everyday du'as.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes organise du'as by daily occasion, while the Shia notes tie a du'a to each lesson.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_IZ_5TFmJaA",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "A child learns a lesson on asking Allah for help and a lesson on the salawat, and learns the du'a that comes with each lesson.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "The Shia notes tie a du'a to each lesson, while the Sunni notes organise du'as by daily occasion.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_sOhYgKTfA4",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "A child keeps learning du'as, as part of lessons and daily life.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_HFbekgP0NF",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child learns du'as for more occasions, including prayer, travel and sickness.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes add du'as for further occasions, while the Shia notes add du'as tied to the twelfth Imam.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_jYBihHpnHf",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child learns du'as connected with the twelfth Imam, Imam al-Mahdi (as), whom this tradition teaches to be in occultation, alongside the du'a in each lesson.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "The Shia notes add du'as tied to the twelfth Imam, while the Sunni notes add du'as for further occasions.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_JZneoDhb8m",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "A child keeps learning du'as, as part of lessons and daily life.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_2sU2-kZjnJ",
+      "subject": "Worship and Rulings",
+      "domain": "Festivals and the calendar",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child has been introduced to the Islamic months and to Friday.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "kenya-kicd-ire",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_FpohRJ794l",
+      "subject": "Worship and Rulings",
+      "domain": "Festivals and the calendar",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "sunni",
+      "summary": "A child learns about the Eids.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "pakistan-snc-islamiyat"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes add the Eids at this age, while the Shia notes add Laylat al-Qadr.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_8BXI5JGrBv",
+      "subject": "Worship and Rulings",
+      "domain": "Festivals and the calendar",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": "A child learns about Laylat al-Qadr, a special night.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "The Shia notes add Laylat al-Qadr at this age, while the Sunni notes add the Eids.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_3yR6MfD_d_",
+      "subject": "Worship and Rulings",
+      "domain": "Festivals and the calendar",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "sunni",
+      "summary": "A child learns about the Islamic calendar.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "safar-learn-about-islam"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_KfC7iH4Vkv",
+      "subject": "Worship and Rulings",
+      "domain": "Festivals and the calendar",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child learns about Eid al-Adha through the story of Prophet Ibrahim.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_EjGgV19Xjz",
+      "subject": "Worship and Rulings",
+      "domain": "Festivals and the calendar",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "A child learns about Eid and the Eid prayers.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "canada-school-grade-1-8"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_4JLyP9Y4RN",
+      "subject": "Worship and Rulings",
+      "domain": "Festivals and the calendar",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "A child learns about the month of Sha'ban, including the birth of the Mahdi, the twelfth Imam (as), and about Laylat al-Qadr. Moon-sighting appears as a note on rulings.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    }
+  ],
+  "gaps": [
+    {
+      "domain": "Purification",
+      "ages": "6 to 12",
+      "graph": "sunni",
+      "problem": "Safar's notes do not name a school of law, so Hanafi authority is the brief's, not shown by the notes; the Hanafi reviewer must confirm each Sunni statement."
+    },
+    {
+      "domain": "Purification",
+      "ages": "10 to 12",
+      "graph": "sunni",
+      "problem": "Only Safar's notes show the required, recommended and disliked acts of wudu and ghusl at this age."
+    },
+    {
+      "domain": "Du'as",
+      "ages": "8 to 9",
+      "graph": "sunni",
+      "problem": "Only Safar's du'a books show du'as for prayer, travel and sickness, and their ages are inferred."
+    },
+    {
+      "domain": "Du'as",
+      "ages": "6 to 12",
+      "graph": "shia",
+      "problem": "The Shia notes name du'as only by lesson title, so which occasions they cover is not shown."
+    },
+    {
+      "domain": "Festivals and the calendar",
+      "ages": "6 to 7",
+      "graph": "sunni",
+      "problem": "Only the Pakistan document shows the Eids at this age; Safar's notes show none before Textbook 7."
+    },
+    {
+      "domain": "Festivals and the calendar",
+      "ages": "8 to 9",
+      "graph": "sunni",
+      "problem": "Only Safar shows the Islamic calendar at this age."
+    },
+    {
+      "domain": "Prayer",
+      "ages": "6 to 12",
+      "graph": "shia",
+      "problem": "Shia depth comes from lesson titles and the fiqh table only; lesson contents were not read, so each Shia statement may be thinner than the teaching."
+    },
+    {
+      "domain": "Fasting, charity and pilgrimage",
+      "ages": "10 to 12",
+      "graph": "sunni",
+      "problem": "Hajj detail for Sunni at this age comes mostly from IQRA' and Singapore; Safar's Hajj detail is in a secondary book."
+    }
+  ],
+  "proposals": [
+    "Sunni reviewer: please confirm Hanafi as the authority for these statements, since no Sunni document read names a school. Safar's notes confirm none.",
+    "Shia reviewer: please check that the bulugh (age of religious maturity) and monthly period wording matches how the syllabus teaches it, since lesson contents were not read.",
+    "Sunni reviewer: the notes say the Qunut du'a is taught in Safar's first du'a book. It is left out because its age is unknown; say whether it belongs in the du'as strand.",
+    "Owner: the Shia notes show khums at ages 6 to 7 and the Sunni notes show nothing like it; confirm this should stay as a tradition-only item with a difference line.",
+    "No Companions are named in this subject, so no honorific form is needed from the Sunni reviewer here."
+  ]
+}

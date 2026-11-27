@@ -1,0 +1,220 @@
+{
+  "version": "v1",
+  "subjects": [
+    {
+      "slug": "arabic",
+      "name": "Arabic",
+      "domains": [
+        {
+          "slug": "reading-the-script",
+          "name": "Reading the script",
+          "home": "base",
+          "neutral": true
+        },
+        {
+          "slug": "writing-letters-and-words",
+          "name": "Writing Arabic letters and words",
+          "home": "base",
+          "neutral": true
+        },
+        {
+          "slug": "understanding-what-is-read",
+          "name": "Understanding what is read",
+          "home": "base",
+          "neutral": true
+        },
+        {
+          "slug": "vocabulary",
+          "name": "Vocabulary",
+          "home": "base",
+          "neutral": true
+        },
+        {
+          "slug": "listening-and-speaking",
+          "name": "Listening and speaking",
+          "home": "base",
+          "neutral": true
+        },
+        {
+          "slug": "grammar-and-sentences",
+          "name": "Grammar and sentence-making",
+          "home": "base",
+          "neutral": true
+        }
+      ]
+    },
+    {
+      "slug": "history",
+      "name": "History",
+      "domains": [
+        {
+          "slug": "stories-of-the-prophets",
+          "name": "Stories of the prophets",
+          "home": "both",
+          "requiresClaims": true
+        },
+        {
+          "slug": "seerah",
+          "name": "Seerah",
+          "home": "both",
+          "requiresClaims": true
+        },
+        {
+          "slug": "later-history",
+          "name": "Later history",
+          "home": "tradition",
+          "requiresClaims": true
+        }
+      ]
+    },
+    {
+      "slug": "quran-and-hadith",
+      "name": "Qur'an and Hadith",
+      "domains": [
+        {
+          "slug": "reciting",
+          "name": "Reciting",
+          "home": "both"
+        },
+        {
+          "slug": "rules-of-recitation",
+          "name": "Rules of recitation",
+          "home": "base"
+        },
+        {
+          "slug": "memorising-short-surahs",
+          "name": "Memorising short surahs",
+          "home": "both"
+        },
+        {
+          "slug": "understanding-chosen-verses",
+          "name": "Understanding chosen verses",
+          "home": "both"
+        },
+        {
+          "slug": "hadith",
+          "name": "Hadith",
+          "home": "tradition",
+          "requiresClaims": true
+        }
+      ]
+    },
+    {
+      "slug": "beliefs",
+      "name": "Beliefs",
+      "domains": [
+        {
+          "slug": "god-and-his-oneness",
+          "name": "God and His oneness",
+          "home": "both"
+        },
+        {
+          "slug": "prophets-and-revelation",
+          "name": "Prophets and revelation",
+          "home": "both"
+        },
+        {
+          "slug": "angels-jinn-and-shaytan",
+          "name": "Angels, jinn and Shaytan",
+          "home": "base"
+        },
+        {
+          "slug": "the-hereafter",
+          "name": "The Hereafter",
+          "home": "both"
+        },
+        {
+          "slug": "distinctive-creed-and-pillars",
+          "name": "Distinctive creed and pillars",
+          "home": "tradition",
+          "note": "Holds creed and pillar structures taught differently by each tradition (such as Sunni articles/pillars and Shia roots/branches and Imamah)."
+        }
+      ]
+    },
+    {
+      "slug": "worship-and-rulings",
+      "name": "Worship and Rulings",
+      "domains": [
+        {
+          "slug": "purification",
+          "name": "Purification",
+          "home": "both",
+          "requiresAuthority": true
+        },
+        {
+          "slug": "prayer",
+          "name": "Prayer",
+          "home": "both",
+          "requiresAuthority": true
+        },
+        {
+          "slug": "fasting-charity-and-pilgrimage",
+          "name": "Fasting, charity and pilgrimage",
+          "home": "both",
+          "requiresAuthority": true
+        },
+        {
+          "slug": "lawful-and-unlawful",
+          "name": "Lawful and unlawful",
+          "home": "both",
+          "requiresAuthority": true
+        },
+        {
+          "slug": "classifying-acts-and-following-a-scholar",
+          "name": "Classifying acts and following a scholar",
+          "home": "tradition",
+          "requiresAuthority": true
+        },
+        {
+          "slug": "coming-of-age",
+          "name": "Coming of age",
+          "home": "tradition",
+          "requiresAuthority": true
+        },
+        {
+          "slug": "duas",
+          "name": "Du'as",
+          "home": "both",
+          "requiresAuthority": true
+        },
+        {
+          "slug": "festivals-and-the-calendar",
+          "name": "Festivals and the calendar",
+          "home": "both",
+          "requiresAuthority": true
+        }
+      ]
+    },
+    {
+      "slug": "character",
+      "name": "Character",
+      "domains": [
+        {
+          "slug": "manners",
+          "name": "Manners",
+          "home": "both"
+        },
+        {
+          "slug": "dealing-with-others",
+          "name": "Dealing with others",
+          "home": "both"
+        },
+        {
+          "slug": "following-the-prophets-example",
+          "name": "Following the example of the Prophet Muhammad ﷺ",
+          "home": "both"
+        },
+        {
+          "slug": "knowing-and-bettering-oneself",
+          "name": "Knowing and bettering oneself",
+          "home": "both"
+        },
+        {
+          "slug": "health-animals-and-the-environment",
+          "name": "Health, animals and the environment",
+          "home": "both"
+        }
+      ]
+    }
+  ]
+}

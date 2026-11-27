@@ -1,0 +1,254 @@
+{
+  "_note": "Historical curation updates already merged into data/; archived so future merges do not replay stale overwrites.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bo_e6W1d8Xt7H",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "talimi-board-kzn",
+          "canada-school-grade-1-8",
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017",
+          "wf-taleem-guidelines-2026",
+          "an-nasihah-syllabus-chart",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "Newly read sources teach the same thing at ages 6 to 7: SIM Class 2 lessons 6-9 (taharat, wudu, cleanliness) and Class 3 lesson 7; TL B year 2 (wudhu, toilet); AN C1 Fiqh (introduction to taharah, method of wudu); ICM KG and Gr1 (cleanliness, training in wudu). Sources added only; wording unchanged."
+    },
+    {
+      "id": "bo_ez0_C_B4K5",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "talimi-board-kzn",
+          "canada-school-grade-1-8",
+          "an-nasihah-syllabus-chart",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "AN C1 and C2 Fiqh (method of wudu, istinja', nawaqid of wudu) and ICM Gr1 (training in wudu) teach the same at this age. Sources added only."
+    },
+    {
+      "id": "bo_bkNr1WDBcd",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017",
+          "wf-taleem-guidelines-2026"
+        ]
+      },
+      "why": "SIM Class 2 lesson 6 and Class 3 lesson 10 (taharah, najasah) and TL B years 1 and 2 (wudhu, najasah) teach the same at this age. Sources added only."
+    },
+    {
+      "id": "bo_PxzPabarYo",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "iqra-weekend-catalogue",
+          "wf-tarbiyah",
+          "an-nasihah-syllabus-chart",
+          "talimi-board-kzn",
+          "sim-stanmore-teachers-notes-2017",
+          "wf-taleem-guidelines-2026"
+        ]
+      },
+      "why": "AN C3 Fiqh (types of najasah, ghusl), TB Fiqh G3 (najaasat, wudhu, ghusal), SIM Class 4 (taharah) and TL C year 1 (wudhu, ghusl, najis) teach the same at 8 to 9. Sources added only."
+    },
+    {
+      "id": "bo_8PovfIUQAy",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "talimi-board-kzn",
+          "singapore-muis-alive",
+          "an-nasihah-syllabus-chart"
+        ]
+      },
+      "why": "AN C3 Fiqh (types of najasah, ghusl: fara'id, sunan, method) teaches the same at 8 to 9. Source added only."
+    },
+    {
+      "id": "bo_C4UzDTEZvD",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "wf-taleem-guidelines-2026",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "TL C year 1 (acts that make wudhu batil, najis al-ayn, method of ghusl) and SIM Class 5 fiqh (ghusl) teach the same at 8 to 9. Sources added only."
+    },
+    {
+      "id": "bo_y159DUDQFo",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "wf-tarbiyah",
+          "an-nasihah-syllabus-chart",
+          "talimi-board-kzn",
+          "wf-taleem-guidelines-2026",
+          "sim-stanmore-teachers-notes-2017",
+          "malaysia-kssr-pendidikan-islam-y5-y6"
+        ]
+      },
+      "why": "AN C5 (tayammum in detail), TB Fiqh G4-G6 (tayammum, ghusal), MY Y5 4.1 (tayammum), TL D year 1 and E year 1 (wudhu, ghusl, tayammum) and SIM Class 8 (taharah, ghusl, mutahhirat) teach the same at 10 to 12. Sources added only."
+    },
+    {
+      "id": "bo_RKMsWb8jVJ",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "talimi-board-kzn",
+          "an-nasihah-syllabus-chart",
+          "malaysia-kssr-pendidikan-islam-y5-y6"
+        ],
+        "summary": "A child learns which acts of wudu and ghusl the Hanafi school counts as required, as recommended and as disliked. The child also learns tayammum in more detail, types of water, and impurities with their cleaning methods, as the Hanafi school teaches them."
+      },
+      "why": "The notes now show more than the statement says: tayammum is taught in detail (AN C5; MY Y5 4.1; TB Fiqh G6), not only in basic form, and types of water and impurities with their cleaning methods are taught at 10 to 12 (TB Fiqh G5; AN C6). Wording widened to match; sources added."
+    },
+    {
+      "id": "bo_yXc2QwJHoj",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "wf-taleem-guidelines-2026",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "TL D year 1 (najasah, najis al-ayn, kurr and qalil water) and SIM Class 8 (mutahhirat parts 1 and 2) teach the same at 10 to 12. Sources added only; the sentence on the monthly period is untouched and held for the owner (sensitive)."
+    },
+    {
+      "id": "bo_cKLGkFfk8Q",
+      "set": {
+        "drawnFrom": [
+          "singapore-muis-alive",
+          "pakistan-snc-islamiyat",
+          "safar-learn-about-islam",
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017",
+          "wf-taleem-guidelines-2026",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "SIM Class 3 lesson 8 (the five prayers, how to pray), TL A year 2 and B year 2 (names of the prayers, adhan and iqamah) and ICM Gr1 (adhan and iqamah memorised) teach the same at 6 to 7. Sources added only."
+    },
+    {
+      "id": "bo_fJrX0CsYRw",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "iqra-weekend-catalogue",
+          "talimi-board-kzn",
+          "icm-weekend-school-maryland",
+          "pakistan-snc-islamiyat"
+        ],
+        "summary": "A child can name the five daily prayers and their times, say the call to prayer and the second call (iqamah) by heart, show the positions of prayer, and count the rak'ahs (units) of two-, three- and four-unit prayers, as the Hanafi school teaches.",
+        "difference": "Adds the five daily prayers with their times, positions and rak'ahs; the Shia notes add preparing for prayer."
+      },
+      "why": "ICM KG-Gr2 and PK Gr1 and Gr3 teach the same at this age. SAFAR TB2 wk27-30 teaches prayers of three units as well as two and four, so \"two-unit and four-unit\" is widened to \"two-, three- and four-unit\". Sources added. 2026-11-22: the call to prayer and the second call by heart are added (ICM Grade 1, ages 6 to 7, says both are memorised; the Ta'limi Board's Grade 2 du'as list them to learn), after the owner asked for the adhan as a topic; the difference line no longer says the iqamah is the other side's alone."
+    },
+    {
+      "id": "bo_YnrhauTWWX",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017",
+          "wf-taleem-guidelines-2026"
+        ],
+        "difference": "Adds preparing for prayer; the Sunni notes add the five daily prayers with their times, positions and rak'ahs."
+      },
+      "why": "SIM Class 1 lesson 6 and Class 3 lesson 8, and TL B year 2 (adhan and iqamah, the six things before salah) teach the same at this age. Sources added only. 2026-11-22: the difference line no longer names the iqamah as this side's alone, since the Sunni statement now carries it."
+    },
+    {
+      "id": "bo_8Tmch4cIsr",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "iqra-weekend-catalogue",
+          "wf-tarbiyah",
+          "an-nasihah-syllabus-chart",
+          "talimi-board-kzn",
+          "sim-stanmore-teachers-notes-2017",
+          "wf-taleem-guidelines-2026",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "AN C3 Fiqh (method of salah, conditions), TB Fiqh G3 (practical salaah), ICM Gr3-Gr4 (complete prayer), SIM Class 3 lesson 8 and Class 5 (wajibat of salah), and TL C year 1 (correct salah) teach the same at 8 to 9. Sources added only."
+    },
+    {
+      "id": "bo_M8ru62vf8O",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "iqra-weekend-catalogue",
+          "singapore-muis-alive",
+          "an-nasihah-syllabus-chart",
+          "talimi-board-kzn",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "drawnFrom. AN C3 Fiqh (method of salah, nawaqid, Witr), TB Fiqh G3 and G5 (practical salaah, jamaat, Witr) and ICM Gr4 (the complete prayer, Witr) teach the same at this age. Sources added only. Pakistan Gr3 left out: it names the prayers and rak'ahs but not the full prayer."
+    },
+    {
+      "id": "bo_CHFnMtEbcG",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "wf-taleem-guidelines-2026",
+          "sim-stanmore-teachers-notes-2017"
+        ],
+        "summary": "A child learns to make the intention (niyyah) for prayer, the required acts of the prayer and how to make the prayer beautiful, and meets the travellers' prayer, following the rulings of Ayatullah Sistani."
+      },
+      "why": "TAR 1C10 (laws of salah, age 9), SIM Class 5 (wajibat of salah; salat al-qasr) and TL C year 1 (dhikr of salah, correct salah) show the Shia notes at 8 to 9 also teach the required acts of the prayer and meet the travellers' prayer. Wording widened to match; sources added."
+    },
+    {
+      "id": "bo_U-ZavEDUFv",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "singapore-muis-alive",
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017",
+          "wf-taleem-guidelines-2026",
+          "icm-weekend-school-maryland",
+          "an-nasihah-syllabus-chart",
+          "talimi-board-kzn",
+          "malaysia-kssr-pendidikan-islam-y5-y6"
+        ]
+      },
+      "why": "drawnFrom. Group prayer at 10 to 12 appears in SAFAR TB6 wk23, TB Fiqh G5, AN C5, ICM Gr5, MY Y5 4.2 (Sunni side) and SIM Class 7, TAR 1D09 (Shia side). Special or voluntary prayers appear in SAFAR TB5, ICM Gr4 and TL D year 2 (Salat al-Ayat). Sources added only."
+    },
+    {
+      "id": "bo_A_f7iUE3h_",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "singapore-muis-alive",
+          "talimi-board-kzn",
+          "an-nasihah-syllabus-chart",
+          "icm-weekend-school-maryland"
+        ],
+        "summary": "A child learns which acts of prayer the Hanafi school counts as required. The child also meets Witr, voluntary prayers, praying in a group, shortened prayer when travelling, making up missed prayers, the forgetfulness prostration and the funeral prayer, as the Hanafi school teaches them.",
+        "difference": "Adds Witr, the voluntary prayers, the forgetfulness prostration and the funeral prayer; the Shia notes add which acts of the prayer are pillars, the prayers for special occasions and doubts in prayer. Both sides teach praying in a group, the traveller's prayer and making up missed prayers."
+      },
+      "why": "drawnFrom, summary, difference. Group prayer (SAFAR TB6 wk23; TB Fiqh G5; AN C5; ICM Gr5) and the traveller's prayer (AN C3; TB Fiqh G6; ICM Gr6; Singapore) are added to the summary. The existing difference line said travel was a Shia addition; the notes show both sides teach it, and making up missed prayers, so the line is corrected. Friday and Eid prayers are not added: they rest on the Pakistan and Malaysia books, boys-only items in An Nasihah and one Ta'limi Board title. The funeral prayer is left as it stands and flagged to the owner (sensitive)."
+    },
+    {
+      "id": "bo_qjw6WMwPEc",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "wf-taleem-guidelines-2026",
+          "sim-stanmore-teachers-notes-2017",
+          "saba-madrasat-ahlulbait-grade7-fiqh"
+        ],
+        "summary": "A child learns the parts of the prayer, the meaning of the words said in it, praying in a group, doubts in prayer, prayer while travelling, making up missed prayers, special prayers, and attention in prayer, following the rulings of Ayatullah Sistani.",
+        "difference": "Adds which acts of the prayer are pillars, the meaning of the words said, the prayers for special occasions and doubts in prayer; the Sunni notes add Witr, the voluntary prayers, the forgetfulness prostration and the funeral prayer. Both sides teach praying in a group, the traveller's prayer and making up missed prayers."
+      },
+      "why": "TL D year 1 and D year 2 (rukn and ghayr rukn, meaning of the dhikr, mubtilat, traveller's prayer, salat al-ayat), SIM Classes 7 and 8 (group prayer, qada' prayer, doubts) and SABA ch.9-11 teach the same. The difference line wrongly said missed prayers were a Sunni addition; both sides teach them. Summary widened (meaning of the words, group prayer, missed prayers); difference corrected."
+    }
+  ]
+}

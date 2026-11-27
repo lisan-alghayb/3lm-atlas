@@ -1,0 +1,994 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Worship and Rulings, the strands other than Purification, Prayer and Coming of age. Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; most ages are inferred from grades and are marked in the trace.",
+  "topics": [
+    {
+      "id": "bt_RG3E7iI3P2",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "name": "Says what fasting is and when it is kept",
+      "description": "The child can say in simple words what fasting is and when it is kept, as their lessons teach it.",
+      "evidence": [
+        "Names fasting as one of the acts of worship Muslims are asked to do",
+        "Says in a few words what a person does when fasting",
+        "Says when a fast is kept"
+      ],
+      "assessmentPrompt": "Ask {{name}}: What is fasting, and when do people fast? Listen for the answer their class book gives.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "pakistan-snc-islamiyat",
+        "canada-school-grade-1-8",
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_sXHvjVWOSb",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "name": "Gives the intention and basic rules of a fast",
+      "description": "The child can say what intention is made for a fast and give the basic rules the class teaches, including when to fast and what breaks a fast.",
+      "evidence": [
+        "Says the intention (niyyah) that is made for a fast",
+        "Says when a fast is kept",
+        "Says what breaks a fast, using short cases from the class book",
+        "Says what the class book teaches about fasting on a journey"
+      ],
+      "assessmentPrompt": "Read {{name}} two or three short cases from the class book (for example a person who eats, or a person on a journey) and ask what the book says about each. Check the answers against that book.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes at 8-9 (Tarbiyah and Ta'leem) teach the intention for fasting, when to fast, what breaks a fast and fasting on a journey. The Sunni notes at 8-9 name fasting and Ramadan, and list sehri, iftaar and feeding a fasting person by lesson title only.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_1g7sdsgNlZ",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "name": "Explains the rules and reward of fasting",
+      "description": "The child can explain the rules of fasting as their class book gives them and the reward it names, and can name the voluntary fasts it lists.",
+      "evidence": [
+        "Gives the rules of fasting set out in the class book",
+        "Says what reward the class book gives for fasting",
+        "Names fasts that are voluntary, as the class book lists them"
+      ],
+      "assessmentPrompt": "Ask {{name}} to explain the rules of fasting and its reward, then check each answer against the class book. Do not judge a rule from memory; use the book.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes at 10-12 teach the rules and reward of fasting and voluntary fasts (Safar, Ta'limi Board and An Nasihah all teach the rules). Making up a missed fast, the penalty and the fidyah appear in Ta'limi Board grade 6 only, so they are not asked here. The Shia notes at 10-12 teach required and recommended fasts with the intention and timings; missed fasts, fidyah and kaffarah come only at 13 and above.",
+      "counterpart": "bt_QFI9ghTyUg",
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland"
+      ],
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "id": "bt_QFI9ghTyUg",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "name": "States the rules for required and recommended fasts",
+      "description": "The child can state the rules of fasting the class teaches, including the intention and timings, and can tell required fasts from recommended ones.",
+      "evidence": [
+        "Gives the intention and timings for a fast",
+        "Names fasts that are required and fasts that are recommended, as the class book lists them",
+        "Says what benefits of fasting the class teaches"
+      ],
+      "assessmentPrompt": "Ask {{name}} which fasts are required and which are recommended, and what is needed to begin a fast. Check the answers against the class book.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes at 10-12 teach the rules of fasting with intention and timings, and required and recommended fasts. The Sunni notes at 10-12 teach the rules and reward of fasting and voluntary fasts.",
+      "counterpart": "bt_1g7sdsgNlZ",
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_HmRSMjJY5j",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "name": "Names Hajj rites from the lessons on Prophet Ibrahim",
+      "description": "The child can name the Hajj rites that come up in the lessons on Prophet Ibrahim and Eid al-Adha.",
+      "evidence": [
+        "Names Sa'i, Arafat and the sacrifice of an animal as rites that come up in those lessons",
+        "Names Eid al-Adha among the lessons on Prophet Ibrahim",
+        "Names the Ka'bah and facing the qiblah as things that come up in the lessons on Prophet Ibrahim and Prophet Isma'il"
+      ],
+      "assessmentPrompt": "Ask {{name}} which parts of Hajj came up in their lessons on Prophet Ibrahim. Check the answer against the class book.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes at 8-9 teach Hajj rites inside the lessons on Prophet Ibrahim. The Sunni notes at 8-9 list Hajj and Umrah only as lesson titles (Ta'limi Board grade 4) and do not tie them to a story.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt__RVBHpq8xJ",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "name": "Names zakah and sadaqah as kinds of giving",
+      "description": "The child can name zakah and sadaqah and say that each is a kind of giving, as their lessons first introduce them.",
+      "evidence": [
+        "Names zakah",
+        "Names sadaqah",
+        "Says that each is a kind of giving"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name two kinds of giving they have learned about.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes at 6-7 name zakah and sadaqah (sadaqah at this age is in Safar only; Ta'limi Board gives it at grade 4). The Shia notes at this age name khums instead; zakah comes at 11.",
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "weekend-learning-publishers"
+      ],
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "id": "bt_ts_7HklrXF",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Fasting, charity and pilgrimage",
+      "name": "Says what zakah, zakat al-fitrah and khums are",
+      "description": "The child can name what zakah is due on, say what zakat al-fitrah is, and name khums among the dues the class teaches at this age.",
+      "evidence": [
+        "Names the things the class book says zakah is due on",
+        "Says what zakat al-fitrah is",
+        "Names khums among the dues the class teaches with zakah"
+      ],
+      "assessmentPrompt": "Ask {{name}} to say what zakah and zakat al-fitrah are and to name khums among the dues. Check the answers against the class book. Do not ask for a calculation.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes at 10-12 name zakah, zakat al-fitrah and khums (Tarbiyah, age 11). The rules of zakah at 10-12 are in Ta'limi Board grade 6 and An Nasihah C7 but not in Safar, so no Sunni topic is drafted.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_cIaRjhvcEP",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Festivals and the calendar",
+      "name": "Names the Islamic months",
+      "description": "The child can say the names of the Islamic months and find a named month on a chart of them.",
+      "evidence": [
+        "Says the names of the Islamic months",
+        "Finds a named month on a chart of the months",
+        "Says the names without being prompted for each one"
+      ],
+      "assessmentPrompt": "Show {{name}} a chart of the Islamic months. Ask them to say the names, then to point to the month you name. If you do not know the names, check with someone who does or with the class chart.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_YUnCzSe12i",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Festivals and the calendar",
+      "name": "Names the five Eids and when each falls",
+      "description": "The child can name the five Eids the class teaches and say the month and day of those that have a date.",
+      "evidence": [
+        "Names the five Eids",
+        "Names Friday among them",
+        "Gives the month and day of the four Eids that have a date, as the class book gives them"
+      ],
+      "assessmentPrompt": "Ask {{name}} to name the five Eids and, for each one that has a date, to say when it falls. Check the dates against the class book.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes at 6-7 teach five Eids: Friday, Eid al-Adha, Eid al-Fitr, Ghadir and the Mubahilah (SIM Class 3). The Sunni notes at 6-7 teach two Eids.",
+      "counterpart": null,
+      "drawnFrom": [
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_NNUkpeWhyL",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Festivals and the calendar",
+      "name": "Explains how the Islamic calendar is counted",
+      "description": "The child can explain how the Islamic calendar is counted, where it begins and how the start of a month is known.",
+      "evidence": [
+        "Says how many days a month has",
+        "Says which month the year begins with and which it ends with",
+        "Says where the calendar begins counting from",
+        "Says how the class book says a new month is known"
+      ],
+      "assessmentPrompt": "Ask {{name}} how the Islamic calendar is counted and how people know when a new month has begun. Check the answers against the class book.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes teach how the calendar is counted and how a month is known at 9-12 (SIM Class 6; Tarbiyah at 12). The Sunni notes at 8-9 list an Islamic calendar lesson by title only (Safar grade 4), with nothing checkable, so no Sunni topic is drafted.",
+      "counterpart": null,
+      "drawnFrom": [
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_9wKsvsmAbU",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Festivals and the calendar",
+      "name": "Names Laylat al-Qadr as a special night",
+      "description": "The child can name Laylat al-Qadr, say that it is a special night, and say what the class teaches was revealed on it.",
+      "evidence": [
+        "Names Laylat al-Qadr",
+        "Says that it is a special night",
+        "Says what the class teaches was revealed on that night"
+      ],
+      "assessmentPrompt": "Ask {{name}}: What is Laylat al-Qadr, and what does your class say about it? Check the answer against the class book.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes teach Laylat al-Qadr from age 6 (Tarbiyah lesson at 6, Ta'leem outcome at 7-8, Haydari fact at 8) and again at 11 (acts on the night, not asked here). The Sunni notes name it only in the fasting lessons at 10-12 (Ta'limi Board grade 6); Safar has it as a supplication for homework. No Sunni topic is drafted.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "haydari-madrasah-quran-reading"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_LEMv4BsdEB",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "name": "Says the supplications for sleeping and waking",
+      "description": "The child can say from memory the supplication for going to sleep and the one for waking, as their lessons teach them.",
+      "evidence": [
+        "Says the supplication for going to sleep without help",
+        "Says the supplication for waking without help",
+        "Says it at the right moment when the occasion is named"
+      ],
+      "assessmentPrompt": "Name the occasion to {{name}} (going to sleep, then waking) and ask them to say the supplication their class teaches for it. You will need the class list, or someone who knows the words, to check them.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 7
+        },
+        "shia": {
+          "start": 7,
+          "end": 8
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland",
+        "haydari-madrasah-quran-reading"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_dhXS4nMiNo",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "name": "Says the supplication for knowledge",
+      "description": "The child can say from memory the supplication asking for more knowledge, as their lessons teach it.",
+      "evidence": [
+        "Says the supplication for knowledge without help",
+        "Says it at the right moment when the occasion is named",
+        "Says in a few words what it asks for, if the class taught its meaning"
+      ],
+      "assessmentPrompt": "Name the occasion to {{name}} (asking for more knowledge) and ask them to say the supplication their class teaches for it. You will need the class list, or someone who knows the words, to check them.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "pakistan-snc-islamiyat",
+        "haydari-madrasah-quran-reading"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_1rw0S4LNOD",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "name": "Says the supplication for parents",
+      "description": "The child can say from memory the supplication for their parents, as their lessons teach it.",
+      "evidence": [
+        "Says the supplication for parents without help",
+        "Says it at the right moment when the occasion is named",
+        "Says in a few words who it is for, if the class taught its meaning"
+      ],
+      "assessmentPrompt": "Name the occasion to {{name}} (for parents) and ask them to say the supplication their class teaches for it. You will need the class list, or someone who knows the words, to check them.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "pakistan-snc-islamiyat",
+        "haydari-madrasah-quran-reading"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_yj9T3JMMkt",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "name": "Says the supplication for breaking the fast",
+      "description": "The child can say from memory the supplication for breaking the fast, as their lessons teach it.",
+      "evidence": [
+        "Says the supplication for breaking the fast without help",
+        "Says it at the right moment when the occasion is named",
+        "Says in a few words what it asks for, if the class taught its meaning"
+      ],
+      "assessmentPrompt": "Name the occasion to {{name}} (breaking the fast) and ask them to say the supplication their class teaches for it. You will need the class list, or someone who knows the words, to check them.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland",
+        "haydari-madrasah-quran-reading"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_tY6StBdAiD",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "name": "Says the supplication on seeing the new moon",
+      "description": "The child can say from memory the supplication on seeing the new moon, as their lessons teach it.",
+      "evidence": [
+        "Says the supplication for the new moon without help",
+        "Says it at the right moment when the occasion is named",
+        "Says in a few words what it asks for, if the class taught its meaning"
+      ],
+      "assessmentPrompt": "Name the occasion to {{name}} (seeing the new moon) and ask them to say the supplication their class teaches for it. You will need the class list, or someone who knows the words, to check them.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 9
+        },
+        "shia": {
+          "start": 6,
+          "end": 7
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_Q6_it0yl6E",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "name": "Says a supplication for forgiveness from memory",
+      "description": "The child can say from memory a supplication asking for forgiveness, as their lessons teach it.",
+      "evidence": [
+        "Says the supplication for forgiveness without help",
+        "Says it at the right moment when the occasion is named",
+        "Says in a few words what it asks for, if the class taught its meaning"
+      ],
+      "assessmentPrompt": "Name the occasion to {{name}} (asking for forgiveness) and ask them to say the supplication their class teaches for it. You will need the class list, or someone who knows the words, to check them.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "talimi-board-kzn",
+        "haydari-madrasah-quran-reading"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_jA5i7Cg5-v",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "name": "Says the supplications for eating",
+      "description": "The child can say from memory the supplications said before and after eating, as their lessons teach them.",
+      "evidence": [
+        "Says the supplication before eating without help",
+        "Says the supplication after eating without help",
+        "Says it at the right moment when the occasion is named"
+      ],
+      "assessmentPrompt": "Name the occasion to {{name}} (before and after eating) and ask them to say the supplication their class teaches for it. You will need the class list, or someone who knows the words, to check them.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes list supplications for eating at 6-7 (Ta'limi Board, ICM, Pakistan); drinking comes at grade 3 in Ta'limi Board. The Shia notes list no supplication for eating or drinking.",
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland",
+        "pakistan-snc-islamiyat"
+      ],
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "id": "bt_LRgU2zRzGJ",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "name": "Says the supplications for the washroom and the home",
+      "description": "The child can say from memory the supplications for entering and leaving the washroom and the home, as their lessons teach them.",
+      "evidence": [
+        "Says the supplication for entering the washroom without help",
+        "Says the supplication for leaving the washroom without help",
+        "Says the supplications for entering and leaving the home"
+      ],
+      "assessmentPrompt": "Name the occasion to {{name}} (entering the washroom, then entering and leaving the home) and ask them to say the supplication their class teaches for it. You will need the class list, or someone who knows the words, to check them.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes list these supplications at 6-7 (Ta'limi Board grade 1 toilet; ICM grade 2 bathroom and home). The Shia notes list none for the washroom or the home.",
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland"
+      ],
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "id": "bt_lQlvRElEGy",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "name": "Says the supplications for wudu and the mosque",
+      "description": "The child can say from memory the supplications for wudu and for entering and leaving the mosque, as their lessons teach them.",
+      "evidence": [
+        "Says the supplication for wudu without help",
+        "Says the supplication for entering the mosque without help",
+        "Says the supplication for leaving the mosque without help"
+      ],
+      "assessmentPrompt": "Name the occasion to {{name}} (wudu, then entering the mosque) and ask them to say the supplication their class teaches for it. You will need the class list, or someone who knows the words, to check them.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes list supplications for wudu and the mosque at 8-9 (Ta'limi Board grade 3, ICM grade 3). The Shia notes list none for these occasions.",
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland"
+      ],
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "id": "bt_w9ScEkDdhP",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "name": "Says the supplications for a journey",
+      "description": "The child can say from memory the supplications for riding a vehicle, setting out on a journey and entering a town, as their lessons teach them.",
+      "evidence": [
+        "Says the supplication for riding a vehicle without help",
+        "Says the supplication for a journey without help",
+        "Says the supplication for entering a town, if the class taught it"
+      ],
+      "assessmentPrompt": "Name the occasion to {{name}} (setting out on a journey) and ask them to say the supplication their class teaches for it. You will need the class list, or someone who knows the words, to check them.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes list supplications for travel at 8-9 (Ta'limi Board grade 4, ICM grade 3); entering a town is in Ta'limi Board only. The Shia notes list none for travel.",
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland"
+      ],
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "id": "bt_cRl1DI0fmu",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "name": "Says the supplications for illness",
+      "description": "The child can say from memory the supplications for visiting the sick, for illness and for a fever, as their lessons teach them.",
+      "evidence": [
+        "Says the supplication for visiting a sick person without help",
+        "Says the supplication for a person who is ill without help",
+        "Says the supplication for a fever, if the class taught it"
+      ],
+      "assessmentPrompt": "Name the occasion to {{name}} (visiting a sick person) and ask them to say the supplication their class teaches for it. You will need the class list, or someone who knows the words, to check them.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes list supplications for illness at 10-12 (Ta'limi Board grade 5, ICM grade 6). The Shia notes name a lesson on visiting the sick at age 7 (Tarbiyah) but record no supplication for illness.",
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland"
+      ],
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "id": "bt_pbl7lvQon_",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "name": "Says the supplications for news and hardship",
+      "description": "The child can say from memory the supplications for hearing good news, for a loss and for a calamity, as their lessons teach them.",
+      "evidence": [
+        "Says the supplication for hearing good news without help",
+        "Says the supplication for a loss without help",
+        "Says the supplication for a calamity without help"
+      ],
+      "assessmentPrompt": "Name the occasion to {{name}} (hearing good news, then a loss) and ask them to say the supplication their class teaches for it. You will need the class list, or someone who knows the words, to check them.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes list these supplications at 8-9 (Ta'limi Board grades 3 and 4); ICM has similar ones a year or so later. In the notes this group rests on Ta'limi Board in the band. The Shia notes list one for a time of fear, at 10 (Haydari), and none for news or loss.",
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland"
+      ],
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "id": "bt_oU8oy3VLsd",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "name": "Says the supplications for clothes and the mirror",
+      "description": "The child can say from memory the supplications for putting on clothes and for looking in the mirror, as their lessons teach them.",
+      "evidence": [
+        "Says the supplication for putting on clothes without help",
+        "Says the supplication for looking in the mirror without help",
+        "Says the supplication before undressing without help"
+      ],
+      "assessmentPrompt": "Name the occasion to {{name}} (putting on clothes) and ask them to say the supplication their class teaches for it. You will need the class list, or someone who knows the words, to check them.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes list these supplications at 8-9 (Ta'limi Board grade 3, ICM grade 4). The Shia notes list none for them.",
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland"
+      ],
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "id": "bt_jE99c_FZKX",
+      "type": "PROCEDURAL",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "name": "Says the supplication for Imam al-Mahdi (as)",
+      "description": "The child can say from memory the supplication for the safety of Imam al-Mahdi (as), as their lessons teach it.",
+      "evidence": [
+        "Says the supplication for Imam al-Mahdi (as) without help",
+        "Says in a few words who it is for",
+        "Says it at the right moment when the occasion is named"
+      ],
+      "assessmentPrompt": "Name the occasion to {{name}} (praying for Imam al-Mahdi (as)) and ask them to say the supplication their class teaches for it. You will need the class list, or someone who knows the words, to check them.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes teach a supplication for Imam al-Mahdi (as) from the earliest classes. The Sunni notes have no such supplication.",
+      "counterpart": null,
+      "drawnFrom": [
+        "haydari-madrasah-quran-reading",
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_BqSKpyqiI9",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Lawful and unlawful",
+      "name": "Tells halal from haram food",
+      "description": "The child can say that some foods are halal and some are haram, give an example of each, and sort foods into the two groups using their class list.",
+      "evidence": [
+        "Uses the words halal and haram for foods",
+        "Gives an example of a food that may be eaten and one that may not, as the class taught",
+        "Sorts foods into the two groups using the class list"
+      ],
+      "assessmentPrompt": "Give {{name}} a few pictures of foods and ask them to sort them into halal and haram, saying why. Check against their class list.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 9
+        },
+        "shia": {
+          "start": 7,
+          "end": 9
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "safar-learn-about-islam",
+        "weekend-learning-publishers",
+        "iqra-weekend-catalogue",
+        "singapore-muis-alive",
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_s-5FVFtjZQ",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Lawful and unlawful",
+      "name": "States the class rules on slaughter, fish and gelatine",
+      "description": "The child can say what the class teaches about lawful slaughter of an animal, about fish and about gelatine.",
+      "evidence": [
+        "Says what the class teaches about lawful slaughter",
+        "Says what the class teaches about fish",
+        "Says what the class teaches about gelatine"
+      ],
+      "assessmentPrompt": "Ask {{name}} what their class book says about the slaughter of animals, about fish and about gelatine. Check the answers against the book.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes at 8-9 teach rulings on slaughter, fish and gelatine (Tarbiyah, age 9). The Sunni notes give no slaughter rule at these ages; they teach a supplication for slaughter at 12-13 and the sacrifice only by title.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_acien3AW-Y",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Lawful and unlawful",
+      "name": "States what makes food lawful",
+      "description": "The child can name the conditions the class book gives for food to be lawful and use them to judge a given case.",
+      "evidence": [
+        "Names the conditions the class book gives for food to be halal",
+        "Sorts foods using those conditions",
+        "Judges a short case from the class book and gives the reason from the book"
+      ],
+      "assessmentPrompt": "Read {{name}} a short case about a food from the class book and ask whether it is lawful and why. Check the answer against the book.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes at 10-12 teach the conditions that make food halal (Tarbiyah, age 11). The Sunni notes at 10-12 teach lists of lawful and unlawful animals, seafood and cross contamination.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_AmAICixqmU",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Classifying acts and following a scholar",
+      "name": "Explains what it means to follow a mujtahid",
+      "description": "The child can say what following a mujtahid (taqlid) means and who a mujtahid is, as the class teaches.",
+      "evidence": [
+        "Says what taqlid means and when it is done",
+        "Says who a mujtahid is",
+        "Says that following a mujtahid is for the branches of religion and not for the roots of belief"
+      ],
+      "assessmentPrompt": "Ask {{name}} what it means to follow a mujtahid, who a mujtahid is, and what we do not follow a mujtahid for. Check the answers against the class book.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes teach following a mujtahid at 8-9 (Tarbiyah, Ta'leem and SIM). The Sunni notes teach following a school only from 13 and above.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_34B99x87q-",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Classifying acts and following a scholar",
+      "name": "Sorts acts into the five kinds and knows the precautions",
+      "description": "The child can sort acts under the five kinds the class teaches and say what a precaution in a ruling means.",
+      "evidence": [
+        "Names the five kinds of act (wajib, mustahabb, mubah, makruh and haram)",
+        "Sorts everyday acts into the five kinds",
+        "Says what the two kinds of precaution (ihtiyat wajib and ihtiyat mustahabb) are"
+      ],
+      "assessmentPrompt": "Name a few acts to {{name}} and ask which of the five kinds each belongs to. Then ask what a precaution means in a ruling. Check against the class book.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes teach five kinds of act and the two precautions at 10-12 (Ta'leem and Tarbiyah); SIM names the five kinds at 8-9. The Sunni notes at 10-12 teach the words for required, recommended and disliked acts.",
+      "counterpart": "bt_7h1ikCv1Si",
+      "drawnFrom": [
+        "wf-taleem-guidelines-2026",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_7h1ikCv1Si",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Classifying acts and following a scholar",
+      "name": "Uses the words for required, recommended and disliked acts",
+      "description": "The child can name the kinds of act the class book distinguishes and sort the acts of worship they have learned into those kinds.",
+      "evidence": [
+        "Names the kinds of act the class book distinguishes (for example fard, sunnah and makruh)",
+        "Sorts the acts of a worship the class has learned into those kinds using the book",
+        "Says what the class book teaches about the difference between two of the kinds"
+      ],
+      "assessmentPrompt": "Ask {{name}} to sort the acts of wudu or prayer into the kinds in their class book. Check against the book.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Sunni notes teach the kinds of act as words used inside worship lessons, with the types of ruling as one lesson in Safar grade 5. The Shia notes teach five kinds of act with the precautions, and following a mujtahid from age 8.",
+      "counterpart": "bt_34B99x87q-",
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland"
+      ],
+      "draftSince": null,
+      "reviews": {},
+      "authority": "hanafi"
+    },
+    {
+      "id": "bt_b3VBIB_-VF",
+      "type": "CONCEPTUAL",
+      "subject": "Worship and Rulings",
+      "domain": "Classifying acts and following a scholar",
+      "name": "Describes how a mujtahid reaches rulings",
+      "description": "The child can describe, as the class teaches, how a mujtahid works out rulings and what the mujtahid does for those who follow.",
+      "evidence": [
+        "Says what ijtihad is, as the class teaches",
+        "Says how the maraji' make Islamic laws, as the class book puts it",
+        "Says what the class teaches about seeking advice from a marja'"
+      ],
+      "assessmentPrompt": "Ask {{name}} to explain how a mujtahid reaches a ruling and what a person who follows one can ask them. Check the answers against the class book.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "The Shia notes teach the work of a mujtahid at 10-11 (Tarbiyah). The Sunni notes teach nothing about this before 13.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

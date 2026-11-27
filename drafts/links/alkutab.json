@@ -1,0 +1,15 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: links from the printed prerequisites of the AlKutab Qur'an sheet. Not reviewed, not published. The sheet prints no ages; the links rest on its printed order of levels only.",
+  "dependencies": [
+    {
+      "id": "bl_Y3qGRrf2SF",
+      "topicId": "bt_tl32iaKztE",
+      "prerequisiteId": "bt_ut-I4S9799",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "One course asks a child to read from the Qur’an slowly before it teaches the noon and meem rules.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

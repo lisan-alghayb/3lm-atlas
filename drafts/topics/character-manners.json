@@ -1,0 +1,660 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Character (manners, dealing with others). Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; ages are inferred from grades unless a source prints them.",
+  "topics": [
+    {
+      "id": "bt_cVzdckIwQh",
+      "type": "PROCEDURAL",
+      "subject": "Character",
+      "domain": "Manners",
+      "name": "Offers a greeting and answers one as a habit",
+      "description": "The child greets people they meet with the salam, answers when they are greeted, and does so as a habit.",
+      "evidence": [
+        "Greets a person they meet with the salam",
+        "Answers when someone greets them",
+        "Offers the greeting to others, not only to people who greet them first",
+        "Says why this greeting is taught"
+      ],
+      "assessmentPrompt": "Pretend to arrive at {{name}}'s door, then pretend to leave. Do they greet you and answer your greeting? Ask them why Muslims greet one another this way.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "an-nasihah-syllabus-chart",
+        "fianz-islamic-studies-books-1-2",
+        "icm-weekend-school-maryland",
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_chER89zRdk",
+      "type": "PROCEDURAL",
+      "subject": "Character",
+      "domain": "Manners",
+      "name": "Looks after their own cleanliness",
+      "description": "The child keeps themselves clean and tidy as they have been taught, and can say why cleanliness matters.",
+      "evidence": [
+        "Keeps themselves clean and tidy day to day",
+        "Names the things they do to keep themselves clean",
+        "Says why cleanliness matters"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you what they do each day to keep clean, and why cleanliness matters.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart",
+        "safar-learn-about-islam",
+        "weekend-learning-publishers",
+        "icm-weekend-school-maryland",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017",
+        "kisa-steps-to-perfection"
+      ]
+    },
+    {
+      "id": "bt_9lX6N5YnCn",
+      "type": "PROCEDURAL",
+      "subject": "Character",
+      "domain": "Manners",
+      "name": "Speaks politely and kindly",
+      "description": "The child speaks politely to others, greets people with a smile, and can name the manners taught for speaking.",
+      "evidence": [
+        "Speaks politely to adults and to other children",
+        "Smiles when meeting people",
+        "Names the manners taught for speaking"
+      ],
+      "assessmentPrompt": "Listen to how {{name}} asks a family member for something and how they speak to a visitor. Are the words and tone polite? Ask what manners they were taught for speaking.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart"
+      ]
+    },
+    {
+      "id": "bt_WtzE7wfe9L",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Manners",
+      "name": "Lives in moderation",
+      "description": "The child says what moderation means and gives an example of choosing the middle way in everyday living.",
+      "evidence": [
+        "Says what moderation means",
+        "Gives an example of going too far and an example of the middle way",
+        "Gives an example from their own habits or spending of choosing the middle way"
+      ],
+      "assessmentPrompt": "Ask {{name}} to give an example of doing too much, one of doing too little, and what the middle way would be.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 12
+        },
+        "shia": {
+          "start": 11,
+          "end": 11
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland",
+        "weekend-learning-publishers",
+        "wf-tarbiyah"
+      ]
+    },
+    {
+      "id": "bt_NlUk6oO3ja",
+      "type": "PROCEDURAL",
+      "subject": "Character",
+      "domain": "Manners",
+      "name": "Keeps to time",
+      "description": "The child arrives on time for what was agreed and can say why keeping to time matters.",
+      "evidence": [
+        "Arrives on time for class and for what was agreed",
+        "Says what being on time means, with an example",
+        "Says why keeping to time matters"
+      ],
+      "assessmentPrompt": "Ask {{name}}, and a teacher or parent, about the past week: were they on time for class and for what was agreed? Ask {{name}} why it matters.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 9,
+          "end": 12
+        },
+        "shia": {
+          "start": 11,
+          "end": 12
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "weekend-learning-publishers",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_JTG1ueclZQ",
+      "type": "PROCEDURAL",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "name": "Respects their parents",
+      "description": "The child speaks to their parents with respect and kindness and can give ways of showing respect to them.",
+      "evidence": [
+        "Speaks to their parents with respect and kindness",
+        "Gives examples of ways they show respect to their parents at home",
+        "Says why respect for parents is taught"
+      ],
+      "assessmentPrompt": "Ask {{name}} to give two ways they show respect to their parents at home, and to say why this is taught.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland",
+        "safar-learn-about-islam",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_QnRnpiwiix",
+      "type": "PROCEDURAL",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "name": "Shows respect to elders and teachers",
+      "description": "The child speaks to elders and teachers with respect and does what a teacher asks in class.",
+      "evidence": [
+        "Speaks to elders and teachers with respect",
+        "Does what a teacher asks of them in class",
+        "Gives a way of showing respect to an elder"
+      ],
+      "assessmentPrompt": "Ask {{name}} to show how they would greet and speak to an elder or a teacher, and to name one other way of showing respect.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "fianz-islamic-studies-books-1-2",
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland",
+        "weekend-learning-publishers"
+      ]
+    },
+    {
+      "id": "bt_-zYAB7cQiB",
+      "type": "PROCEDURAL",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "name": "Keeps ties with relatives",
+      "description": "The child says what keeping ties with relatives means, gives ways of keeping in touch, and keeps in touch with a relative.",
+      "evidence": [
+        "Says what keeping ties with relatives means",
+        "Gives examples of ways to keep in touch with a relative",
+        "Visits, calls or writes to a relative"
+      ],
+      "assessmentPrompt": "Ask {{name}} which relatives they keep in touch with and how, and what keeping ties with relatives means.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 12
+        },
+        "shia": {
+          "start": 8,
+          "end": 10
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_dYqaQPXZj9",
+      "type": "PROCEDURAL",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "name": "Treats neighbours as taught",
+      "description": "The child says what a good neighbour does and does a kind act for a neighbour.",
+      "evidence": [
+        "Gives an example of what a good neighbour does",
+        "Does a kind act for a neighbour",
+        "Says why neighbours are treated well"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you what a good neighbour does, with an example of something they or their family did for a neighbour.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah"
+      ]
+    },
+    {
+      "id": "bt_5mmsUHBJvy",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "name": "Is a good friend",
+      "description": "The child says what makes a good friend and gives an example of being one.",
+      "evidence": [
+        "Names what makes a good friend",
+        "Gives an example of being a good friend to someone",
+        "Says why the friends they keep matter"
+      ],
+      "assessmentPrompt": "Ask {{name}} what makes a good friend, and to tell you about a time they were one.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "icm-weekend-school-maryland",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah"
+      ]
+    },
+    {
+      "id": "bt_jNDo9iM0qW",
+      "type": "PROCEDURAL",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "name": "Welcomes and looks after a guest",
+      "description": "The child welcomes a guest into the home and says how a host looks after a guest.",
+      "evidence": [
+        "Welcomes a guest who comes to the home",
+        "Says how a host looks after a guest, with an example",
+        "Says why a guest is honoured"
+      ],
+      "assessmentPrompt": "Ask {{name}} to show how they would welcome a visitor, and to say how a host looks after a guest.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 10
+        },
+        "shia": {
+          "start": 7,
+          "end": 9
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_lQf5VmnGkj",
+      "type": "PROCEDURAL",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "name": "Shares with other children and helps at home",
+      "description": "The child shares what they have with other children and helps people at home and school.",
+      "evidence": [
+        "Shares something of their own with another child",
+        "Helps someone at home or school who needs it",
+        "Says why sharing and helping are taught"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you about a time this week they shared with or helped someone, and what they did.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Shia notes at these ages give 'I care for others' (Tarbiyah, age 6) and 'Ithaar, others first' (age 7) as lesson titles only, and sharing at 4 to 5 (SIM Class 1); they do not show the same teaching as sharing and helping, so this rests on the Sunni notes alone.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "weekend-learning-publishers",
+        "an-nasihah-syllabus-chart",
+        "fianz-islamic-studies-books-1-2",
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_r7ia3ooq-V",
+      "type": "PROCEDURAL",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "name": "Helps people in need",
+      "description": "The child knows who may be in need and gives or does something to help.",
+      "evidence": [
+        "Names people who may be in need",
+        "Gives or does something to help a person in need",
+        "Says why helping those in need is taught"
+      ],
+      "assessmentPrompt": "Ask {{name}} who in their town might need help, and one thing they could give or do.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Shia notes at 8 to 9 give charity and generosity lessons (SIM Class 5), which are about giving and are not shown to be about helping people in need; Tarbiyah has nothing at this age. So this rests on the Sunni notes alone.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_D8HT3khqqP",
+      "type": "PROCEDURAL",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "name": "Visits and comforts the sick",
+      "description": "The child says what a visit to a sick person is for and how to behave on one, and takes part in visiting.",
+      "evidence": [
+        "Says what a visit to a sick person is for",
+        "Names the manners taught for visiting someone who is ill",
+        "Visits someone who is ill, or takes part in a family visit"
+      ],
+      "assessmentPrompt": "Ask {{name}} what a visit to someone who is ill is for, and how they would behave on one.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 11
+        },
+        "shia": {
+          "start": 7,
+          "end": 9
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_qa33EbenJg",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "name": "Forgives others",
+      "description": "The child says what forgiving means and gives an example of forgiving someone.",
+      "evidence": [
+        "Says in their own words what it means to forgive",
+        "Gives an example from their own life of forgiving someone",
+        "Lets a small wrong go instead of repaying it"
+      ],
+      "assessmentPrompt": "Ask {{name}} what forgiving means, and to tell you about a time they forgave someone.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "weekend-learning-publishers",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_qUEjnaTGTj",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "name": "Avoids bullying",
+      "description": "The child says what bullying is and why it is wrong, and does not bully others.",
+      "evidence": [
+        "Describes what bullying is, with an example",
+        "Says why bullying is wrong",
+        "Does not bully classmates (ask a parent or teacher)"
+      ],
+      "assessmentPrompt": "Ask {{name}} what bullying looks like, with an example, and why it is wrong.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 12
+        },
+        "shia": {
+          "start": 8,
+          "end": 11
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah"
+      ]
+    },
+    {
+      "id": "bt_5SH99AI8Ju",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "name": "Explains how Muslims are to treat one another",
+      "description": "The child says what it means that Muslims are brothers and sisters, and gives examples of how Muslims treat one another.",
+      "evidence": [
+        "Says what it means that Muslims are brothers and sisters to one another",
+        "Gives examples of how Muslims treat one another as brothers and sisters",
+        "Says why Muslims are taught to treat one another this way"
+      ],
+      "assessmentPrompt": "Ask {{name}} what it means that Muslims are brothers and sisters, and for two examples of how they treat one another.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": "Shia notes at age 8 give 'Our ummah' and 'A united ummah' (Tarbiyah 7C04, 7C05) as lesson titles about the wider Muslim community; they are not shown to teach how Muslims treat one another as brothers and sisters, so this rests on the Sunni notes alone.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "icm-weekend-school-maryland"
+      ]
+    },
+    {
+      "id": "bt_prH7Xlt_-o",
+      "type": "PROCEDURAL",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "name": "Keeps what they are trusted with",
+      "description": "The child says what it means to be trusted with something and looks after it and gives it back.",
+      "evidence": [
+        "Says what it means to be trusted with something",
+        "Looks after something that belongs to someone else and gives it back",
+        "Gives an example from school or home of being trusted"
+      ],
+      "assessmentPrompt": "Ask {{name}} what it means to be trusted with something, and to tell you about a time they were.",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "fianz-islamic-studies-books-1-2",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_M01IyA1yry",
+      "type": "CONCEPTUAL",
+      "subject": "Character",
+      "domain": "Dealing with others",
+      "name": "Avoids backbiting",
+      "description": "The child says what backbiting is, why it is avoided, and does not repeat what is said about a person behind their back.",
+      "evidence": [
+        "Says what backbiting is, with an example",
+        "Says why it is avoided",
+        "Does not repeat what is said about a person behind their back"
+      ],
+      "assessmentPrompt": "Ask {{name}} what backbiting is, with an example, and why it is avoided.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 12
+        },
+        "shia": {
+          "start": 8,
+          "end": 11
+        }
+      },
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland",
+        "pakistan-snc-islamiyat",
+        "sim-stanmore-teachers-notes-2017",
+        "kisa-steps-to-perfection"
+      ]
+    }
+  ]
+}

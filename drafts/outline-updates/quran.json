@@ -1,0 +1,67 @@
+{
+  "_note": "Historical curation updates already merged into data/; archived so future merges do not replay stale overwrites.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bo_2eCLWKg7Ka",
+      "set": {
+        "notTaught": false,
+        "summary": "By the end of ages 6 to 7, a child learns what the short surahs they are learning by heart mean.",
+        "drawnFrom": [
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "Reverses 'not taught' (Sunni, Understanding chosen verses, ages 6 to 7). The only support for 'not taught' was Safar, whose note says 'nothing found', which is not the same as not taught. ICM Grade 1 (ages 6 to 7 printed, p.8) lists 'meaning of the surahs being memorised'. Pakistan Grade 1 was dropped by the checker: its line is the meaning of one word and of God's favours, not of a surah. Safar is dropped from drawnFrom because it no longer supports the statement. A reviewer of the Sunni view should confirm."
+    },
+    {
+      "id": "bo_JnrLENJ_mp",
+      "set": {
+        "drawnFrom": [
+          "indonesia-pai-2022",
+          "pakistan-snc-islamiyat",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "Adds ICM. Grade 3 (8 to 10 printed band, p.10) gives 'meaning and brief explanation' of seven named surahs and Grade 4 (p.11) of seven more, which supports 'can say the main message of a chosen short surah'. Only drawnFrom changes, so the statement goes back to review."
+    },
+    {
+      "id": "bo_AO6dqCck6a",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "pakistan-snc-islamiyat",
+          "icm-weekend-school-maryland",
+          "malaysia-kssr-pendidikan-islam-y5-y6"
+        ]
+      },
+      "why": "Adds ICM (Grade 5, p.12: meaning of seven named surahs; Grade 6, p.13: verses of six named surahs read with meanings, age 11 within the printed 11 to 14 or 15) and Malaysia Year 5 (standard 1.5: read, practise and live by the meaning of Surah al-'Asr; about age 11, inferred). Both support 'learns the meanings of chosen surahs and how to act on them'. Safar's support is only 'virtues of the Qur'an' (TB6), which the statement also names. Only drawnFrom changes."
+    },
+    {
+      "id": "bo_OvohGRltSm",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "talimi-board-kzn",
+          "wf-tqc",
+          "haydari-madrasah-quran-reading",
+          "icm-weekend-school-maryland",
+          "alfurqan-part-time-school"
+        ]
+      },
+      "why": "Adds Haydari (Class Five, age 8: sukun; Class Six, age 9: tashdeed; both printed ages), ICM (Grade 2 teaches sukun, tanwin and shaddah at 6 to 7; Grade 3 begins reading Juz Amma, 8 to 10 printed band) and Al-Furqan (Level 3, Grade 3: reading from the Qur'an open-book after the primer). The statement reads 'recites from the Qur'an and reads the marks for silence and doubled letters'; ICM and Al-Furqan support the first part at this age, Haydari the second. wf-tqc still states no age. Only drawnFrom changes."
+    },
+    {
+      "id": "bo_55EVOISyk_",
+      "set": {
+        "drawnFrom": [
+          "talimi-board-kzn",
+          "canada-school-grade-1-8",
+          "wf-tqc",
+          "icm-weekend-school-maryland",
+          "pakistan-snc-islamiyat"
+        ]
+      },
+      "why": "Adds ICM (Grade 5, p.12: tajweed continued, reads independently and correctly; entry to Grade 6 needs reading the Qur'an 'correctly and fluently') and Pakistan (nazra Grade 5, paras 19 to 29, PDF p.7; grades inferred). Both support 'reads the Qur'an aloud from the printed copy (mushaf)'. Only drawnFrom changes."
+    }
+  ]
+}

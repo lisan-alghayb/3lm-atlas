@@ -1,0 +1,159 @@
+{
+  "_note": "Historical curation updates already merged into data/; archived so future merges do not replay stale overwrites.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bo_DXJTDLMdGv",
+      "set": {
+        "summary": "A child gets a first look at khums, a kind of giving, and learns about Laylat al-Qadr, a special night, following the rulings of Ayatullah Sistani."
+      },
+      "why": "The existing wording says 'a kind of giving in Shia rulings', which names a tradition in reader-facing text. The fix drops the three words; the authority field already says whose rulings. Same content: wf-tarbiyah-lessons 5B06 (age 7) and 5B03."
+    },
+    {
+      "id": "bo_QLbtmtYAgG",
+      "set": {
+        "summary": "A child learns about zakah, zakat al-fitrah and khums, and the rules of fasting, following the rulings of Ayatullah Sistani.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "wf-taleem-guidelines-2026"
+        ],
+        "difference": "Adds zakat al-fitrah and khums; the Sunni notes add the reward of fasting, Hajj in more detail and Umrah."
+      },
+      "why": "The notes place missed fasts, Ramadan and Hajj lessons at 13 (Tarbiyah 6E08 to 6E12; Ta'leem E year 2, 13-14), so they are not taught at 10-12. Zakah and zakat al-fitrah are at 11 (5D09, 5D10, 7D12) and the rules of fasting at 10-11 (6D10; Ta'leem D year 1). Adds wf-taleem-guidelines-2026 as a source."
+    },
+    {
+      "id": "bo_IZ_5TFmJaA",
+      "set": {
+        "summary": "A child learns a lesson on asking Allah for help and a lesson on praying for Imam al-Mahdi (as), and learns the du'a that comes with each lesson."
+      },
+      "why": "The Salawat lesson (6A01) is band A, ages 4 to 5, not 6 to 7. At 6-7 the notes show 1B05 'Du'a, I ask Allah for help' (age 7) and 5B05 'Praying for him' (age 7). The du'a in each lesson is from the band B storybooks."
+    },
+    {
+      "id": "bo_0nWtbkv8fx",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "indonesia-pai-2022",
+          "talimi-board-kzn",
+          "an-nasihah-syllabus-chart"
+        ]
+      },
+      "why": "Adds two newly read syllabuses: talimi-board-kzn-textbooks Fiqh G4 (saum, sehri, iftaar, zakaat) and an-nasihah-syllabus-chart C4 (sawm, guide age 9-10). Wording unchanged."
+    },
+    {
+      "id": "bo_cNMovEtrcm",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "iqra-weekend-catalogue",
+          "singapore-muis-alive",
+          "talimi-board-kzn",
+          "an-nasihah-syllabus-chart",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "Adds talimi-board-kzn-textbooks Fiqh G6 (saum, zakaat, nisaab, hajj, umrah) and an-nasihah-syllabus-chart C5 (hajj and 'umrah, ziyarah) and C7 (zakah). Wording unchanged. Note: Safar teaches Hajj and Umrah in detail only in TB8, above the band."
+    },
+    {
+      "id": "bo_gmGKErOVjL",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "wf-taleem-guidelines-2026"
+        ]
+      },
+      "why": "Adds wf-taleem-outcomes C year 1 and 2 (niyyah for fasting, when to fast, what breaks it; 6C07 and 6C08). Wording unchanged."
+    },
+    {
+      "id": "bo_l_Cm5LZfIb",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "iqra-weekend-catalogue",
+          "singapore-muis-alive",
+          "talimi-board-kzn",
+          "an-nasihah-syllabus-chart"
+        ]
+      },
+      "why": "Adds Ta'limi Board grade 1 (the pillars, including zakaat) and An Nasihah C1 (the five pillars) as sources. Wording unchanged: the proposal to add fasting here is dropped because the base 6-7 statement keeps fasting (see check notes)."
+    },
+    {
+      "id": "bo_HFbekgP0NF",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "talimi-board-kzn",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "Adds talimi-board-kzn-textbooks Duas G3 and G4 (wudu, mosque, vehicle, journey, calamity). Wording unchanged. Sickness in this statement rests on Safar's Dua Book titles; Ta'limi Board has it at G5 (10-12)."
+    },
+    {
+      "id": "bo_qLBW2B0cr7",
+      "set": {
+        "drawnFrom": [
+          "talimi-board-kzn",
+          "safar-learn-about-islam",
+          "pakistan-snc-islamiyat",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "Adds pakistan-snc-islamiyat G1 to G3 (du'as by heart with translation, incl. for knowledge, parents, eating). Wording unchanged."
+    },
+    {
+      "id": "bo_8BXI5JGrBv",
+      "set": {
+        "summary": "A child learns about Laylat al-Qadr, a special night, and about the five Eids, which include Friday, Ghadir and the Mubahilah.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "wf-taleem-guidelines-2026",
+          "sim-stanmore-teachers-notes-2017"
+        ],
+        "difference": "The Shia notes add Laylat al-Qadr and the five Eids at this age; the Sunni notes add the two Eids."
+      },
+      "why": "Widens to the five Eids taught at 6-7 (sim-stanmore-2017-teachers-notes Class 3 lesson 15, ages 6-7 stated); Ta'leem B year 2 (Qur'an revealed on Laylat al-Qadr). GAPS section 3.2 asks for Ghadir in Festivals."
+    },
+    {
+      "id": "bo_FpohRJ794l",
+      "set": {
+        "difference": "The Sunni notes add the two Eids at this age; the Shia notes add Laylat al-Qadr and the five Eids."
+      },
+      "why": "Keeps the difference line accurate once the Shia 6-7 statement names the five Eids."
+    },
+    {
+      "id": "bo_3yR6MfD_d_",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "talimi-board-kzn"
+        ]
+      },
+      "why": "Adds talimi-board-kzn-textbooks Fiqh G3 p.68 (Islamic Months). Wording unchanged. The Safar entry is a lesson label (TB4 weeks 22-23) with nothing checkable, so no topic is drafted for it."
+    },
+    {
+      "id": "bo_EjGgV19Xjz",
+      "set": {
+        "drawnFrom": [
+          "talimi-board-kzn",
+          "canada-school-grade-1-8",
+          "an-nasihah-syllabus-chart",
+          "pakistan-snc-islamiyat",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "Adds an-nasihah-syllabus-chart C5 ('id salah) and pakistan-snc-islamiyat G5 (Eid prayers, social benefits of Eid, charity of fitr). Wording unchanged. Safar teaches no Eid before TB7, so no Sunni Eid-prayer topic is drafted."
+    },
+    {
+      "id": "bo_4JLyP9Y4RN",
+      "set": {
+        "summary": "A child learns about the month of Sha'ban, including the birth of the Mahdi, the twelfth Imam (as), about Laylat al-Qadr, about how the Islamic calendar is counted, and about Ghadir and the Mubahilah. Moon-sighting appears as a note on rulings.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "Widens with sim-stanmore-2017-teachers-notes Class 6 fiqh lesson 6 (the Islamic calendar, ages 9-10) and Class 8 Seerah (Ghadir Khumm, Mubahilah; ages 11-12)."
+    }
+  ]
+}

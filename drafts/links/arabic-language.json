@@ -1,0 +1,35 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-22: Arabic as a spoken and read language (unit arabic-language). Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; ages only from sources that print a year or grade.",
+  "dependencies": [
+    {
+      "id": "bl_1uKS6tZDoT",
+      "topicId": "bt_k0wqf_KqMf",
+      "prerequisiteId": "bt_KzZ6QJ0DhU",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child reads words in a row before reading a short text and answering questions about it.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_x2RDR3BQ42",
+      "topicId": "bt_xHxQ7PSEc9",
+      "prerequisiteId": "bt_nyRopkaqaU",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A paragraph is made of sentences, so a child cannot write one before writing a sentence.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_ZgunwSXQoG",
+      "topicId": "bt_DSzuJbAiTF",
+      "prerequisiteId": "bt_xHxQ7PSEc9",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "Several linked paragraphs are made of paragraphs, so a child cannot write them before writing one.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

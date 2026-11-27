@@ -1,0 +1,382 @@
+{
+  "_note": "Proposed changes to statements that already exist in data/outline.json. Checked item by item against the notes. merge:drafts applies each change to the existing statement; an update that makes its statement fail a rule is rolled back, and a statement that carries a review is reported as needing review again (docs/curation/method.md).",
+  "subject": "History and Hadith",
+  "updates": [
+    {
+      "id": "bo_5waWgL-I_d",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "iqra-weekend-catalogue",
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017",
+          "talimi-board-kzn",
+          "icm-weekend-school-maryland",
+          "issv-weekend-school-2015",
+          "weekend-learning-publishers"
+        ]
+      },
+      "why": "Sources only. More syllabuses teach these stories at 6 to 7: SIM Class 1 to 3 (Adam, Nuh, Ibrahim; Yunus; Musa, Isa), Talimi History G1 (Adam, Nuh) and G2 (Ibrahim), ICM KG to Gr 2 (Adam, Ibrahim, Nuh, Yunus), ISSV KG to Gr 1, WLP L1 (Adam, Nuh, Ibrahim, Musa, Isa) and L2 (Yunus). Caution for reviewers: on the Shia side Tarbiyah puts Nuh, Yunus and Isa in band A (age 4 to 5; wf-tarbiyah-lessons.md, Stories of the prophets, band A) and SIM puts Nuh in Class 1 (4 to 5) and Yunus in Class 2 (5 to 6); at 6 to 7 the Shia notes show Adam, Ibrahim, Musa, Salih (Tarbiyah 1B03, 2B01, 2B02, 2B06) and Musa and Isa (SIM Class 3, lessons 12 and 13). Wording left as it is."
+    },
+    {
+      "id": "bo_KkmyJwQuWM",
+      "set": {
+        "summary": "A child also learns, as taught, about Hawwa, about Iblis, about Maryam, and about the five ulu al-'azm prophets.",
+        "difference": "Adds Hawwa, Iblis, Maryam and the five ulu al-'azm prophets to the base list.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017",
+          "wf-taleem-guidelines-2026"
+        ]
+      },
+      "why": "Correction. 'Prophet Ibrahim and the Ka'bah' is not at 6 to 7 in the notes: the Ka'bah lessons are 2C08 and 2C09 at age 9, and Ibrahim with the Ka'bah is band A (2A04, age 4 to 5) (wf-tarbiyah-lessons.md, Stories of the prophets). Hawwa and Iblis stay (1B03, 1B04, age 6). Maryam at 6 to 7 rests on SIM Class 3 (Maryam within the Isa lesson, sim-stanmore notes, Stories of the prophets); her own Tarbiyah lessons start at 2E07, age 13. Added: the five ulu al-'azm prophets (Tarbiyah 2B05, age 7; Ta'leem B year 2 names them, wf-taleem-outcomes.md History; SIM Class 2 lesson 10)."
+    },
+    {
+      "id": "bo_mBaQIxm8LK",
+      "set": {
+        "summary": "A child can retell, as taught, the story of Prophet Ibrahim and the stories of Prophet Hud, Prophet Salih and Prophet Shu'ayb. They also meet the first two sons of Prophet Adam, the sleepers in the cave and Dhul Qarnayn. Some syllabuses add Prophet Isma'il, Prophet Ishaq, Prophet Musa, Prophet Isa, Prophet Dawud and Prophet Lut.",
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "iqra-weekend-catalogue",
+          "an-nasihah-syllabus-chart",
+          "pakistan-snc-islamiyat",
+          "talimi-board-kzn",
+          "weekend-learning-publishers"
+        ]
+      },
+      "why": "Widened and sources added. Talimi History G3 (about 8 to 9) has Musa, Isa and Lut; Pakistan G3 has Ibrahim, Isma'il, Ishaq and G4 Dawud and Musa (about 8 to 9, inferred from grade); An Nasihah C3 (8 to 9, stated) has Ibrahim, Isma'il, Ishaq; WLP L3 (inferred) has Isma'il and Ishaq, Dawud, Isa and L4 has Hud, Salih, Musa, Sulaiman. Notes: talimi-board-kzn-textbooks.md History; pakistan-snc-islamiyat.md History; an-nasihah chart Tarikh row; weekend-learning-publishers.md Levels 3 and 4. The age of Musa and Isa differs: 6 to 7 (Safar TB1), 8 to 9 (Talimi G3, WLP), 10 to 12 (An Nasihah C5)."
+    },
+    {
+      "id": "bo_1m9eLXhiEf",
+      "set": {
+        "summary": "A child can retell, as taught, the story of Prophet Ibrahim and his dream, the Eid of sacrifice (Eid al-Adha), and how Prophet Ibrahim and Prophet Isma'il built the Ka'bah. One syllabus also teaches Prophet Dawud and Prophet Sulayman at this age.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "Widened and source added: SIM Class 5 (8 to 9, stated) has Ibrahim (with hospitality), Dawud (with bullying) and Sulayman (with kindness to animals); Class 4 (7 to 8) has Habil and Qabil, Nuh, Ibrahim; Class 6 (9 to 10) has Hud, Salih, Yunus (sim-stanmore notes, History, Stories of the prophets). Tarbiyah lines unchanged (2C06 to 2C08, age 9)."
+    },
+    {
+      "id": "bo_pN-ymmCwCh",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "canada-school-grade-1-8",
+          "iqra-weekend-catalogue",
+          "an-nasihah-syllabus-chart",
+          "weekend-learning-publishers",
+          "pakistan-snc-islamiyat",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "Sources only. Musa and Isa at 10 to 12: An Nasihah C5 (10 to 11, stated), Pakistan G4 and G5, WLP L6 (Musa; Isa and Maryam) and L5 (stated 9 to 12), SIM Class 7 (10 to 11: Isa). Zakariyya and Yahya: Tarbiyah 2E06 (age 12), WLP L5, An Nasihah C7 (12 to 13, only the top of the range). Notes: an-nasihah chart Tarikh row; weekend-learning-publishers.md Levels 5 and 6; sim-stanmore notes Class 7."
+    },
+    {
+      "id": "bo_FVCaD2ARI-",
+      "set": {
+        "summary": "A child also learns, as taught, the stories of Prophet Ayyub, Prophet Dawud (with Jalut), Prophet Sulayman, Prophet Ishaq, Prophet Ya'qub and Prophet Yusuf. One syllabus adds Luqman and Maryam.",
+        "difference": "Adds further prophets, such as Prophet Ayyub, Prophet Dawud and Prophet Sulayman, to the base list, and in one syllabus Luqman and Maryam.",
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "iqra-weekend-catalogue",
+          "kenya-kicd-ire",
+          "an-nasihah-syllabus-chart",
+          "weekend-learning-publishers",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "Widened and sources added. WLP L5 (stated 9 to 12) has Yusuf (three lessons), Ayyub, Luqman, Zakariyya and Yahya, Maryam; L6 has Talut, Jalut and Dawud, Dawud and Sulaiman, Sulaiman and the Queen, Musa and Khidr. An Nasihah C4 (9 to 10) Ya'qub, Yusuf; C6 (11 to 12) Dawud, Sulayman, Yunus; C8 (13 to 14) Ayyub. ICM Gr 5 lists Yusuf, Musa, Dawud, Sulayman, Isa. Ages differ for Yusuf: 6 to 7 (Talimi G2), 9 to 10 (An Nasihah C4), 10 to 12 (WLP L5)."
+    },
+    {
+      "id": "bo_wl2ec3wL91",
+      "set": {
+        "summary": "A child also studies prophets as leaders and role models, and learns, as taught, about Prophet Musa and Banu Isra'il and about Prophet Musa and Khidr. One syllabus adds Prophet Ayyub, Prophet Ishaq, Prophet Ya'qub, Prophet Yusuf and the companions of the cave.",
+        "difference": "Adds prophets as leaders and role models, Prophet Musa with Banu Isra'il, and Prophet Musa with Khidr to the base list, and in one syllabus Prophet Ayyub, Prophet Ishaq, Prophet Ya'qub, Prophet Yusuf and the companions of the cave.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "Correction and widening. Maryam is removed: her Tarbiyah lessons start at 2E07, age 13 (wf-tarbiyah-lessons.md, Stories of the prophets, age 12 note). Prophets as leadership role models is 2D05 (age 10); Banu Isra'il 2E04 and Musa and Khidr 2E05 (age 12). SIM Class 7 (10 to 11) has Ayyub (and Isa); Class 8 (11 to 12) has Isma'il, Ishaq and Ya'qub, Yusuf, and the companions of the cave (sim-stanmore notes, Stories of the prophets)."
+    },
+    {
+      "id": "bo_FEviar78N6",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "iqra-weekend-catalogue",
+          "wf-tarbiyah",
+          "talimi-board-kzn",
+          "pakistan-snc-islamiyat",
+          "icm-weekend-school-maryland",
+          "kenya-kicd-ire",
+          "sim-stanmore-teachers-notes-2017",
+          "wf-taleem-guidelines-2026"
+        ]
+      },
+      "why": "Sources only. Birth and early life at 6 to 7: Talimi History G1 (Nabi Muhammad, lessons 13 to 17), Pakistan G1 (birth and family), ICM Gr 1 (birth, family) and Gr 2 (Year of the Elephant), Kenya G1 (birth and year of the elephant), SIM Class 2 (5 to 6: birth and childhood), Ta'leem B year 1 (birth date and place, parents' names)."
+    },
+    {
+      "id": "bo_zxyzW-p3VW",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "iqra-weekend-catalogue",
+          "issv-weekend-school-2015"
+        ]
+      },
+      "why": "Source only. ISSV Gr 2 finishes a book on life in Makkah and life in Madinah (issv notes, Seerah; age inferred from grade). The grandfather-to-Madinah run itself is Safar TB2 (weeks 21 to 30). Other syllabuses split the same life across later grades (ISSV Makkah Gr 3, Madinah Gr 4)."
+    },
+    {
+      "id": "bo_oPiew-Y7hZ",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017",
+          "wf-taleem-guidelines-2026"
+        ]
+      },
+      "why": "Sources only. Abu Talib 3B03 (age 6), Khadijah 3B05 and Mab'ath 3B06 (age 7), Al-Miqdad 3B08 and Salman 6B08 (age 7); Ta'leem B year 1 and 2 (Abu Talib as uncle; Khadijah as wife); SIM Class 3 lesson 14 (Sayyida Khadija and Sayyida Fatima; first revelation)."
+    },
+    {
+      "id": "bo_7INrF8aTso",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "wf-tarbiyah",
+          "talimi-board-kzn",
+          "pakistan-snc-islamiyat",
+          "an-nasihah-syllabus-chart",
+          "weekend-learning-publishers",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "Sources only. Hardships at 8 to 9: Talimi History G4 (first Muslims, Hamzah's Islam, hardship, Bilal's hardships, the family of Yaasir), Pakistan G4 (the companions' trials), An Nasihah C2 (persecutions) and C3, WLP L4 (Makkan period, early years of the Muslims), SIM Class 5 (the early Muslims). Tarbiyah: early Muslims' struggle, age 9."
+    },
+    {
+      "id": "bo_dQGLgRNYPW",
+      "set": {
+        "summary": "A child also learns, as taught, about the public invitation, Abyssinia, the boycott, the Year of Sadness, the journey to Ta'if, the Night Journey, Badr, Uhud, the Trench and Hudaybiyyah.",
+        "difference": "Adds the public invitation, Abyssinia, the boycott, the Year of Sadness, the journey to Ta'if, the Night Journey, and Badr, Uhud, the Trench and Hudaybiyyah, taught at this age; the syllabuses differ on the age of the battles and the treaty.",
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "an-nasihah-syllabus-chart",
+          "pakistan-snc-islamiyat",
+          "talimi-board-kzn"
+        ]
+      },
+      "why": "Widened and sources added. An Nasihah C3 (8 to 9, stated): migration to Abyssinia, the boycott, the Year of Sadness, the journey to Ta'if, inviting the Arab tribes, al-Isra' and al-Mi'raj. Pakistan G4 (about 8 to 9): the open call, Abyssinia, the boycott. Talimi G4 (about 8 to 9): invitation through meals. WLP L3 and L4. Badr, Uhud and the Trench are 9 to 10 in An Nasihah C4, 10 or later in Pakistan G5 and Talimi G5 and G6, and Hudaybiyyah is 10 to 11 in An Nasihah C5 (GAPS section 7: ages disagree). CHECK: weekend-learning-publishers removed from drawnFrom (L3 and L4 name none of these events; L5 starts at 9)."
+    },
+    {
+      "id": "bo_RkM-Z7aey6",
+      "set": {
+        "summary": "A child also learns, as taught, about the mercy, the ancestry and the persistence of Prophet Muhammad ﷺ, and the event of Da'wat Dhu al-'Ashira. One syllabus adds Arabia before Islam, the Ka'bah, the first revelation and the emigration to Abyssinia.",
+        "difference": "Adds the mercy, ancestry and persistence of Prophet Muhammad ﷺ, the event of Da'wat Dhu al-'Ashira, and in one syllabus Arabia before Islam, the Ka'bah and the emigration to Abyssinia.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017",
+          "wf-taleem-guidelines-2026"
+        ]
+      },
+      "why": "Widened and sources added. Tarbiyah C (age 8): 3C01 mercy, 3C02 the tree of purity, 3C06 never gave up; 3C05 Da'wat Dhu al-'Ashira (second edition). Ta'leem C year 1: names of parents and grandparents. SIM Class 4 (7 to 8): Arabia before Islam, ancestors; Class 5 (8 to 9): the Ka'bah, Khadija, Da'wat Dhul-Ashira, inviting the Makkans, Hijrah to Abyssinia, the early Muslims, the first revelation. Editions differ (wf-tarbiyah-lessons.md, Seerah, age 8)."
+    },
+    {
+      "id": "bo__5YCC8ih4R",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "canada-school-grade-1-8",
+          "iqra-weekend-catalogue",
+          "singapore-muis-alive",
+          "sim-stanmore-teachers-notes-2017",
+          "an-nasihah-syllabus-chart",
+          "pakistan-snc-islamiyat",
+          "weekend-learning-publishers",
+          "ghamidi-sunday-school-level2",
+          "malaysia-kssr-pendidikan-islam-y5-y6",
+          "talimi-board-kzn"
+        ]
+      },
+      "why": "Sources only. Hijrah at 10 to 12: Tarbiyah 3D06 (age 10), SIM Class 6 (9 to 10), Ghamidi 24 and 25 (10 to 11, stated), Pakistan G5, Malaysia Y5 (about 11), Talimi G5, An Nasihah C4 (9 to 10). Uhud: Tarbiyah 3E06 (age 12), SIM Class 7 (10 to 11). Hudaybiyyah: SIM Class 7 (10 to 11), An Nasihah C5 (10 to 11), Talimi G6; Tarbiyah has it at 3E09, age 13, so the Shia side shows Hudaybiyyah only through SIM. Reviewers may wish to keep Hudaybiyyah in base only if SIM counts for the Shia view. Hijrah is taught earlier in some syllabuses (Safar TB2 about 6 to 7; Indonesia 8 to 10)."
+    },
+    {
+      "id": "bo_Qs4ptjGBmc",
+      "set": {
+        "summary": "A child also learns, as taught, about the letter to Heraclius, the conquest of Makkah, Hunayn, Ta'if, Tabuk, the Farewell Pilgrimage and the last days of Prophet Muhammad ﷺ. They also learn about his appearance and character (shama'il), and in some syllabuses about Arabia before Islam and his family tree.",
+        "difference": "Adds the letter to Heraclius, the conquest of Makkah, Hunayn, Ta'if, Tabuk, the Farewell Pilgrimage, his last days, his appearance and character, and in some syllabuses Arabia before Islam and his family tree.",
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "iqra-weekend-catalogue",
+          "an-nasihah-syllabus-chart",
+          "talimi-board-kzn",
+          "icm-weekend-school-maryland",
+          "ghamidi-sunday-school-level2",
+          "weekend-learning-publishers"
+        ]
+      },
+      "why": "Widened (GAPS section 3.2: shama'il, pre-Islamic Arabia and the family tree). An Nasihah C5 (10 to 11): conquest of Makkah, Hunain, Tabuk, the Farewell Pilgrimage, the Messenger leaving the world; C6 (11 to 12): Shama'il. Talimi G6: Tabuk, the Farewell Hajj, final illness, passing, 'the beautiful features' (lesson 26). ICM Gr 7 (11 to 13): shama'il. Ghamidi topics 4 and 5 (10 to 11): Arabia at the time of the birth, family and lineage. WLP L4 lesson 5 (inferred 8 to 9). The ages for Arabia before Islam differ (Ghamidi 10 to 11; WLP inferred 8 to 9; Indonesia phase B about 8 to 10)."
+    },
+    {
+      "id": "bo_D_YbohCQjJ",
+      "set": {
+        "summary": "A child also learns, as taught, about intercession, the year of grief, the Night Journey, the Ansar and Muhajirin, Imam Ali (as) as the brother of Prophet Muhammad ﷺ, and Madinah as the first Muslim state. One syllabus also names Badr, Uhud, the Trench, Hudaybiyyah, the conquest of Makkah, Mubahilah and the event of Ghadir Khumm.",
+        "difference": "Adds intercession, the year of grief, the Night Journey, the Ansar and Muhajirin, Imam Ali (as) as his brother, and Madinah as the first Muslim state to the base list, and in one syllabus Badr, the Trench, the conquest of Makkah, Mubahilah and the event of Ghadir Khumm.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "Correction and widening. The Trench is 3E07 in Tarbiyah, age 13, so it does not rest on Tarbiyah at 10 to 12; SIM Class 7 (10 to 11) has it (Ahzab), with the change of qiblah, Badr, Uhud, Hudaybiyyah and letters to rulers. SIM Class 8 (11 to 12): the conquest of Makkah, Hunayn, Tabuk, Mubahilah, the Farewell Hajj, the event of Ghadir Khumm. Tarbiyah age 12: 3E03 Medina, the first Muslim state, 3E04 challenges, 3E06 Uhud. Ghadir in Tarbiyah is band F (3F06, age 14 and over). Notes: wf-tarbiyah-lessons.md Seerah ages 10 to 13; sim-stanmore notes Seerah Classes 7 and 8."
+    },
+    {
+      "id": "bo_4LHlv0mUrl",
+      "set": {
+        "summary": "By the end of ages 6 to 7, a child learns about the Imams one by one, each tied to one virtue as taught, and learns about Sayeda Fatima al-Zahra (as).",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017",
+          "kisa-steps-to-perfection",
+          "wf-taleem-guidelines-2026"
+        ]
+      },
+      "why": "Correction and sources added. The people of the cloak are band A in Tarbiyah (4A05, age 5) and SIM Class 1 (4 to 5); at 6 to 7 only Kisa Kindergarten and Ta'leem A year 2 (5 to 6) touch them, so they are moved to the 8 to 9 statement (SIM Class 5, lesson 5.3 Ahl al-Kisa). Imams at 6 to 7: Tarbiyah 4B01 to 4B08 (virtue pairs), Ta'leem B year 2 (all twelve names), SIM Class 2 (Imams 7 to 9, 12) and Class 3 (10 to 12), Kisa Gr 1 and 2 (first and last seven Ma'sumin). Sayeda Fatima: SIM Class 3 lesson 14."
+    },
+    {
+      "id": "bo_MelyKfr7s6",
+      "set": {
+        "summary": "By the end of ages 8 to 9, a child learns about the Companions, and in some syllabuses the four rightly guided caliphs one by one, as taught.",
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "pakistan-snc-islamiyat",
+          "icm-weekend-school-maryland",
+          "weekend-learning-publishers"
+        ]
+      },
+      "why": "Widened (GAPS section 3.2: 'Companions and the rightly guided caliphs'). Pakistan G3 Abu Bakr, G4 Umar and Uthman, G5 Imam Ali (as) (about 8 to 10, inferred from grade; pakistan notes, History, Later history). ICM Gr 4 (8 to 10, stated): the four caliphs. WLP L4 (inferred 8 to 9): one lesson on each caliph. Safar TB4 Companions (about 8 to 9, inferred)."
+    },
+    {
+      "id": "bo_yrrZ9_h-Vh",
+      "set": {
+        "summary": "By the end of ages 8 to 9, a child can explain what Imamah means as taught, name the fifth to the eleventh Imams, and say who the twelfth Imam is, in occultation, as taught. One syllabus also teaches Sayeda Fatima al-Zahra (as), the people of the cloak, and Karbala.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017",
+          "wf-taleem-guidelines-2026"
+        ]
+      },
+      "why": "Widened and sources added. SIM Class 5 (8 to 9, stated): Sayyida Fatima al-Zahra, Imam Ali, Imam al-Hasan, Imam al-Husayn (lessons 9 to 12) with the Husayn lesson covering Karbala and Ashura, and 5.3 Ahl al-Kisa. Tarbiyah gives Karbala at 10 and 12, not 8 to 9 (GAPS section 7: Karbala ages disagree). Ta'leem B year 2 names all twelve Imams; C year 2 (9 to 10) places of burial. Notes: sim-stanmore notes Later history Class 5 and Beliefs 5.3; wf-taleem-outcomes.md Later history."
+    },
+    {
+      "id": "bo_LPsrnf_rhw",
+      "set": {
+        "drawnFrom": [
+          "indonesia-pai-2022",
+          "singapore-muis-alive",
+          "canada-school-grade-1-8",
+          "iqra-weekend-catalogue",
+          "talimi-board-kzn",
+          "an-nasihah-syllabus-chart",
+          "issv-weekend-school-2015"
+        ]
+      },
+      "why": "Sources only. Talimi History G7 (about 12; 33 lessons, about eight on each of the four caliphs); An Nasihah C6 (11 to 12) Abu Bakr and the Umayyads, C7 (12 to 13) Umar and the Abbasids, C8 Uthman and Ali (13 to 14, above range); ICM Gr 4 and Gr 8 (eleven Companions, 11 to 14); ISSV Gr 5 (rightly guided caliphs, Those Promised Paradise); NEICC (ages not stated). The Abbasids and later are mostly above 12 in the notes. Ages disagree (GAPS section 7). CHECK: icm-weekend-school-maryland removed (Gr 4 is stated 8 to 10 and Gr 8 is above 12) and neicc-seerah-level-1 removed (ages not stated)."
+    },
+    {
+      "id": "bo_Sv4Ji5RoBu",
+      "set": {
+        "summary": "By the end of ages 10 to 12, a child learns, as taught, about the first three Imams, Karbala and what followed, Imam Zayn al-Abidin (as), the Umayyads, the Imams' shrines, the peace treaty and the role of the Mahdi. One syllabus takes the fourth to the ninth Imams one by one.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017",
+          "wf-taleem-guidelines-2026",
+          "kisa-steps-to-perfection"
+        ]
+      },
+      "why": "Correction and sources added. Sayeda Zaynab is removed: her lessons (4E09, 4E10) are age 13 (wf-tarbiyah-lessons.md Later history, age 12 note). Rest unchanged: 4D02 to 4D12 (ages 10 and 11), 4E02 to 4E06 (age 12). SIM Class 6 (9 to 10) Zayn al-Abidin, al-Baqir, al-Mahdi, majalis; Class 7 (10 to 11) al-Sadiq, al-Kazim, al-Mahdi; Class 8 (11 to 12) al-Rida, al-Jawad, al-Mahdi. Ta'leem D year 2 (11 to 12) birth months of the Imams. Kisa Gr 7 (inferred 12 to 13) lives of the Imams."
+    },
+    {
+      "id": "bo_Ve5fExzB8L",
+      "set": {
+        "summary": "By the end of ages 6 to 7, a child learns a few short hadith, between three and ten across these ages depending on the syllabus, on themes such as greeting, truthfulness and cleanliness, and learns about hadith and the Sunnah, as it is taught.",
+        "drawnFrom": [
+          "pakistan-snc-islamiyat",
+          "singapore-muis-alive",
+          "talimi-board-kzn",
+          "an-nasihah-syllabus-chart",
+          "weekend-learning-publishers"
+        ]
+      },
+      "why": "Widened and sources added. Pakistan G1 one hadith, G2 two (three in all). Talimi Tasheelul Ahaadeeth: G1 five (greeting, truthfulness, care of the Qur'an, spying, feeding the hungry) and G2 five (cleanliness, prayer, the best remembrance, helping others, swearing) (about 6 to 7, inferred from grade; talimi notes, Qur'an and Hadith). An Nasihah C1 five and C2 five (6 to 8, stated; chart Ahadith row). WLP L2 lesson 5 Hadith and Sunnah (inferred). Singapore age 7 why Sunnah and hadith matter. CHECK: 'why hadith and the Sunnah matter' rested on others.md (Singapore) alone, so it now says 'about hadith and the Sunnah' (WLP L2 lesson 5 title). singapore-muis-alive stays in drawnFrom as the existing source: reviewers to confirm or drop."
+    },
+    {
+      "id": "bo_XUSsRapeqg",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "Source only. SIM: each lesson carries one hadith in every class (sim-stanmore notes, Qur'an and Hadith). Same lesson-by-lesson pattern as Tarbiyah; the hadith texts are not open in either, so nothing more can be said for 6 to 7."
+    },
+    {
+      "id": "bo_eUYENwmufD",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "Source only. SIM: each lesson carries one hadith in every class (sim-stanmore notes, Qur'an and Hadith). Same lesson-by-lesson pattern as Tarbiyah; the hadith texts are not open in either, so nothing more can be said for 8 to 9."
+    },
+    {
+      "id": "bo_i9bYGbTavQ",
+      "set": {
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "Source only. SIM: each lesson carries one hadith in every class (sim-stanmore notes, Qur'an and Hadith). Same lesson-by-lesson pattern as Tarbiyah; the hadith texts are not open in either, so nothing more can be said for 10 to 12."
+    },
+    {
+      "id": "bo_eqtPyCu7m4",
+      "set": {
+        "summary": "By the end of ages 8 to 9, a child learns more short hadith on themes such as mercy, friends, kindness and visiting the sick. The number differs: six a year in one syllabus, ten a year in another, and four in one grade of a third.",
+        "drawnFrom": [
+          "canada-school-grade-1-8",
+          "kenya-kicd-ire",
+          "indonesia-pai-2022",
+          "pakistan-snc-islamiyat",
+          "talimi-board-kzn",
+          "an-nasihah-syllabus-chart"
+        ]
+      },
+      "why": "Widened and sources added. Talimi G3 six and G4 six (about 8 to 9; themes include the status of mothers, backbiting, visiting the sick, seeking knowledge, sincerity, friends, guarding the tongue, anger, mercy). An Nasihah C3 ten (8 to 9) and C4 ten (9 to 10) (chart Ahadith row; themes include mercy, guests, modesty, thanks, friends, trust). Pakistan fifteen over grades 3 to 5 (others.md). The old figure of fifteen for 'grades covering about 8 to 10' is kept as one of three. CHECK: 'honesty' and 'fifteen over three grades' rested on others.md alone and were removed; Pakistan G3 has four (pakistan notes, Hadith)."
+    },
+    {
+      "id": "bo_-PLy5se0HF",
+      "set": {
+        "summary": "By the end of ages 10 to 12, a child keeps learning short themed hadith, and learns how the Qur'an and hadith relate and who gathered the hadith. One syllabus has a chosen hadith read in Arabic with its meaning and use.",
+        "drawnFrom": [
+          "iqra-weekend-catalogue",
+          "canada-school-grade-1-8",
+          "an-nasihah-syllabus-chart",
+          "talimi-board-kzn",
+          "malaysia-kssr-pendidikan-islam-y5-y6",
+          "weekend-learning-publishers",
+          "icm-weekend-school-maryland",
+          "issv-weekend-school-2015"
+        ]
+      },
+      "why": "Widened and sources added. An Nasihah C5 ten (10 to 11) and C6 fifteen (11 to 12); Talimi G5 and G6 six each (about 10 to 12), G7 six (about 12 to 13); Malaysia Y5 2.1 and Y6 2.1 read a chosen hadith from the Arabic with translation, meaning and use (ages inferred about 11 and 12); WLP L4 lesson 19 compilers of hadith and L6 lesson 7 compilation of hadith; ICM Gr 7 (11 to 13) introduction to the sciences of hadith and famous hadith writers; ISSV Gr 6 and 7 A Study of Hadith."
+    }
+  ],
+  "archived": true
+}

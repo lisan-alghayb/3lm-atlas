@@ -1,0 +1,17 @@
+{
+  "version": "v1",
+  "reviewers": [
+    {
+      "name": "Shia reviewer",
+      "traditions": ["shia"],
+      "languages": ["en", "ar"],
+      "since": "2026-11-20"
+    },
+    {
+      "name": "Sunni reviewer",
+      "traditions": ["sunni"],
+      "languages": ["en", "ar"],
+      "since": "2026-11-20"
+    }
+  ]
+}

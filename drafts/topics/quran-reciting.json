@@ -1,0 +1,150 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Qur'an and Hadith, Reciting. Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; no ages are stated by any source, so all ages are inferred.",
+  "topics": [
+    {
+      "id": "bt_5Th7z0KuTa",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Reciting",
+      "name": "Reads the silence and doubling marks in Qur'an words",
+      "description": "The child reads words from the Qur'an that carry the marks for silence and for a doubled letter, as they did in the primer.",
+      "evidence": [
+        "Reads short words from the Qur'an with the mark for silence",
+        "Reads short words from the Qur'an with the mark for a doubled letter",
+        "Reads these words at the same standard as the primer words",
+        "Reads such a word they have not seen before"
+      ],
+      "assessmentPrompt": "Show {{name}} a few short words from the Qur'an that carry the marks for silence and doubling. Can they read each one correctly? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_ShN5_7uPE9",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Reciting",
+      "name": "Stops at the end of a word",
+      "description": "The child stops on a word at the end of a reading, in the way taught in their book, instead of running on or leaving the end half said.",
+      "evidence": [
+        "Stops where the teacher asks, on a word",
+        "Uses the same way of stopping on several different words",
+        "Does not run into the next word after stopping",
+        "Tells the teacher when the word ends and a stop is possible"
+      ],
+      "assessmentPrompt": "Ask {{name}} to read a line and stop at a word you choose. Do they stop in the way their book teaches, on that word? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_wE-Ec99UmZ",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Reciting",
+      "name": "Follows the signs for stopping",
+      "description": "The child sees the signs for stopping in the text and follows them while reading, stopping or going on as each one asks.",
+      "evidence": [
+        "Points to a stop sign in a line and says what it is for",
+        "Stops at the sign when reading aloud",
+        "Goes on past a sign that does not ask for a stop, as the book teaches",
+        "Reads a new line and follows every sign in it"
+      ],
+      "assessmentPrompt": "Give {{name}} a line with stop signs in it. Can they read it aloud and stop where the signs ask? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_ut-I4S9799",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Reciting",
+      "name": "Reads a line from the printed Qur'an",
+      "description": "The child reads one line aloud from a printed copy of the Qur'an (mushaf), with its marks.",
+      "evidence": [
+        "Opens a printed Qur'an and finds a line to read",
+        "Reads the line aloud with the marks and few slips",
+        "Corrects their own slips without being told",
+        "Goes on to the next line without losing the place"
+      ],
+      "assessmentPrompt": "Open a printed Qur'an at a place {{name}} has not read before. Can they read a line aloud, slowly and correctly? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_DI3XTJ_6FJ",
+      "type": "PROCEDURAL",
+      "subject": "Qur'an and Hadith",
+      "domain": "Reciting",
+      "name": "Reads on through the printed Qur'an",
+      "description": "The child reads on, line after line, from a printed Qur'an, for several lines in a row, without stopping to spell words out.",
+      "evidence": [
+        "Reads several lines in a row aloud from a printed Qur'an",
+        "Reads at an even pace, without spelling out words",
+        "Finds the place again after a break",
+        "Reads on a new set of lines with the same standard as the first"
+      ],
+      "assessmentPrompt": "Ask {{name}} to read several lines aloud from a printed Qur'an. Can they read it through, at an even pace, without spelling out the words? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    }
+  ],
+  "gaps": [
+    "The notes are thin here. They show stop-at-the-end-of-a-word and stop signs (Safar levels 11 and 12), reading from the mushaf and a transition book (TQC), and the Qur'an itself from the first juz (Talimi). Nothing else about reciting is drafted.",
+    "The notes do not say how a reader stops on a word, or what the stop signs are and what each asks. The topics say \"in the way taught in their book\". Reviewers of each tradition must supply this, as it may differ.",
+    "No rules of recitation (tajwid) are drafted. The notes do not list them; Safar's Tajwid book was unread and TQC details are not known beyond \"marks such as sukun and shaddah\".",
+    "Every age here is inferred, as for the Reading topics. Talimi starts the Qur'an at about 8 to 9; Safar puts a full line at 10 to 12. q4 and q5 use 10 to 12 to match the outline; the true range may start earlier.",
+    "How much of the Qur'an a child reads differs: Talimi and Canada finish the whole Qur'an by about 12 to 13, Pakistan reaches para 29 by grade 5, and Iqra', Singapore, Indonesia and Kenya set short surahs only. q5 stops at \"a page or more\"; the amount beyond that is not drafted.",
+    "Whether the Shia course has its own steps after \"reading from the mushaf\" is unknown. The TQC transition book is represented only by q4.",
+    "Care for the Qur'an (Kenya, grade 1) and reciting short surahs in prayer are in the notes but are not reading skills and are not drafted here.",
+    "Checker, 2026-11-21: 'a page or more' in the first draft of the last topic was a size the notes do not give. It now says 'several lines in a row'. How far a child reads, and in what unit, is for the reviewers."
+  ],
+  "proposals": [
+    "q1 repeats the marks of a10 and a11 on Qur'an text. It could be dropped if reviewers think it is only transfer; it is kept because the outline has an 8 to 9 Reciting statement with these marks.",
+    "Add a Reciting topic on the Shia transition book if the Shia reviewer can describe it.",
+    "Add rules-of-recitation topics only once a source for them is registered; none is in the notes now."
+  ]
+}

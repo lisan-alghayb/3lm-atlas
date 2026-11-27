@@ -1,0 +1,1503 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: History, Seerah from Badr to the Farewell Pilgrimage (unit history-seerah-madinah). Not reviewed, not published. Human reviewers must accept or reject every item. Every claim cites a registered work at a place read in this session; see the trace file.",
+  "topics": [
+    {
+      "id": "bt_EkWEF7Q9Y_",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells the battle of Badr",
+      "description": "The child tells of the battle of Badr: the believers were few, at least three hundred and ten, God gave them victory and sent down angels to reinforce them, and seventy of the other side were killed and seventy taken prisoner.",
+      "evidence": [
+        "Says that the believers at Badr were few, at least three hundred and ten",
+        "Says that God gave them victory at Badr and sent down angels to reinforce them",
+        "Says that seventy of the other side were killed and seventy taken prisoner"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell in a few sentences what happened at the battle of Badr.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 12
+        },
+        "shia": {
+          "start": 10,
+          "end": 11
+        }
+      },
+      "claims": [
+        {
+          "text": "The verses speak of the victory God gave at Badr when the believers were few, and of angels sent down to reinforce them.",
+          "source": {
+            "work": "quran",
+            "locator": "3:123-125"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "3:123-125"
+            }
+          ]
+        },
+        {
+          "text": "Al-Bara reports that the men who fought at Badr numbered a little over 310.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3959"
+          },
+          "grade": "varies",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3959"
+            }
+          ]
+        },
+        {
+          "text": "Al-Bara reports that seventy of the other side were killed and seventy taken prisoner at Badr.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3986"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3986"
+            }
+          ]
+        },
+        {
+          "text": "The Muslims at Badr numbered 313 men.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 30, The Battle of Badr"
+          },
+          "grade": "varies",
+          "refs": []
+        },
+        {
+          "text": "Seventy of the Quraysh were killed and seventy were taken prisoner, under the heading on casualties and losses.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 30, The Battle of Badr"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "pakistan-snc-islamiyat",
+        "weekend-learning-publishers",
+        "neicc-seerah-level-1",
+        "kenya-kicd-ire",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_noBhwaxMBE",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells the battle of Uhud",
+      "description": "The child tells of the battle of Uhud: the believers were posted at their stations, archers were told to hold their place whether the Muslims won or lost, many left it for the spoils, and the believers were turned back and then forgiven.",
+      "evidence": [
+        "Says that archers were posted and told to hold their place whether the Muslims won or lost",
+        "Says that many of the archers left their place for the spoils",
+        "Says that the believers were turned back and that God forgave them"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell what the believers were told to do at Uhud, and what happened when some did not keep to it.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 12
+        },
+        "shia": {
+          "start": 10,
+          "end": 12
+        }
+      },
+      "claims": [
+        {
+          "text": "The verses speak of the believers being posted at their stations for battle, of the setback that came when some fell to disputing the order given, and of God's forgiveness afterwards.",
+          "source": {
+            "work": "quran",
+            "locator": "3:121, 3:152-155"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "3:121"
+            },
+            {
+              "kind": "quran",
+              "ref": "3:152-155"
+            }
+          ]
+        },
+        {
+          "text": "Al-Bara reports that the Prophet ﷺ placed archers under Abdullah bin Jubair and told them not to leave their place, whether the Muslims were winning or losing, and that their companions would not stay when they saw the spoils.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4044"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4044"
+            }
+          ]
+        },
+        {
+          "text": "The Prophet ﷺ placed fifty archers at a gap in the hill and told them to hold it whether the Muslims won or lost; most of them came down from it when they thought the battle was over.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 32, The Events of the Third Year of Migration"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "pakistan-snc-islamiyat",
+        "weekend-learning-publishers",
+        "neicc-seerah-level-1",
+        "sim-stanmore-teachers-notes-2017",
+        "wf-tarbiyah"
+      ]
+    },
+    {
+      "id": "bt_okThb_67M-",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells the battle of the Trench",
+      "description": "The child tells how the Muslims dug a trench around Madinah, and how the armies that came against them were turned back, by a wind and by forces the believers did not see, and went away.",
+      "evidence": [
+        "Says that the Muslims dug a trench around Madinah",
+        "Says that armies came against the believers",
+        "Says that a wind and unseen forces were sent against the armies and that they were turned back"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell who came against the believers and how they were turned back.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 12
+        },
+        "shia": {
+          "start": 10,
+          "end": 11
+        }
+      },
+      "claims": [
+        {
+          "text": "The verses speak of armies that came against the believers, of a wind and unseen forces sent upon them, and of God turning back those who disbelieved.",
+          "source": {
+            "work": "quran",
+            "locator": "33:9-11, 33:25"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "33:9-11"
+            },
+            {
+              "kind": "quran",
+              "ref": "33:25"
+            }
+          ]
+        },
+        {
+          "text": "Anas reports that the Emigrants and the Ansar were digging the trench around Madinah and carrying the earth together.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4100"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4100"
+            }
+          ]
+        },
+        {
+          "text": "Abu Huraira reports the Prophet ﷺ saying that God alone defeated the clans.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4114"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4114"
+            }
+          ]
+        },
+        {
+          "text": "Salman's suggestion to dig a trench was accepted and the Muslims dug it.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 37, The Battle of Ahzab"
+          },
+          "grade": "narrated",
+          "refs": []
+        },
+        {
+          "text": "A sudden storm and bitter cold struck the allies' camp, and under the heading 'The Last Factor' their army left before dawn.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 37, The Battle of Ahzab"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "pakistan-snc-islamiyat",
+        "weekend-learning-publishers",
+        "neicc-seerah-level-1",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_WOYtL5jQkx",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells the treaty of Hudaybiyyah",
+      "description": "The child tells how the Muslims went towards Makkah and were stopped at Hudaybiyyah, that Uthman was sent to Makkah, that the believers pledged under a tree, and that the Muslims were to return the next year for three days.",
+      "evidence": [
+        "Says that the Muslims were stopped on the way to Makkah at Hudaybiyyah",
+        "Says that Uthman was sent to Makkah and the pledge was made under a tree",
+        "Says that the Muslims were to return the next year and stay three days",
+        "Says that the men with the Prophet ﷺ were at least fourteen hundred"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell what happened at Hudaybiyyah and what was agreed.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 12
+        },
+        "shia": {
+          "start": 10,
+          "end": 11
+        }
+      },
+      "claims": [
+        {
+          "text": "The verse says God was pleased with the believers when they pledged allegiance under the tree, sent calm down upon them and rewarded them with a near conquest.",
+          "source": {
+            "work": "quran",
+            "locator": "48:18"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "48:18"
+            }
+          ]
+        },
+        {
+          "text": "Ibn Umar reports that the Quraysh barred the Prophet ﷺ from the Ka'bah, that he sacrificed at Hudaybiyyah and made a peace treaty, and that he came for Umrah the next year as agreed and stayed three days.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4252"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4252"
+            }
+          ]
+        },
+        {
+          "text": "Ibn Umar reports that the Prophet ﷺ sent Uthman to Makkah and that the pledge was made after Uthman had gone.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4066"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4066"
+            }
+          ]
+        },
+        {
+          "text": "Jabir reports that the men who pledged under the tree numbered 1,400.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4154"
+          },
+          "grade": "varies",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4154"
+            }
+          ]
+        },
+        {
+          "text": "The Quraysh meant to stop the Muslims entering Makkah and the Muslims halted at Hudaybiyyah; Uthman was sent to Makkah; the Prophet ﷺ took a pledge under a tree.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 41, A Religious and Political Journey"
+          },
+          "grade": "narrated",
+          "refs": []
+        },
+        {
+          "text": "The pact allowed the Muslims to visit in the coming years but not to stay in Makkah more than three days.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 41, A Religious and Political Journey"
+          },
+          "grade": "narrated",
+          "refs": []
+        },
+        {
+          "text": "The Prophet ﷺ set out in pilgrim dress with 1,400 men, with other accounts giving 1,600 or 1,800.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 41, A Religious and Political Journey"
+          },
+          "grade": "varies",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "weekend-learning-publishers",
+        "kenya-kicd-ire",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_yWYtntj0Ct",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of Khaybar",
+      "description": "The child tells that at Khaybar the Prophet ﷺ said he would give the flag to one loved by God and His Messenger, that Imam Ali (as) had trouble with his eyes, that the flag was with Imam Ali (as), and that Khaybar was taken.",
+      "evidence": [
+        "Says that the Prophet ﷺ promised the flag to one loved by God and His Messenger",
+        "Says that Imam Ali (as) had trouble with his eyes",
+        "Says that Imam Ali (as) carried the flag and that Khaybar was taken"
+      ],
+      "assessmentPrompt": "Ask {{name}} who the Prophet ﷺ said would be given the flag at Khaybar, and what was true of Imam Ali (as).",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 12
+        },
+        "shia": {
+          "start": 10,
+          "end": 11
+        }
+      },
+      "claims": [
+        {
+          "text": "Salama reports that Imam Ali (as) had trouble with his eyes and came late; the Prophet ﷺ said he would give the flag next day to one loved by God and His Messenger, gave it to him, and Khaybar was conquered through him.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4209"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4209"
+            }
+          ]
+        },
+        {
+          "text": "The Prophet ﷺ said he would give the standard next day to one who loves God and His Messenger and is loved by them; Imam Ali (as) had an ailment of the eyes and the Prophet ﷺ prayed for him and ordered him to advance with the standard he had been given; the forts were taken one after another.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 43, Fort of Khayber the Centre of Danger"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_17QLkll2LD",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the letters to rulers",
+      "description": "The child tells that the Prophet ﷺ sent letters inviting rulers to Islam, that Dihya carried the letter to Heraclius, and that Khosrau tore his letter up.",
+      "evidence": [
+        "Says that the Prophet ﷺ sent letters to rulers inviting them to Islam",
+        "Says that Dihya carried the letter to Heraclius",
+        "Says what Khosrau did with his letter"
+      ],
+      "assessmentPrompt": "Ask {{name}} who the Prophet ﷺ wrote to, and what the letters asked.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 12
+        },
+        "shia": {
+          "start": 10,
+          "end": 11
+        }
+      },
+      "claims": [
+        {
+          "text": "The Prophet ﷺ sent a letter by Dihya inviting Heraclius to Islam and promising him a double reward.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 7"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "7"
+            }
+          ]
+        },
+        {
+          "text": "The Prophet ﷺ began writing to the rulers of the time to invite them, and Dihyah bin Kalbi was sent with the letter to the Roman ruler, which promised two rewards.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 42, The Events of the Seventh Year of Migration"
+          },
+          "grade": "narrated",
+          "refs": []
+        },
+        {
+          "text": "Ibn Abbas reports that the Prophet's ﷺ letter to Khosrau was torn into pieces by Khosrau.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4424"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4424"
+            }
+          ]
+        },
+        {
+          "text": "Khusro Parviz tore the Prophet's ﷺ letter into pieces and had the envoy turned out of the palace.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 42, The Events of the Seventh Year of Migration"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_-1KF-rr2fD",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells the conquest of Makkah",
+      "description": "The child tells that the Prophet ﷺ marched on Makkah in Ramadan with ten thousand men, and that the idols at the Ka'bah were struck down with something he held in his hand.",
+      "evidence": [
+        "Says that the Prophet ﷺ marched on Makkah in Ramadan with ten thousand men",
+        "Says that the idols at the Ka'bah were struck down"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell how Makkah was entered and what was done at the Ka'bah.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 12
+        },
+        "shia": {
+          "start": 11,
+          "end": 12
+        }
+      },
+      "claims": [
+        {
+          "text": "Ibn Abbas reports that in Ramadan the Prophet ﷺ marched on Makkah with ten thousand men.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4276"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4276"
+            }
+          ]
+        },
+        {
+          "text": "The order to march was given on 10 Ramadan, 8 AH, to an army of ten thousand.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 48, The Conquest of Makkah"
+          },
+          "grade": "narrated",
+          "refs": []
+        },
+        {
+          "text": "Abdullah reports that the Prophet ﷺ struck down the 360 idols around the Ka'bah with a stick in his hand.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4287"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4287"
+            }
+          ]
+        },
+        {
+          "text": "The Prophet ﷺ knocked down the idols Hubal, Isaf and Na'ilah above the Ka'bah's gate with a stick or spear in his hand.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 48, The Conquest of Makkah"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "weekend-learning-publishers",
+        "neicc-seerah-level-1",
+        "kenya-kicd-ire",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_cgKgaFvJgb",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells the battle of Hunayn",
+      "description": "The child tells of the day of Hunayn: the believers were many, at least ten thousand, and their great number did not help them; they fled, the Prophet ﷺ called out and the Ansar answered, and God sent down calm and soldiers they could not see.",
+      "evidence": [
+        "Says that the believers were many, at least ten thousand, and that this did not help them",
+        "Says that they fled and then answered the Prophet's ﷺ call",
+        "Says that God sent down calm and soldiers they could not see"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell what happened at Hunayn, and what the believers learned from their great number.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 12
+        },
+        "shia": {
+          "start": 11,
+          "end": 12
+        }
+      },
+      "claims": [
+        {
+          "text": "The verses name the day of Hunayn, when the believers' great number pleased them but did not help them, and then God sent down tranquillity and soldiers they could not see.",
+          "source": {
+            "work": "quran",
+            "locator": "9:25-27"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "9:25-27"
+            }
+          ]
+        },
+        {
+          "text": "Anas reports that the Prophet ﷺ had ten thousand men and some of the Tulaqa at Hunayn, that the companions fled, and that the Ansar answered when he called them.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4337"
+          },
+          "grade": "varies",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4337"
+            }
+          ]
+        },
+        {
+          "text": "The Muslims numbered 12,000, of whom 10,000 had come from Madina; they began to flee in the pass, the Prophet ﷺ stood firm, and the men called back answered and re-formed their rows.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 49, The Battle of Hunayn"
+          },
+          "grade": "varies",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_UpztRYpADC",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the expedition to Tabuk",
+      "description": "The child tells that the Prophet ﷺ set out for Tabuk, that Imam Ali (as) was left in Madinah, and that the Prophet ﷺ spoke to him of the place of Prophet Harun with Prophet Musa, and of no prophet coming after him.",
+      "evidence": [
+        "Says that the Prophet ﷺ set out for Tabuk",
+        "Says that Imam Ali (as) was left in Madinah",
+        "Says what the Prophet ﷺ told Imam Ali (as) about Prophet Harun and Prophet Musa"
+      ],
+      "assessmentPrompt": "Ask {{name}} who stayed in Madinah when the Prophet ﷺ went to Tabuk, and what the Prophet ﷺ said to him.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 12
+        },
+        "shia": {
+          "start": 11,
+          "end": 12
+        }
+      },
+      "claims": [
+        {
+          "text": "Sa'd reports that the Prophet ﷺ set out for Tabuk leaving Imam Ali (as) in charge of Madinah and spoke to him of the place of Prophet Harun with Prophet Musa, and of no prophet coming after him.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4416"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4416"
+            }
+          ]
+        },
+        {
+          "text": "Imam Ali (as) stayed in Madina when the Prophet ﷺ set out for Tabuk, and the Prophet ﷺ spoke of the place of Prophet Harun with Prophet Musa in relation to Imam Ali (as), and of no prophet coming after him.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 53, The Battle of Tabuk"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_I3Du7TLy31",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells the Farewell Pilgrimage",
+      "description": "The child tells that Prophet Muhammad ﷺ made his farewell pilgrimage and spoke to the people, saying that blood and property are sacred, and asking those present to pass his words on.",
+      "evidence": [
+        "Says that this was the Prophet's ﷺ farewell pilgrimage",
+        "Says that in his talk he called blood and property sacred",
+        "Says that he asked those present to pass his words on"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell what the Prophet ﷺ said to the people at the Farewell Pilgrimage.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 12
+        },
+        "shia": {
+          "start": 11,
+          "end": 12
+        }
+      },
+      "claims": [
+        {
+          "text": "Abu Bakra reports that the Prophet ﷺ told the people that their blood and property are sacred to one another, as the day, the town and the month are sacred, and that those present should convey the message to those absent.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4406"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4406"
+            }
+          ]
+        },
+        {
+          "text": "In his sermon at the Farewell Haj the Prophet ﷺ said that people's blood and property are to be respected, and that those present should pass his words to those absent.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 59, The Farewell Haj"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "neicc-seerah-level-1",
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_zZs5bK7C-c",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells how the Prophet's ﷺ masjid in Madinah was built",
+      "description": "The child tells that after arriving in Madinah the Prophet ﷺ ordered a mosque built, and that his companions carried the stones for it.",
+      "evidence": [
+        "Says that the Prophet ﷺ ordered a mosque built in Madinah",
+        "Says that the owners of the land refused payment",
+        "Says that the companions carried stones for the building"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell how the Prophet's ﷺ masjid in Madinah came to be built.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Anas reports that the Prophet ﷺ rode to the courtyard of Abu Ayyub and ordered a mosque built, that Bani an-Najjar refused payment for the land, and that the companions carried stones chanting.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3932"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3932"
+            }
+          ]
+        },
+        {
+          "text": "Anas's report in no. 3906 has the Prophet ﷺ staying ten nights with Bani Amr bin Auf and founding the mosque at Quba, and carrying bricks himself for the later mosque in Madinah; no. 3932 gives fourteen nights.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3906"
+          },
+          "grade": "varies",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3906"
+            },
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3932"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_RyQOrFMEvO",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the expedition to Mu'ta",
+      "description": "The child tells that the Prophet ﷺ named three commanders for the army sent to Mu'ta, and that he told the people of their deaths and wept.",
+      "evidence": [
+        "Says that Zayd was named commander, then Ja'far, then Abdullah bin Rawaha",
+        "Says that the Prophet ﷺ announced their deaths and wept"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell who the Prophet ﷺ named to lead the army to Mu'ta, in order.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Ibn Umar reports that the Prophet ﷺ appointed Zaid bin Haritha commander, with Ja'far to take over if he fell, and then Abdullah bin Rawaha.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4261"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4261"
+            }
+          ]
+        },
+        {
+          "text": "Anas reports that the Prophet ﷺ announced the deaths of Zaid, Ja'far and Ibn Rawaha before the news came, and wept.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4262"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4262"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_9slndsxjQW",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of Bi'r Ma'unah",
+      "description": "The child tells that the Prophet ﷺ sent seventy men known as reciters, that they were killed at Bi'r Ma'unah, and that he prayed against those tribes for a month.",
+      "evidence": [
+        "Says that seventy men known as reciters were sent",
+        "Says that they were killed at Bi'r Ma'unah",
+        "Says that the Prophet ﷺ prayed against the tribes for a month"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell what happened to the men the Prophet ﷺ sent to Bi'r Ma'unah.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Anas reports that the Prophet ﷺ sent seventy men known as reciters, who were killed at Bir Ma'una by Ri'l and Dhakwan of Bani Sulaim, and that he prayed against the tribes for a month.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4088"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4088"
+            }
+          ]
+        },
+        {
+          "text": "The Prophet ﷺ prayed against those who killed his companions for thirty days.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4091"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4091"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_ba__HmCpyE",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells his last illness and passing",
+      "description": "The child tells that in his last illness the Prophet ﷺ told Abu Bakr to lead the people in prayer, that he looked on them and smiled, and that he passed away at sixty-three.",
+      "evidence": [
+        "Says that the Prophet ﷺ told Abu Bakr to lead the prayer in his last illness",
+        "Says what the Prophet ﷺ did when he saw the people praying behind Abu Bakr",
+        "Says how old the Prophet ﷺ was when he passed away, as Aisha reports"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell who led the prayer during the Prophet's ﷺ last illness.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "In his last illness the Prophet ﷺ instructed that Abu Bakr lead the people in prayer.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4445"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4445"
+            }
+          ]
+        },
+        {
+          "text": "On a Monday at the dawn prayer, Abu Bakr led the people; the Prophet ﷺ looked at the rows and smiled, and the people were nearly moved to break their prayer for joy.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4448"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4448"
+            }
+          ]
+        },
+        {
+          "text": "Aisha says the Prophet ﷺ died at sixty-three.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4466"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4466"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "neicc-seerah-level-1"
+      ]
+    },
+    {
+      "id": "bt_HmmdnSvsRb",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the Prophet's ﷺ good character",
+      "description": "The child gives examples of the good character of Prophet Muhammad ﷺ: that he never spoke roughly, chose the easier way, and was never harsh with those who served him.",
+      "evidence": [
+        "Says that the Prophet ﷺ never used foul speech",
+        "Says that he chose the easier of two ways unless it was a sin",
+        "Says what Anas reports about serving him for ten years"
+      ],
+      "assessmentPrompt": "Ask {{name}} to give two examples of the Prophet's ﷺ good character.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "The verse says that the Messenger of God is an excellent example for those who hope in God and the Last Day.",
+          "source": {
+            "work": "quran",
+            "locator": "33:21"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "33:21"
+            }
+          ]
+        },
+        {
+          "text": "Abdullah bin Amr reports that the Prophet ﷺ never used foul speech and said that the best of people are those with the finest character.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3559"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3559"
+            }
+          ]
+        },
+        {
+          "text": "Aisha reports that when given two options the Prophet ﷺ chose the easier unless it was a sin, and never acted out of personal vengeance.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3560"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3560"
+            }
+          ]
+        },
+        {
+          "text": "Anas says he served the Prophet ﷺ for ten years and the Prophet ﷺ never said a harsh word to him, nor blamed him for what he had or had not done.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 6038"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "6038"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland",
+        "talimi-board-kzn",
+        "safar-learn-about-islam"
+      ]
+    },
+    {
+      "id": "bt_h5WJJncoLM",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the splitting of the moon",
+      "description": "The child tells that the moon split during the Prophet's ﷺ lifetime, that the people of Makkah had asked for a sign, and that those who saw it turned away.",
+      "evidence": [
+        "Says that the Qur'an tells of the moon splitting",
+        "Says that the people of Makkah had asked for a miracle",
+        "Says that those who saw the sign turned away"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell what the people of Makkah asked for, and what they were shown.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "The verses say that the Hour has come near and the moon has split, and that those who see a sign turn away and call it magic.",
+          "source": {
+            "work": "quran",
+            "locator": "54:1-2"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "54:1-2"
+            }
+          ]
+        },
+        {
+          "text": "Anas reports that the people of Makkah asked for a miracle and the Prophet ﷺ showed them the moon split, with Hira between the halves.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3868"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3868"
+            }
+          ]
+        },
+        {
+          "text": "Ibn Mas'ud says that the moon split in two during the Prophet's ﷺ lifetime.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3636"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3636"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "neicc-seerah-level-1",
+        "ghamidi-sunday-school-level2"
+      ]
+    },
+    {
+      "id": "bt_WLu4DXp4py",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the Umrah of Qada",
+      "description": "The child tells that the year after Hudaybiyyah the Prophet ﷺ came back to Makkah for Umrah, stayed three days, and walked briskly round the Ka'bah.",
+      "evidence": [
+        "Says that the Prophet ﷺ returned to Makkah for Umrah the year after Hudaybiyyah",
+        "Says that the stay was three days",
+        "Says that he and his companions walked briskly round the Ka'bah"
+      ],
+      "assessmentPrompt": "Ask {{name}} why the Prophet ﷺ came back to Makkah the year after Hudaybiyyah, and how long he stayed.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Ibn Umar reports that the Prophet ﷺ returned the next year for Umrah as the treaty allowed, and that the people of Makkah then told him to leave after three days.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4252"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4252"
+            }
+          ]
+        },
+        {
+          "text": "Ibn Abbas reports that the Prophet ﷺ walked briskly round the Ka'bah and between Safa and Marwa, and told his companions to do the same.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4257"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4257"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn"
+      ]
+    },
+    {
+      "id": "bt_Sgnp2nxQfw",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the change of the qiblah",
+      "description": "The child tells that the direction of prayer was changed, and that believers were told to turn toward the Sacred Mosque wherever they are.",
+      "evidence": [
+        "Says that the direction of prayer was changed",
+        "Says that believers were told to turn toward the Sacred Mosque",
+        "Says that east and west belong to God"
+      ],
+      "assessmentPrompt": "Ask {{name}} which way believers were told to face in prayer after the change.",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "The verses speak of the change in the direction of prayer: east and west belong to God, and believers are told to turn toward the Sacred Mosque wherever they are.",
+          "source": {
+            "work": "quran",
+            "locator": "2:142-150"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "2:142-150"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_Wp8EoTZyJp",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the Mubahilah with the Christians of Najran",
+      "description": "The child tells that a delegation from Najran disputed with the Prophet ﷺ about Prophet Isa, that the Prophet ﷺ came to the Mubahilah with Imam Ali (as), Sayeda Fatima al-Zahra (as), Imam Hasan (as) and Imam Husayn (as), and that the delegates gave up the idea of it.",
+      "evidence": [
+        "Says that a delegation from Najran came to the Prophet ﷺ",
+        "Names who the Prophet ﷺ brought with him",
+        "Says that the delegates decided not to go on with it"
+      ],
+      "assessmentPrompt": "Ask {{name}} who came from Najran, who the Prophet ﷺ brought with him, and what the delegates did.",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "The verses tell the one addressed to say, to those who dispute after the knowledge that has come, that each side should call its sons, women and selves and invoke God's curse on the liars.",
+          "source": {
+            "work": "quran",
+            "locator": "3:59-63"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "3:59-63"
+            }
+          ]
+        },
+        {
+          "text": "A delegation from Najran disputed with the Prophet ﷺ about Prophet Isa; the Prophet ﷺ went out for the Mubahilah with Imam Ali (as), Sayeda Fatima al-Zahra (as), Imam Hasan (as) and Imam Husayn (as); the delegates unanimously decided not to take part, and agreed to pay a fixed sum each year.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 57, Representatives of Najran in Madina"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": "A Sunni collection also tells of a delegation from Najran who came wishing to do the mutual curse and then did not (Bukhari no. 4380), but does not say who the Prophet ﷺ brought. Reviewers to decide whether a counterpart is needed.",
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    },
+    {
+      "id": "bt_p0kt6CkyBz",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the event of Ghadir Khumm",
+      "description": "The child tells that on the return from the Hajj the Prophet ﷺ halted the caravan at Ghadir Khumm and spoke of Imam Ali (as) as maula.",
+      "evidence": [
+        "Says that the Prophet ﷺ halted the caravan at Ghadir Khumm on the return from the Hajj",
+        "Says what the Prophet ﷺ said about Imam Ali (as) at Ghadir Khumm"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell what happened at Ghadir Khumm and what the Prophet ﷺ said.",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 12,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "On the way back from the Hajj the Prophet ﷺ had the caravan halt at Ghadir Khum, spoke from a platform of camel saddles, and spoke of Imam Ali (as) as maula, three times.",
+          "source": {
+            "work": "message",
+            "locator": "Chapter 60, Islam is completed by The Appointment of Successor"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {},
+      "drawnFrom": [
+        "sim-stanmore-teachers-notes-2017"
+      ]
+    }
+  ]
+}

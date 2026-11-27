@@ -1,0 +1,50 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Worship and Rulings, Purification and Prayer. Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; most ages are inferred from grades (see the trace file).",
+  "dependencies": [
+    {
+      "id": "bl_g9HJqoUH9w",
+      "topicId": "bt_YuOYwTXVDP",
+      "prerequisiteId": "bt_xBYX3aJnZI",
+      "strength": "hard",
+      "reason": "A child cannot define impurity or make a carpet pure before they can name impure things and say that water clears them.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_VipIYnNZVU",
+      "topicId": "bt_p9OJ9cFR3v",
+      "prerequisiteId": "bt_MI9wz6TFoe",
+      "strength": "hard",
+      "reason": "A child cannot pray a longer prayer without being able to do the positions in order for a two-unit prayer.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_dkECW4Fvwv",
+      "topicId": "bt_LugP0MmUET",
+      "prerequisiteId": "bt_rjyWZdNEUo",
+      "strength": "hard",
+      "reason": "The washing is one of the six things to see to before praying, so a child cannot see to all six without being able to do the washing.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_dPj0xlAZyr",
+      "topicId": "bt_eouU_1sHNs",
+      "prerequisiteId": "bt_LugP0MmUET",
+      "strength": "hard",
+      "reason": "The six things come before the prayer can begin, so a child cannot pray a whole prayer correctly without seeing to them first.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_y27HI_nPmK",
+      "topicId": "bt_U-HnYxEhE6",
+      "prerequisiteId": "bt_eouU_1sHNs",
+      "strength": "hard",
+      "reason": "A child cannot shorten a prayer without knowing the full prayer being shortened.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

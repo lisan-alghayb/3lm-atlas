@@ -1,0 +1,134 @@
+{
+  "_note": "Historical curation updates already merged into data/; archived so future merges do not replay stale overwrites.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bo_NlcLgYoGns",
+      "set": {
+        "summary": "By the end of ages 6 to 7, a child can show the everyday manners of eating and using the toilet, and can say how to be kind to animals, as they are taught at this age.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "iqra-weekend-catalogue",
+          "kenya-kicd-ire",
+          "pakistan-snc-islamiyat",
+          "an-nasihah-syllabus-chart",
+          "icm-weekend-school-maryland",
+          "talimi-board-kzn",
+          "sim-stanmore-teachers-notes-2017"
+        ]
+      },
+      "why": "Greeting comes out of this shared statement. The Shia notes teach it only below this range (Tarbiyah 7A08 at ages 4 to 5, Ta'leem A year 2 at 5 to 6), so it cannot be shown as shared at 6 to 7; it is in the Sunni statement instead (next entry). Eating and the toilet stay: An Nasihah Adab C1 (6 to 7), ICM KG to Gr 2, Talimi Fiqh G1 to G2 on one side; SIM Class 4 (7 to 8) and Ta'leem B year 2 (7 to 8) on the other. Kindness to animals is Tarbiyah 7B03 (age 6) and An Nasihah Akhlaq C2 (7 to 8). Sources added only."
+    },
+    {
+      "id": "bo_PdHVKwB7TT",
+      "set": {
+        "summary": "A child can also greet people with the salam, speak politely, follow the classroom rules taught at this age and the use of Bismillah.",
+        "difference": "Adds greeting, polite speech, classroom rules and Bismillah to the shared statement.",
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "an-nasihah-syllabus-chart",
+          "pakistan-snc-islamiyat",
+          "fianz-islamic-studies-books-1-2",
+          "icm-weekend-school-maryland"
+        ]
+      },
+      "why": "Greeting (Pakistan G1, An Nasihah Adab C2 and Akhlaq C2, FIANZ Book 1 L5 and L6, ICM KG) and polite speech (An Nasihah Akhlaq C1, Adab C2) are Sunni topics at 6 to 7; Bismillah is FIANZ Book 1 L7."
+    },
+    {
+      "id": "bo_1HreGTxDPQ",
+      "set": {
+        "summary": "By the end of ages 8 to 9, a child can say what the masjid is for and how to behave in it, and how to keep the places around them clean and look after the environment, as taught.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "kenya-kicd-ire",
+          "an-nasihah-syllabus-chart"
+        ]
+      },
+      "why": "The masjid is taught on both sides at 8 to 9: An Nasihah Adab C3 (masjid, 8 to 9) and ICM Gr 2 and Gr 4 on one side; Tarbiyah 2C10 and 2C11 (age 9; the masjid as a place of worship, its role, with the rules of entering) on the other. The statement says only what the masjid is for and how to behave, which the titles carry; no topic is kept for it because the notes give titles only. The sentence on clean places is unchanged; it overlaps the Health strand."
+    },
+    {
+      "id": "bo_gyYCP_8zhW",
+      "set": {
+        "summary": "A child can also show the manners taught for eating and drinking.",
+        "difference": "Adds manners for eating and drinking to the shared statement."
+      },
+      "why": "The masjid moved into the shared 8 to 9 statement (previous entry), so it leaves this Sunni one. Eating and drinking stays because the Sunni sources still teach it at 8 to 9 (Talimi practicals G3 to G4, Safar TB3 week 5); the Shia notes name it at 7 to 8 only."
+    },
+    {
+      "id": "bo_LjtT9l8Ptm",
+      "set": {
+        "summary": "By the end of ages 10 to 12, a child can explain the manners of dress and of avoiding waste as taught.",
+        "difference": "Adds the manners of dress to the shared statement. Avoiding waste is moderation in spending, which the shared statement now holds, so only dress is Sunni-only here."
+      },
+      "why": "A shared statement for Manners at 10 to 12 now exists (phone and internet, moderation, keeping to time), so this one must say what differs (O-06). The Sunni notes carry dress (An Nasihah Adab C4 and C6 girls, Safar TB5 week 26 dress code, ICM Gr 2 and Gr 4); avoiding waste is moderation in spending (An Nasihah Adab C6), which the shared statement now holds, so the difference line names dress only. 'As this tradition teaches them' is removed from the summary because it names a tradition. Dress is on the sensitive list and was not drafted as a topic; the owner decides whether this statement stays."
+    },
+    {
+      "id": "bo_6cIy2b08N3",
+      "set": {
+        "summary": "By the end of ages 6 to 7, a child can say how to show respect to parents and elders, how to be a good friend, how to be kind to and care for others, and how to forgive, as taught.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "safar-learn-about-islam",
+          "indonesia-pai-2022",
+          "pakistan-snc-islamiyat",
+          "sim-stanmore-teachers-notes-2017",
+          "an-nasihah-syllabus-chart",
+          "weekend-learning-publishers",
+          "icm-weekend-school-maryland",
+          "fianz-islamic-studies-books-1-2"
+        ]
+      },
+      "why": "Forgiving (WLP L1 Forgiveness; SIM Class 3 forgiveness, ages 6 to 7) and keeping good friends (SIM Class 3; ICM Gr 1) are on both sides. Caring for others is Tarbiyah 7B02 and 7B07 (ages 6 and 7) with WLP L1 Kindness and Sharing and An Nasihah Ahadith C1 helping. 'Share and help' is worded as 'kind to and care for others' because the Shia titles say care and others first, not sharing; the Sunni sharing and helping topic is Sunni-only. Respect for elders has no Shia lesson at this age in the notes (Tarbiyah 2B08 is about scholars); this wording was already in the statement, and the reviewers should confirm it."
+    },
+    {
+      "id": "bo_0ebOV6IrMy",
+      "set": {
+        "summary": "By the end of ages 8 to 9, a child can give examples of respect for parents, of being a good friend, of keeping a trust, of treating neighbours well, of welcoming a guest and of visiting the sick, as taught.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "pakistan-snc-islamiyat",
+          "an-nasihah-syllabus-chart",
+          "icm-weekend-school-maryland",
+          "talimi-board-kzn",
+          "sim-stanmore-teachers-notes-2017",
+          "fianz-islamic-studies-books-1-2"
+        ]
+      },
+      "why": "On both sides at 8 to 9: parents (Tarbiyah 7C01, SIM Class 6; Pakistan G3, An Nasihah Akhlaq C3), friends (Tarbiyah 7C03; ICM, Talimi hadith G4), trust (Tarbiyah 7C10; An Nasihah Akhlaq C4), neighbours (SIM Class 5; Pakistan G3, An Nasihah), guests (SIM Class 5, Tarbiyah 7B08; An Nasihah Ahadith C3), visiting the sick (SIM Class 5, Tarbiyah 7B05; Talimi hadith G3). Helping people in need and how Muslims treat one another are left out: the Shia notes do not show the same teaching (charity lessons; the ummah), so both go to the Sunni 8 to 9 statement (next entry)."
+    },
+    {
+      "id": "bo_ZPSCXqJcAx",
+      "set": {
+        "summary": "A child can also give examples of sharing, of helping people in need and of fairness, and say what brotherhood among Muslims means as taught.",
+        "difference": "Adds sharing, helping people in need, fairness and brotherhood to the shared statement.",
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "canada-school-grade-1-8",
+          "iqra-weekend-catalogue",
+          "icm-weekend-school-maryland",
+          "an-nasihah-syllabus-chart"
+        ]
+      },
+      "why": "Helping people in need is ICM Gr 4 (8 to 10) and An Nasihah Ahadith C1 and C4; it is Sunni-only (see the Sunni topic and the note on the Shia charity lessons). Brotherhood is Safar TB4 week 24 and ICM Gr 4. Sharing at 8 to 9 is An Nasihah Ahadith C3. Fairness and the sources already listed are unchanged."
+    },
+    {
+      "id": "bo_Mau1k173Or",
+      "set": {
+        "summary": "By the end of ages 10 to 12, a child can explain how to treat relatives, neighbours and the people of the wider community, and can say what bullying and backbiting are and why they are avoided, as taught.",
+        "drawnFrom": [
+          "wf-tarbiyah",
+          "canada-school-grade-1-8",
+          "an-nasihah-syllabus-chart",
+          "icm-weekend-school-maryland",
+          "sim-stanmore-teachers-notes-2017",
+          "pakistan-snc-islamiyat"
+        ]
+      },
+      "why": "On both sides at 10 to 12: relatives (An Nasihah Akhlaq C5, ICM Gr 1; Tarbiyah 7D04 at age 10, SIM Class 5), neighbours (An Nasihah Akhlaq C4; Tarbiyah 7D05), bullying (An Nasihah Akhlaq C6; Tarbiyah 2D09 at age 11, SIM Class 5), backbiting (An Nasihah Ahadith C5 and Akhlaq C6, ICM Gr 5, Pakistan G5; SIM Class 5, Kisa Gr 5). People of other faiths is left out: the Shia titles (humanity, the humanitarian) are not shown to be the same teaching as the Sunni 'People of other faiths' lesson; the Sunni 10 to 12 statement already holds dialogue between faiths."
+    }
+  ]
+}

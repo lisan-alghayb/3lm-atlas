@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bearwitness.fyi/schema/release-ids.schema.json",
+  "title": "Released item IDs ledger",
+  "description": "Every item ID published in a cut release, used to enforce ID permanence (S-09).",
+  "type": "object",
+  "required": [
+    "version",
+    "ids"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-[0-9A-Za-z.-]+)?$"
+    },
+    "ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^b[tlo]_[A-Za-z0-9_-]{10}$"
+      }
+    }
+  },
+  "additionalProperties": false
+}

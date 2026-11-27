@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bearwitness.fyi/schema/references.schema.json",
+  "title": "Reference syllabuses",
+  "description": "Syllabuses, primers, and curriculum frameworks surveyed for provenance and voice corroboration.",
+  "type": "object",
+  "required": [
+    "version",
+    "references"
+  ],
+  "properties": {
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "references": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": [
+          "slug",
+          "title",
+          "publisher",
+          "url",
+          "tradition",
+          "usedFor",
+          "authority",
+          "rights",
+          "permission",
+          "role"
+        ],
+        "properties": {
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "publisher": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "tradition": {
+            "anyOf": [
+              {
+                "const": "not-stated"
+              },
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              }
+            ]
+          },
+          "usedFor": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            }
+          },
+          "authority": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "rights": {
+            "type": "string",
+            "minLength": 1
+          },
+          "permission": {
+            "anyOf": [
+              {
+                "type": "object",
+                "required": [
+                  "state",
+                  "date"
+                ],
+                "properties": {
+                  "state": {
+                    "const": "none"
+                  },
+                  "date": {
+                    "type": "null"
+                  }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "required": [
+                  "state",
+                  "date"
+                ],
+                "properties": {
+                  "state": {
+                    "type": "string",
+                    "enum": [
+                      "asked",
+                      "granted"
+                    ]
+                  },
+                  "date": {
+                    "type": "string",
+                    "format": "date"
+                  }
+                },
+                "additionalProperties": false
+              }
+            ]
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "reference",
+              "read"
+            ]
+          },
+          "note": {
+            "type": "string"
+          },
+          "dateRead": {
+            "type": "string",
+            "format": "date"
+          },
+          "sameVoiceAs": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "printsAgeOrGrade": {
+            "type": "boolean"
+          },
+          "openStandards": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

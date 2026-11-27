@@ -1,0 +1,285 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-22: links in the strand Memorising short surahs, a shorter surah helps a longer one (maintainer decision). Not reviewed, not published. Human reviewers must accept or reject every item.",
+  "dependencies": [
+    {
+      "id": "bl_vsXdaOU9VX",
+      "topicId": "bt_ojxfQvdadv",
+      "prerequisiteId": "bt_t4Igb5kU7p",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has learned Surah an-Nasr by heart finds Surah al-'Asr easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_A2Vau7Sfes",
+      "topicId": "bt_LpRaXBhGlW",
+      "prerequisiteId": "bt_BLliYpwpdp",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Ikhlas by heart finds Surah Quraysh easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_-4ecCQmAZH",
+      "topicId": "bt_7Lvayy3Vsa",
+      "prerequisiteId": "bt_LpRaXBhGlW",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has learned Surah Quraysh by heart finds Surah al-Falaq easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_9-vx8Xza6u",
+      "topicId": "bt_foaR60YNkJ",
+      "prerequisiteId": "bt_7Lvayy3Vsa",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Falaq by heart finds Surah al-Masad easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_dl69yk6MrJ",
+      "topicId": "bt_13TMpOIdM8",
+      "prerequisiteId": "bt_foaR60YNkJ",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Masad by heart finds Surah al-Fil easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_SSwmqmNx0R",
+      "topicId": "bt_ZjxUxEhpFe",
+      "prerequisiteId": "bt_BLliYpwpdp",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Ikhlas by heart finds Surah al-Kafirun easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_hoBBB3oimO",
+      "topicId": "bt_NTVa6CGOx_",
+      "prerequisiteId": "bt_ZjxUxEhpFe",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Kafirun by heart finds Surah al-Ma'un easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_dI7ZyV0ixs",
+      "topicId": "bt_8cNFURT8S5",
+      "prerequisiteId": "bt_NTVa6CGOx_",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Ma'un by heart finds Surah at-Takathur easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_Ltd-Vyp7mg",
+      "topicId": "bt_QukLE7Mu5z",
+      "prerequisiteId": "bt_8cNFURT8S5",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has learned Surah at-Takathur by heart finds Surah at-Tin easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_oBSjN2SiSx",
+      "topicId": "bt_SnfS49PR7u",
+      "prerequisiteId": "bt_QukLE7Mu5z",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has learned Surah at-Tin by heart finds Surah ash-Sharh easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_oMngsbDpwA",
+      "topicId": "bt_YrUuF3k7eS",
+      "prerequisiteId": "bt_13TMpOIdM8",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Fil by heart finds Surah al-Qadr easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_gFOmW1dFth",
+      "topicId": "bt_0d8BR0-OQ2",
+      "prerequisiteId": "bt_SnfS49PR7u",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has learned Surah ash-Sharh by heart finds Surah az-Zalzalah easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_WyackC6hlk",
+      "topicId": "bt_bFfWtt8bev",
+      "prerequisiteId": "bt_0d8BR0-OQ2",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has learned Surah az-Zalzalah by heart finds Surah al-Humazah easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_lzkUKK8Z8M",
+      "topicId": "bt_2yxbK39fP3",
+      "prerequisiteId": "bt_bFfWtt8bev",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Humazah by heart finds Surah al-Qari'ah easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_xIVWlwctyN",
+      "topicId": "bt_Cj1TibGXAa",
+      "prerequisiteId": "bt_2yxbK39fP3",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Qari'ah by heart finds Surah al-'Adiyat easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_y9HjYDWKcv",
+      "topicId": "bt_hExkZrd0oq",
+      "prerequisiteId": "bt_Cj1TibGXAa",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-'Adiyat by heart finds Surah ad-Duha easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_jGeGDM7pWO",
+      "topicId": "bt_5IfHszsK3X",
+      "prerequisiteId": "bt_hExkZrd0oq",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has learned Surah ad-Duha by heart finds Surah ash-Shams easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_rYaE0xOKZX",
+      "topicId": "bt_hOr7nsdJ84",
+      "prerequisiteId": "bt_0d8BR0-OQ2",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has learned Surah az-Zalzalah by heart finds Surah al-Bayyinah easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_zatFkOzRmC",
+      "topicId": "bt_MxYdcMLnlI",
+      "prerequisiteId": "bt_hOr7nsdJ84",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Bayyinah by heart finds Surah at-Tariq easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_P__7ZCLdAU",
+      "topicId": "bt_crGWEt_PB2",
+      "prerequisiteId": "bt_MxYdcMLnlI",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has learned Surah at-Tariq by heart finds Surah al-'Alaq easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_2S3gy5hU1o",
+      "topicId": "bt_r8apr8U4eB",
+      "prerequisiteId": "bt_crGWEt_PB2",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-'Alaq by heart finds Surah al-A'la easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_sAV6TsghIV",
+      "topicId": "bt_T11Op8VHu-",
+      "prerequisiteId": "bt_r8apr8U4eB",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-A'la by heart finds Surah al-Infitar easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_wOG1K3Tg4T",
+      "topicId": "bt_Fhrim0t8F0",
+      "prerequisiteId": "bt_T11Op8VHu-",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Infitar by heart finds Surah al-Balad easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_AYkyOonQhy",
+      "topicId": "bt_MQA2U-L1sG",
+      "prerequisiteId": "bt_Fhrim0t8F0",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Balad by heart finds Surah al-Layl easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_MEPPjxAnR7",
+      "topicId": "bt_pRTleXK1HM",
+      "prerequisiteId": "bt_MQA2U-L1sG",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Layl by heart finds Surah al-Buruj easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl__rRJVdBl5M",
+      "topicId": "bt_z7bbGvw6IK",
+      "prerequisiteId": "bt_pRTleXK1HM",
+      "graph": "shia",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Buruj by heart finds Surah al-Ghashiyah easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_1o0UgRNBBp",
+      "topicId": "bt_MIdSlTSplw",
+      "prerequisiteId": "bt_hExkZrd0oq",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has learned Surah ad-Duha by heart finds Surah al-Mulk easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_B4RO3s0dXB",
+      "topicId": "bt_634dqaZ-2d",
+      "prerequisiteId": "bt_MIdSlTSplw",
+      "graph": "sunni",
+      "strength": "soft",
+      "reason": "A child who has learned Surah al-Mulk by heart finds Surah Ya-Sin easier to learn.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

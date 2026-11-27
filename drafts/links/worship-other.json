@@ -1,0 +1,65 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: links for the same strands. Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; most ages are inferred from grades and are marked in the trace.",
+  "dependencies": [
+    {
+      "id": "bl_OY5l6CU6DR",
+      "topicId": "bt_sXHvjVWOSb",
+      "prerequisiteId": "bt_RG3E7iI3P2",
+      "graph": "shia",
+      "strength": "hard",
+      "reason": "A child cannot give the rules of a fast without first knowing what fasting is.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_kltA5oRJuF",
+      "topicId": "bt_1g7sdsgNlZ",
+      "prerequisiteId": "bt_RG3E7iI3P2",
+      "graph": "sunni",
+      "strength": "hard",
+      "reason": "A child cannot explain the rules and reward of fasting without first knowing what fasting is.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_ZEvtc3bjrF",
+      "topicId": "bt_NNUkpeWhyL",
+      "prerequisiteId": "bt_cIaRjhvcEP",
+      "graph": "shia",
+      "strength": "hard",
+      "reason": "A child cannot say how the year is counted without knowing the months.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_Kdfds8S_1V",
+      "topicId": "bt_s-5FVFtjZQ",
+      "prerequisiteId": "bt_BqSKpyqiI9",
+      "graph": "shia",
+      "strength": "hard",
+      "reason": "A child cannot state rules on slaughter, fish and gelatine without first knowing what halal and haram mean.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_mfxDtnQ1qi",
+      "topicId": "bt_acien3AW-Y",
+      "prerequisiteId": "bt_BqSKpyqiI9",
+      "graph": "shia",
+      "strength": "hard",
+      "reason": "A child cannot judge whether food is lawful without first knowing what halal and haram mean.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_vt4JcJGNAU",
+      "topicId": "bt_b3VBIB_-VF",
+      "prerequisiteId": "bt_AmAICixqmU",
+      "graph": "shia",
+      "strength": "hard",
+      "reason": "A child cannot describe how a mujtahid reaches rulings without first knowing who a mujtahid is and what following one means.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Worship and Rulings, the strands other than Purification, Prayer and Coming of age. Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; most ages are inferred from grades and are marked in the trace.",
+  "subject": "Worship and Rulings",
+  "statements": [
+    {
+      "id": "bo_RQjZnwa8Yk",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "By the end of ages 10 to 12, a child has learned further supplications by occasion, including those for illness and for asking forgiveness, and keeps reviewing the earlier ones.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "safar-learn-about-islam",
+        "icm-weekend-school-maryland"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes keep adding supplications for daily occasions at 10-12; the Shia notes at this age add praying for Imam al-Mahdi (as) and the supplication for permission to enter the shrines of the Imams (as).",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_1XX1zzAaPd",
+      "subject": "Worship and Rulings",
+      "domain": "Du'as",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "By the end of ages 10 to 12, a child learns to pray for Imam al-Mahdi (as), meets the supplication for permission to enter the shrines of the Imams (as), and learns supplications for forgiveness and for a time of fear.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017",
+        "haydari-madrasah-quran-reading"
+      ],
+      "claims": [],
+      "difference": "The Shia notes at 10-12 add praying for Imam al-Mahdi (as) and the supplication for permission to enter the shrines; the Sunni notes add supplications for illness.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_PsVG_zxW4J",
+      "subject": "Worship and Rulings",
+      "domain": "Lawful and unlawful",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can say that some foods are halal and some are haram, and give an example of each, as their lessons teach it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "weekend-learning-publishers",
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_0bOOFQumG3",
+      "subject": "Worship and Rulings",
+      "domain": "Lawful and unlawful",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "base",
+      "summary": "By the end of ages 8 to 9, a child can sort foods into halal and haram, as their lessons teach it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "iqra-weekend-catalogue",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_9mljoqRrbh",
+      "subject": "Worship and Rulings",
+      "domain": "Lawful and unlawful",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child learns what is taught about lawful slaughter, fish and gelatine, following the rulings of Ayatullah Sistani.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds lawful slaughter, fish and gelatine at 8-9; the Sunni notes teach halal and haram food in general terms at this age.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_chygEN9MIB",
+      "subject": "Worship and Rulings",
+      "domain": "Lawful and unlawful",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "base",
+      "summary": "By the end of ages 10 to 12, a child can say what makes food halal or haram, as their lessons teach it.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_rApQh5O96G",
+      "subject": "Worship and Rulings",
+      "domain": "Lawful and unlawful",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "A child learns which animals are lawful or unlawful to eat, as their lessons teach it.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart"
+      ],
+      "claims": [],
+      "difference": "Adds lists of lawful and unlawful animals; the Shia notes add the conditions that make food halal.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_ulCWLSHK3C",
+      "subject": "Worship and Rulings",
+      "domain": "Lawful and unlawful",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "A child learns the conditions that make food halal, following the rulings of Ayatullah Sistani.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": "Adds the conditions for halal food; the Sunni notes add lists of animals, seafood and cross contamination.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_sPogCZlapp",
+      "subject": "Worship and Rulings",
+      "domain": "Classifying acts and following a scholar",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "sunni",
+      "summary": "A child learns the words for acts that are required, recommended or disliked, and uses them on the acts of wudu and prayer.",
+      "notTaught": false,
+      "authority": "hanafi",
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "an-nasihah-syllabus-chart",
+        "icm-weekend-school-maryland"
+      ],
+      "claims": [],
+      "difference": "The Sunni notes teach the kinds of act as words used in worship lessons, with the types of ruling as one lesson in Safar grade 5; the Shia notes teach five kinds of act and the precautions in rulings, and following a mujtahid from age 8.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_wv1z7qbgol",
+      "subject": "Worship and Rulings",
+      "domain": "Classifying acts and following a scholar",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "shia",
+      "summary": null,
+      "notTaught": true,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026"
+      ],
+      "claims": [],
+      "difference": "Not taught at 6-7 as a strand of its own; following a mujtahid starts at 8 (Tarbiyah 5C04, Ta'leem C year 1). SIM Class 4 (ages 7-8) names taqlid and the mujtahid, so the age is close.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_hs2x9lF5CK",
+      "subject": "Worship and Rulings",
+      "domain": "Classifying acts and following a scholar",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 9,
+      "graph": "shia",
+      "summary": "A child learns what following a mujtahid (taqlid) means and who a mujtahid is.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "claims": [],
+      "difference": "The Shia notes teach following a mujtahid at 8-9; the Sunni notes teach following a school only from 13 and above.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_h4kvxs0EG_",
+      "subject": "Worship and Rulings",
+      "domain": "Classifying acts and following a scholar",
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12,
+      "graph": "shia",
+      "summary": "A child learns the five kinds of act and the two precautions in rulings, and how a mujtahid reaches rulings.",
+      "notTaught": false,
+      "authority": "sistani",
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "wf-taleem-guidelines-2026"
+      ],
+      "claims": [],
+      "difference": "The Shia notes teach five kinds of act, precautions and the work of a mujtahid at 10-12; the Sunni notes teach the words for required, recommended and disliked acts.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

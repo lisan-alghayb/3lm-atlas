@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bearwitness.fyi/schema/review-export.schema.json",
+  "title": "Scholar review portal export",
+  "description": "Items exported for scholarly review, including every hashed reviewed field.",
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "ageSpan": {
+      "type": "object",
+      "required": ["start", "end"],
+      "properties": {
+        "start": { "type": "integer", "minimum": 0 },
+        "end": { "type": "integer", "minimum": 0 }
+      },
+      "additionalProperties": false
+    },
+    "mark": {
+      "type": "object",
+      "required": ["by", "on"],
+      "properties": {
+        "by": { "type": "string", "minLength": 1 },
+        "on": { "type": "string", "format": "date" },
+        "reason": { "type": ["string", "null"] }
+      },
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "required": [
+    "exportedAt",
+    "commit",
+    "reviewers",
+    "items"
+  ],
+  "properties": {
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[a-z0-9]{2,8})*$"
+    },
+    "exportedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "commit": {
+      "type": ["string", "null"]
+    },
+    "reviewers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "traditions"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "traditions": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "$ref": "#/$defs/slug" }
+          },
+          "languages": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "^[a-z]{2,3}(-[a-z0-9]{2,8})*$" }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "id",
+          "graph",
+          "subject",
+          "domain",
+          "ageRangeStart",
+          "ageRangeEnd",
+          "text",
+          "drawnFrom",
+          "claims",
+          "difference",
+          "authority",
+          "hash",
+          "awaiting",
+          "acceptedBy"
+        ],
+        "properties": {
+          "kind": { "type": "string", "enum": ["statement", "topic", "link"] },
+          "id": { "type": "string", "pattern": "^b[tlo]_[A-Za-z0-9_-]{10}$" },
+          "graph": { "type": "string", "minLength": 1 },
+          "subject": { "type": ["string", "null"] },
+          "domain": { "type": ["string", "null"] },
+          "subjectSlug": { "type": ["string", "null"] },
+          "domainSlug": { "type": ["string", "null"] },
+          "ageRangeStart": { "type": ["integer", "null"] },
+          "ageRangeEnd": { "type": ["integer", "null"] },
+          "type": {
+            "type": ["string", "null"],
+            "enum": ["CONCEPTUAL", "PROCEDURAL", "REPRESENTATIONAL", "LANGUAGE", "META", null]
+          },
+          "agesByTradition": {
+            "anyOf": [
+              {
+                "type": "object",
+                "propertyNames": { "$ref": "#/$defs/slug" },
+                "additionalProperties": { "$ref": "#/$defs/ageSpan" }
+              },
+              { "type": "null" }
+            ]
+          },
+          "counterparts": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "^bt_[A-Za-z0-9_-]{10}$" }
+          },
+          "replaces": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "^b[to]_[A-Za-z0-9_-]{10}$" }
+          },
+          "applicability": {
+            "type": ["string", "null"],
+            "enum": ["all", "female", "male", null]
+          },
+          "selfContainedAssessment": {
+            "type": ["boolean", "null"]
+          },
+          "topicId": { "type": ["string", "null"] },
+          "prerequisiteId": { "type": ["string", "null"] },
+          "prerequisiteAgeRangeStart": { "type": ["integer", "null"] },
+          "prerequisiteAgeRangeEnd": { "type": ["integer", "null"] },
+          "strength": { "type": ["string", "null"], "enum": ["hard", "soft", null] },
+          "text": { "type": "string", "minLength": 1 },
+          "drawnFrom": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["slug", "title"],
+              "properties": {
+                "slug": { "$ref": "#/$defs/slug" },
+                "title": { "type": ["string", "null"] }
+              },
+              "additionalProperties": false
+            }
+          },
+          "claims": { "type": "array" },
+          "difference": { "type": ["string", "null"] },
+          "authority": { "type": ["string", "null"] },
+          "sourceHash": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" },
+          "hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "awaiting": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": { "$ref": "#/$defs/slug" }
+          },
+          "acceptedBy": {
+            "type": "object",
+            "propertyNames": { "$ref": "#/$defs/slug" },
+            "additionalProperties": { "$ref": "#/$defs/mark" }
+          },
+          "objectedBy": {
+            "type": "object",
+            "propertyNames": { "$ref": "#/$defs/slug" },
+            "additionalProperties": { "$ref": "#/$defs/mark" }
+          },
+          "withdrawnBy": {
+            "type": "object",
+            "propertyNames": { "$ref": "#/$defs/slug" },
+            "additionalProperties": { "$ref": "#/$defs/mark" }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

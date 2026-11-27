@@ -1,0 +1,49 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Arabic (Reading the script additions, Writing, Vocabulary). Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes.",
+  "subject": "Arabic",
+  "statements": [
+    {
+      "id": "bo_FSO--2rRPw",
+      "subject": "Arabic",
+      "domain": "Writing Arabic letters and words",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can write the Arabic letters and begin to write letters joined within a word.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "haydari-madrasah-quran-reading"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bo_rimzBq7DOs",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "graph": "base",
+      "summary": "By the end of ages 6 to 7, a child can say some common Arabic phrases used every day, such as a greeting and its reply, words of thanks and phrases of praise, and say what they mean.",
+      "notTaught": false,
+      "authority": null,
+      "drawnFrom": [
+        "fianz-islamic-studies-books-1-2",
+        "pakistan-snc-islamiyat",
+        "icm-weekend-school-maryland",
+        "talimi-board-kzn",
+        "haydari-madrasah-quran-reading",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "claims": [],
+      "difference": null,
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

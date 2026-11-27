@@ -1,0 +1,26 @@
+{
+  "version": "v1",
+  "traditions": [
+    {
+      "id": "sunni",
+      "label": "Sunni",
+      "fullLabel": "Sunni (Ahl al-Sunnah wa-l-Jama'ah)",
+      "defaultAuthority": "hanafi",
+      "authorities": {
+        "hanafi": "Hanafi school",
+        "shafii": "Shafi'i school",
+        "maliki": "Maliki school",
+        "hanbali": "Hanbali school"
+      }
+    },
+    {
+      "id": "shia",
+      "label": "Twelver Shia",
+      "fullLabel": "Twelver Shia (Ithna 'Ashari)",
+      "defaultAuthority": "sistani",
+      "authorities": {
+        "sistani": "Ayatullah al-Sistani"
+      }
+    }
+  ]
+}

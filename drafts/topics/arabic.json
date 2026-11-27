@@ -1,0 +1,247 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Arabic (Reading the script additions, Writing, Vocabulary). Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes.",
+  "topics": [
+    {
+      "id": "bt_Klc8UetI7O",
+      "type": "PROCEDURAL",
+      "subject": "Arabic",
+      "domain": "Reading the script",
+      "name": "Reads the double-vowel marks (tanwin)",
+      "description": "The child reads a letter that carries a double short-vowel mark (tanwin), saying the vowel sound followed by an n sound.",
+      "evidence": [
+        "Reads a letter with each of the three double-vowel marks in turn",
+        "Points to each of the three marks and says which is which",
+        "Says that each mark adds an n sound after the vowel",
+        "Reads a mixed set of letters with the three marks without mixing them up"
+      ],
+      "assessmentPrompt": "Show {{name}} the same letter with each of the three double-vowel marks, then a mixed set. Can they read each one so that the difference can be heard? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 7
+        },
+        "shia": {
+          "start": 8,
+          "end": 9
+        }
+      },
+      "drawnFrom": [
+        "icm-weekend-school-maryland",
+        "alfurqan-part-time-school",
+        "sbia-suffa-weekend-school",
+        "haydari-madrasah-quran-reading",
+        "wf-tqc",
+        "nooraani-qaaidah-qsi",
+        "yassarnal-quran-qaidah",
+        "iqra-reading-primer-analysis"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_O6TygPrKCH",
+      "type": "PROCEDURAL",
+      "subject": "Arabic",
+      "domain": "Reading the script",
+      "name": "Reads the two soft letters (leen)",
+      "description": "The child reads the waw or yaa that follows a letter with the fathah mark, the two soft letters (leen).",
+      "evidence": [
+        "Finds the waw or yaa that follows a fathah letter in a short word",
+        "Reads the waw as a soft letter in a word",
+        "Reads the yaa as a soft letter in a word",
+        "Reads a mixed set of words, some with a soft waw and some with a soft yaa"
+      ],
+      "assessmentPrompt": "Show {{name}} a few words with a soft waw or a soft yaa after a fathah letter. Can they find the soft letter and read each word? If you do not read Arabic, do this with someone who does.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 7
+        },
+        "shia": {
+          "start": 8,
+          "end": 9
+        }
+      },
+      "drawnFrom": [
+        "alfurqan-part-time-school",
+        "haydari-madrasah-quran-reading",
+        "wf-tqc",
+        "nooraani-qaaidah-qsi"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_55s2ljQqGe",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "name": "Says the Arabic greeting and its reply, with their meaning",
+      "description": "The child says the Arabic greeting of peace when meeting someone, gives the reply when greeted, and says what each means.",
+      "evidence": [
+        "Says the greeting when meeting a person",
+        "Gives the reply when greeted",
+        "Says in plain words what the greeting and the reply mean"
+      ],
+      "assessmentPrompt": "Greet {{name}} in Arabic and see if they reply, then ask what the greeting means. Someone who knows the Arabic can confirm the words.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "fianz-islamic-studies-books-1-2",
+        "talimi-board-kzn",
+        "haydari-madrasah-quran-reading",
+        "wf-taleem-guidelines-2026"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_Qrk-lcDS6d",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "name": "Says thank you in Arabic phrases",
+      "description": "The child thanks someone with the Arabic words for thanks, answers a thank-you, and says what each phrase means.",
+      "evidence": [
+        "Says the Arabic word for \"thank you\" to thank someone",
+        "Says the Arabic phrase meaning \"God reward you\" when someone has been kind",
+        "Answers a thank-you with the Arabic reply",
+        "Says in plain words what each phrase means"
+      ],
+      "assessmentPrompt": "Do a small kindness for {{name}} and see what they say. Then ask what the Arabic phrases for thanks and for the reply mean. Someone who knows the Arabic can confirm the words.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "talimi-board-kzn",
+        "haydari-madrasah-quran-reading",
+        "wf-taleem-guidelines-2026",
+        "wf-tarbiyah"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_3tbKusRylR",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "name": "Uses the phrase for \"if God wills\" when planning",
+      "description": "The child uses the Arabic phrase meaning \"if God wills\" when talking about something they plan to do, and says what it means.",
+      "evidence": [
+        "Uses the phrase when talking about a plan",
+        "Says in plain words what the phrase means",
+        "Picks out, from a few phrases, the one that goes with making a plan"
+      ],
+      "assessmentPrompt": "Ask {{name}} what they will do tomorrow and see if they use the Arabic phrase for \"if God wills\". Then ask what it means. Someone who knows the Arabic can confirm the words.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "fianz-islamic-studies-books-1-2",
+        "pakistan-snc-islamiyat",
+        "haydari-madrasah-quran-reading",
+        "wf-taleem-guidelines-2026",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_u3VZxCLR55",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "name": "Uses Arabic phrases of praise to God",
+      "description": "The child uses the Arabic phrases for \"God is the greatest\", \"praise be to God\" and \"glory be to God\" at fitting moments, and says what each means.",
+      "evidence": [
+        "Says each of the three phrases when asked",
+        "Says in plain words what each phrase means",
+        "Uses a phrase of praise at a fitting moment"
+      ],
+      "assessmentPrompt": "Ask {{name}} which Arabic phrase they say to praise God, and what it means. Then see if they use one at a fitting moment. Someone who knows the Arabic can confirm the words.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "fianz-islamic-studies-books-1-2",
+        "icm-weekend-school-maryland",
+        "pakistan-snc-islamiyat",
+        "haydari-madrasah-quran-reading"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_qUT6YGyHQs",
+      "type": "LANGUAGE",
+      "subject": "Arabic",
+      "domain": "Vocabulary",
+      "name": "Uses the Arabic phrase of asking forgiveness after a mistake",
+      "description": "The child uses the Arabic phrase for asking God's forgiveness after a mistake, and says what it means.",
+      "evidence": [
+        "Says the phrase when asked",
+        "Says in plain words what it means",
+        "Says when the phrase is used"
+      ],
+      "assessmentPrompt": "Ask {{name}} which Arabic phrase asks God's forgiveness, and what it means. Do they know when it is used? Someone who knows the Arabic can confirm the words.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": null,
+      "drawnFrom": [
+        "fianz-islamic-studies-books-1-2",
+        "haydari-madrasah-quran-reading"
+      ],
+      "claims": [],
+      "difference": null,
+      "counterpart": null,
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

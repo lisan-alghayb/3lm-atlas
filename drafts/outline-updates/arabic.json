@@ -1,0 +1,51 @@
+{
+  "_note": "Historical curation updates already merged into data/; archived so future merges do not replay stale overwrites.",
+  "archived": true,
+  "updates": [
+    {
+      "id": "bo__zS8O4o0en",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "wf-tqc",
+          "haydari-madrasah-quran-reading",
+          "icm-weekend-school-maryland",
+          "alfurqan-part-time-school",
+          "nooraani-qaaidah-qsi",
+          "yassarnal-quran-qaidah",
+          "iqra-reading-primer-analysis"
+        ]
+      },
+      "why": "Adds the syllabuses now read for this band. The numerals were dropped: only the Shia-view syllabuses carry them."
+    },
+    {
+      "id": "bo_p4d8c01gr7",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "wf-tqc",
+          "haydari-madrasah-quran-reading",
+          "icm-weekend-school-maryland",
+          "alfurqan-part-time-school",
+          "nooraani-qaaidah-qsi",
+          "yassarnal-quran-qaidah",
+          "iqra-reading-primer-analysis"
+        ],
+        "summary": "By the end of ages 8 to 9, a child can read words that carry the marks for a silent letter (sukun), for double vowels (tanwin) and for a doubled letter (shaddah), words with the two soft letters (leen), and short groups of two or three words."
+      },
+      "why": "Widens the wording for tanwin and the soft letters (Haydari Classes 5 and 6, TQC Level 3; the Sunni-view schools teach both earlier, at 6 to 7) and adds sources."
+    },
+    {
+      "id": "bo_QjqchL1zEh",
+      "set": {
+        "drawnFrom": [
+          "safar-learn-about-islam",
+          "wf-tqc",
+          "icm-weekend-school-maryland",
+          "alfurqan-part-time-school"
+        ]
+      },
+      "why": "Adds ICM (Grades 4 and 5: reads from a mushaf, then independently) and Al-Furqan (Level 3 onward: reads from the Qur'an open-book). Wording unchanged."
+    }
+  ]
+}

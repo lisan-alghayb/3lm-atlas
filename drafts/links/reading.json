@@ -1,0 +1,365 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: links for the reading slice. Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes; no ages are stated by any source, so all ages are inferred.",
+  "dependencies": [
+    {
+      "id": "bl_vxVcAISrxL",
+      "topicId": "bt_7DBw6EY4ks",
+      "prerequisiteId": "bt_0zrpaUD86O",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot pick a letter out of a shuffled set before they know the letters one by one.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_Q-wJ65hTdQ",
+      "topicId": "bt_rR-B2L6sNo",
+      "prerequisiteId": "bt_7DBw6EY4ks",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot find letters inside a joined word if they cannot yet name a letter shown on its own.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_cu0H0kHS0J",
+      "topicId": "bt_rR-B2L6sNo",
+      "prerequisiteId": "bt_nAUxe-Zh6f",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot take the letters of a word in the right order without knowing where to start and which way to go.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_RsaSEDL-MA",
+      "topicId": "bt_0we7KSSj07",
+      "prerequisiteId": "bt_rR-B2L6sNo",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot name the letters of a word in order until they can see where one letter ends and the next begins.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_1HhZsqkbDu",
+      "topicId": "bt_sLIPBbzc2T",
+      "prerequisiteId": "bt_7DBw6EY4ks",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot spot that a changed shape is the same letter unless they know the letter on its own.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_rQ6eB-8106",
+      "topicId": "bt_sLIPBbzc2T",
+      "prerequisiteId": "bt_rR-B2L6sNo",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "Joined words give real examples of a letter in each place, so the changed shapes can be compared.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_HTvt7Al6LF",
+      "topicId": "bt_JLnLEfn72d",
+      "prerequisiteId": "bt_7DBw6EY4ks",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot join a letter to a vowel mark before they can tell which letter it is.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_NVsnSgHFs6",
+      "topicId": "bt_29KhDJ21ct",
+      "prerequisiteId": "bt_JLnLEfn72d",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "The sound of a letter with a short vowel is the sound a child then holds longer for a long vowel.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_qqfukr6rIR",
+      "topicId": "bt_h20lhpmOUT",
+      "prerequisiteId": "bt_JLnLEfn72d",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot blend a word with vowel marks until they can read a letter with a short vowel mark.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_xV8PEdZl6J",
+      "topicId": "bt_h20lhpmOUT",
+      "prerequisiteId": "bt_29KhDJ21ct",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot read a word that has a long vowel until they can read the long vowels.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_hCbhQCEWeq",
+      "topicId": "bt_h20lhpmOUT",
+      "prerequisiteId": "bt_sLIPBbzc2T",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot read a joined word whose letters change shape until they know each letter in its place.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl__cSxU3zQzk",
+      "topicId": "bt_h20lhpmOUT",
+      "prerequisiteId": "bt_0we7KSSj07",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "Naming the letters of a word in order gives the child the right order to blend the sounds in.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_F12NAgHoS-",
+      "topicId": "bt_AQEoc6SxND",
+      "prerequisiteId": "bt_h20lhpmOUT",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot read a mark that changes how a letter is said before they can read ordinary words with vowels.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_gNDlLC0XnP",
+      "topicId": "bt_RYhEuLAXbo",
+      "prerequisiteId": "bt_h20lhpmOUT",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot read a doubled letter in a word before they can read the word with its plain vowels.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_pPmJsXtAxQ",
+      "topicId": "bt_TWFNthON19",
+      "prerequisiteId": "bt_29KhDJ21ct",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot lengthen a stretched sound further until they can already read and hold a long vowel.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_F2kcUdhF7M",
+      "topicId": "bt_TWFNthON19",
+      "prerequisiteId": "bt_h20lhpmOUT",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot read a stretched sound inside a word before they can read ordinary words with vowels.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_CD_U3TUcOe",
+      "topicId": "bt_AVlj74TxzR",
+      "prerequisiteId": "bt_h20lhpmOUT",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot leave out a letter in a word before they can read the word with its letters and vowels.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_nmOyKwUgCR",
+      "topicId": "bt_KzZ6QJ0DhU",
+      "prerequisiteId": "bt_h20lhpmOUT",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot read several words in a row before they can read a single word with vowels.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_A_ytLAS0RO",
+      "topicId": "bt_KzZ6QJ0DhU",
+      "prerequisiteId": "bt_AQEoc6SxND",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "Words in a group can carry the silence mark, and a child who cannot read it stalls on that word.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_fNM38dsdg8",
+      "topicId": "bt_KzZ6QJ0DhU",
+      "prerequisiteId": "bt_RYhEuLAXbo",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "Words in a group can carry the doubling mark, and a child who cannot read it stalls on that word.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_e9oDQdKBcW",
+      "topicId": "bt_KzZ6QJ0DhU",
+      "prerequisiteId": "bt_TWFNthON19",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "Words in a group can carry stretched sounds, and a child who cannot hold them reads the group unevenly.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_i7Mdy1rBOu",
+      "topicId": "bt_KzZ6QJ0DhU",
+      "prerequisiteId": "bt_AVlj74TxzR",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "Words in a group can carry silent letters or special joins, and a child who does not know them stalls on that word.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_X8HIYklXFg",
+      "topicId": "bt_1uJBbIRuxK",
+      "prerequisiteId": "bt_KzZ6QJ0DhU",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot read a whole line before they can keep going across two or three words in a row.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_zkend8aj3n",
+      "topicId": "bt_IqmXFtjAES",
+      "prerequisiteId": "bt_7DBw6EY4ks",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot tell two letters apart in a drill unless they can already name each one.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_ew5x9Ekv3l",
+      "topicId": "bt_IqmXFtjAES",
+      "prerequisiteId": "bt_h20lhpmOUT",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "Drills of confusable letters are read inside words, so reading words with vowels makes them easier.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_irE0eHpAFd",
+      "topicId": "bt_K2-wJdlb9v",
+      "prerequisiteId": "bt_JLnLEfn72d",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot give a letter a heavy or a light sound until they can say the letter with its vowel.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_xp0aPHu5SD",
+      "topicId": "bt_K2-wJdlb9v",
+      "prerequisiteId": "bt_h20lhpmOUT",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "Heavy and light letters appear in words, so reading words makes the contrast easier to hear and say.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_81k1J0PxO3",
+      "topicId": "bt_5Th7z0KuTa",
+      "prerequisiteId": "bt_AQEoc6SxND",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child has to know what the silence mark asks of the voice, from words they already read, before meeting it in Qur'an words.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_cv6JzH0eyW",
+      "topicId": "bt_5Th7z0KuTa",
+      "prerequisiteId": "bt_RYhEuLAXbo",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child has to know what the doubling mark asks of the voice, from words they already read, before meeting it in Qur'an words.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_HSY8QdxiqU",
+      "topicId": "bt_ShN5_7uPE9",
+      "prerequisiteId": "bt_h20lhpmOUT",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot stop on a word until they can read the word through to its end.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_c3cCt2W3MG",
+      "topicId": "bt_ShN5_7uPE9",
+      "prerequisiteId": "bt_KzZ6QJ0DhU",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "Stopping matters most when words run on, so a child who has read groups of words sees why and where to stop.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_vZlHO4mrEf",
+      "topicId": "bt_wE-Ec99UmZ",
+      "prerequisiteId": "bt_ShN5_7uPE9",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot follow a sign that asks for a stop until they know how to stop on a word.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_KNRmfJFN6S",
+      "topicId": "bt_ut-I4S9799",
+      "prerequisiteId": "bt_1uJBbIRuxK",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A line of the Qur'an is built from the same letters, joins and marks as a primer line, so a child who cannot yet read a whole primer line cannot read it.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_1h7zfoR98F",
+      "topicId": "bt_ut-I4S9799",
+      "prerequisiteId": "bt_5Th7z0KuTa",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot read the Qur'an's lines until they can already read its words with the silence and doubling marks.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_jbmXaZFTx9",
+      "topicId": "bt_ut-I4S9799",
+      "prerequisiteId": "bt_wE-Ec99UmZ",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "A child who already follows stop signs can read a line of the Qur'an without losing their place at them.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_14rOFEa9si",
+      "topicId": "bt_DI3XTJ_6FJ",
+      "prerequisiteId": "bt_ut-I4S9799",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A child cannot read on for several lines until they can read a single line aloud.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

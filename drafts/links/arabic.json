@@ -1,0 +1,35 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: Arabic (Reading the script additions, Writing, Vocabulary). Not reviewed, not published. Human reviewers must accept or reject every item. Drawn only from docs/syllabus-notes.",
+  "dependencies": [
+    {
+      "id": "bl_rTASPZQjx5",
+      "topicId": "bt_Klc8UetI7O",
+      "prerequisiteId": "bt_JLnLEfn72d",
+      "graph": "base",
+      "strength": "hard",
+      "reason": "A double-vowel mark gives the sound of a short vowel followed by an n sound, so a child cannot read it before they can read the short vowel.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_IPdFr5TpLt",
+      "topicId": "bt_RYhEuLAXbo",
+      "prerequisiteId": "bt_Klc8UetI7O",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "The primers teach the double-vowel marks before the doubled-letter mark, and later give words that carry both.",
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bl_NkhsyQUAzW",
+      "topicId": "bt_O6TygPrKCH",
+      "prerequisiteId": "bt_AQEoc6SxND",
+      "graph": "base",
+      "strength": "soft",
+      "reason": "Two courses teach the mark for silence before the soft letters.",
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}

@@ -1,0 +1,1418 @@
+{
+  "_note": "Draft by an AI drafter, 2026-11-21: History, Seerah to the Hijrah and the brotherhood. Not reviewed, not published. Human reviewers must accept or reject every item. Claims cite the Qur'an, Sahih al-Bukhari (hadith-api English edition numbers), al-Islam.org editions of Subhani's The Message, and places carried from the BearWitness app's cited data (marked in the trace).",
+  "topics": [
+    {
+      "id": "bt_P4aetjZI_Y",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of Makkah before Islam",
+      "description": "The child can say how people lived in Makkah and Arabia before Islam: the trade caravans, the safe sanctuary, the worship of idols and stones, and the burying of girls.",
+      "evidence": [
+        "Says that Quraysh travelled in trade caravans in winter and summer",
+        "Says Makkah was a safe sanctuary while people around it were in danger",
+        "Says that people worshipped idols and stones",
+        "Says that girls were buried alive and that this is spoken of in the Qur'an"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you what life was like in Makkah and Arabia before Prophet Muhammad ﷺ was sent: how people travelled, what they worshipped, and what was wrong in how they lived.",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 11
+        },
+        "shia": {
+          "start": 7,
+          "end": 8
+        }
+      },
+      "claims": [
+        {
+          "text": "The Qur'an speaks of Quraysh and their settled caravans of winter and summer, and tells them to worship the Lord of this House, who fed them and made them safe.",
+          "source": {
+            "work": "quran",
+            "locator": "106:1-4"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "106:1-4"
+            }
+          ]
+        },
+        {
+          "text": "The Qur'an says Allah made Makkah a safe sanctuary while people around it were being carried off.",
+          "source": {
+            "work": "quran",
+            "locator": "29:67"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "29:67"
+            }
+          ]
+        },
+        {
+          "text": "The Qur'an speaks of the girl buried alive being asked for what sin she was killed.",
+          "source": {
+            "work": "quran",
+            "locator": "81:8-9"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "81:8-9"
+            }
+          ]
+        },
+        {
+          "text": "Abu Raja al-Utaridi tells that his people, before Islam, worshipped stones, changing one stone for a better one when they found it.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4376"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4376"
+            }
+          ]
+        },
+        {
+          "text": "The chapter tells that Arab tribes set up and worshipped idols, that the Ka'bah was a place of pilgrimage, and that the burying of daughters was practised among some tribes.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 2, 'Arabia Before Islam'"
+          },
+          "grade": "context",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "ghamidi-sunday-school-level2",
+        "weekend-learning-publishers",
+        "indonesia-pai-2022",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_zcaUKZTWXv",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells how the revelation began",
+      "description": "The child can tell that Prophet Muhammad ﷺ used to spend time in the cave of Hira, that the angel Jibril came and told him to read, that he went to Sayeda Khadija (as), and what the first words of the Qur'an to him said.",
+      "evidence": [
+        "Names the cave of Hira as the place",
+        "Says the angel Jibril came and told him to read",
+        "Says he then went to Sayeda Khadija (as)",
+        "Says the first words of the surah that begins with 'Read' speak of the Lord who created and who taught by the pen"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you what happened at Hira when the revelation began, and where Prophet Muhammad ﷺ went afterwards.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 11
+        },
+        "shia": {
+          "start": 7,
+          "end": 9
+        }
+      },
+      "claims": [
+        {
+          "text": "The Qur'an tells the Prophet ﷺ to read in the name of his Lord who created, who created man from a clot and taught by the pen what man did not know.",
+          "source": {
+            "work": "quran",
+            "locator": "96:1-5"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "96:1-5"
+            }
+          ]
+        },
+        {
+          "text": "Aisha tells that he came to love solitude and worship in the cave of Hira, that the angel came and told him to read, pressed him three times and recited the opening words to him, and that frightened he went to Sayeda Khadija (as), who comforted him.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3"
+            }
+          ]
+        },
+        {
+          "text": "The chapter tells that the cave of Hira lies north of Makkah, that the Prophet ﷺ used it for prayer, that Jibril told him to recite and pressed him three times, and that he came down to the house of Sayeda Khadija (as).",
+          "source": {
+            "work": "message",
+            "locator": "ch. 11, 'The Honest One of Quraysh in the Hira Mountain' and 'Commencement of Revelation'"
+          },
+          "grade": "firm",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "ghamidi-sunday-school-level2",
+        "neicc-seerah-level-1",
+        "pakistan-snc-islamiyat",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_hsugIKWtrS",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Names who were among the first to believe",
+      "description": "The child can name Abu Bakr as one of the first to believe, and can say that the report speaks of slaves and women among them.",
+      "evidence": [
+        "Names Abu Bakr as one of the first to believe",
+        "Says the report counts five slaves and two women besides Abu Bakr",
+        "Says who tells this report (Ammar ibn Yasir)"
+      ],
+      "assessmentPrompt": "Ask {{name}} who were among the first people to believe in Prophet Muhammad ﷺ, as their class book tells it.",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Ammar ibn Yasir says he saw a time when those who had accepted Islam with the Prophet ﷺ were five slaves, two women and Abu Bakr.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3857"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3857"
+            }
+          ]
+        }
+      ],
+      "difference": "Sunni works read here (Bukhari 3857) count Abu Bakr with five slaves and two women; Shia works read (Subhani ch. 13) name Imam Ali (as) as the first man and Sayeda Khadija (as) as the first woman. The accounts differ and neither is chosen.",
+      "counterpart": "bt_l-WfBklaYd",
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "ghamidi-sunday-school-level2",
+        "neicc-seerah-level-1",
+        "pakistan-snc-islamiyat"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_l-WfBklaYd",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Names who were the first to believe",
+      "description": "The child can name Sayeda Khadija (as) as the first woman and Imam Ali (as) as the first man to believe in Prophet Muhammad ﷺ, as their class book tells it.",
+      "evidence": [
+        "Names Sayeda Khadija (as) as the first woman to believe",
+        "Names Imam Ali (as) as the first man to believe",
+        "Says Imam Ali (as) grew up in the Prophet's ﷺ house"
+      ],
+      "assessmentPrompt": "Ask {{name}} who were the first man and the first woman to believe in Prophet Muhammad ﷺ, and why their book says so.",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "The chapter says Sayeda Khadija (as) was the first woman to believe and Imam Ali (as) was the first man, and that Imam Ali (as) was brought up from childhood in the Prophet's ﷺ house.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 13, 'Who Were the First Persons to Embrace Islam?'"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": "Shia works read here (Subhani ch. 13) name Imam Ali (as) as the first man and Sayeda Khadija (as) as the first woman; Sunni works read (Bukhari 3857) count Abu Bakr with five slaves and two women. The accounts differ and neither is chosen.",
+      "counterpart": "bt_hsugIKWtrS",
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_U7I5grfOJz",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells how the call was made open",
+      "description": "The child can tell that Prophet Muhammad ﷺ was told to warn his nearest kin, that he stood on high ground at al-Safa and called Quraysh together, and how Abu Lahab answered.",
+      "evidence": [
+        "Says he was told to warn his nearest kin",
+        "Says he called Quraysh together at al-Safa",
+        "Says Quraysh had always found him truthful",
+        "Says Abu Lahab spoke harshly against him"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you how Prophet Muhammad ﷺ called Quraysh to Islam in the open, and what Abu Lahab said.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 11
+        },
+        "shia": {
+          "start": 8,
+          "end": 9
+        }
+      },
+      "claims": [
+        {
+          "text": "The Qur'an tells the Prophet ﷺ to warn his nearest kin.",
+          "source": {
+            "work": "quran",
+            "locator": "26:214"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "26:214"
+            }
+          ]
+        },
+        {
+          "text": "Ibn Abbas tells that after that command the Prophet ﷺ climbed al-Safa and called the clans of Quraysh, who agreed he had never lied to them; he warned them of a severe punishment, Abu Lahab rebuked him, and a revelation about Abu Lahab followed.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4770"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4770"
+            }
+          ]
+        },
+        {
+          "text": "The chapter tells that he called out from a high rock at al-Safa, that the crowd said they had never heard a falsehood from him, that he urged Quraysh to save themselves from the Fire, and that Abu Lahab answered him with a harsh reproach.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 15, 'General Invitation'"
+          },
+          "grade": "firm",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "ghamidi-sunday-school-level2",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_5jdYyWuKfh",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the emigration to Abyssinia",
+      "description": "The child can tell that some Muslims left Makkah for Abyssinia because of hardship, that Ja'far ibn Abi Talib was with them under the Negus, and that Quraysh sent envoys with gifts but the Negus refused to give the Muslims up.",
+      "evidence": [
+        "Says why some Muslims left Makkah",
+        "Names Abyssinia and the Negus",
+        "Names Ja'far ibn Abi Talib as one of those there",
+        "Says Quraysh sent envoys, including Amr ibn al-As, and the Negus did not hand the Muslims over"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you why some Muslims went to Abyssinia, who was there, and what the Negus did when Quraysh came.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 11
+        },
+        "shia": {
+          "start": 8,
+          "end": 9
+        }
+      },
+      "claims": [
+        {
+          "text": "Abu Musa tells that when he heard of the Prophet's ﷺ emigration he sailed to the Negus in Abyssinia and found Ja'far ibn Abi Talib there with his companions, and they stayed with Ja'far until they reached Madinah.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3876"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3876"
+            }
+          ]
+        },
+        {
+          "text": "Asma bint Umays tells that her group had lived in exile in Abyssinia and suffered hardship there for Allah's sake.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 4230"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "4230"
+            }
+          ]
+        },
+        {
+          "text": "The chapter tells that Quraysh persecuted the early Muslims, that the Prophet ﷺ advised them to seek refuge in Ethiopia, that a later group was led by Ja'far, and that Quraysh sent Amr ibn al-As with gifts but the Negus would not hand the Muslims over.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 17, 'The First Migration'"
+          },
+          "grade": "firm",
+          "refs": []
+        },
+        {
+          "text": "Quraysh sent two envoys with gifts to the Negus, Amr ibn al-As being one, and the Negus refused to give the emigrants up.",
+          "source": {
+            "work": "ahmad",
+            "locator": "no. 1740"
+          },
+          "grade": "firm",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "pakistan-snc-islamiyat",
+        "ghamidi-sunday-school-level2",
+        "canada-school-grade-1-8",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_-Ssk3bqLm1",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the boycott in the valley of Abu Talib (as)",
+      "description": "The child can tell that Quraysh made a pact against the family of the Prophet ﷺ, that it was a hungry time of at least two years, and how it ended when the pact was found eaten away.",
+      "evidence": [
+        "Says Quraysh agreed a written pact against the Prophet's ﷺ family",
+        "Says the family went hungry for at least two years",
+        "Says how it ended: the writing was found eaten away"
+      ],
+      "assessmentPrompt": "Ask {{name}} what Quraysh did to the family of Prophet Muhammad ﷺ, what it was like for them, and how it ended.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 11
+        },
+        "shia": {
+          "start": 9,
+          "end": 10
+        }
+      },
+      "claims": [
+        {
+          "text": "The chapter tells that Quraysh hung a pact in the Ka'bah forbidding trade and marriage with the Prophet's ﷺ supporters, that Abu Talib (as) gathered his kin into a valley of Makkah, that food was scarce, and that the pact was found eaten by termites except for its opening words.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 20, 'Economic Blockade'"
+          },
+          "grade": "firm",
+          "refs": []
+        },
+        {
+          "text": "Mut'im ibn Adi went to tear up the pact and found it eaten away, so the boycott was ended.",
+          "source": {
+            "work": "ibn-ishaq",
+            "locator": "Guillaume p. 173"
+          },
+          "grade": "firm",
+          "refs": []
+        },
+        {
+          "text": "Ibn Ishaq gives the length of the boycott as two or three years.",
+          "source": {
+            "work": "ibn-ishaq",
+            "locator": "Guillaume p. 160"
+          },
+          "grade": "varies",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "pakistan-snc-islamiyat",
+        "ghamidi-sunday-school-level2",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_rFDvfDauIt",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the Night Journey and Ascension",
+      "description": "The child can tell that Prophet Muhammad ﷺ was taken by night from the Sacred Mosque to al-Aqsa and up through the heavens, and that the daily prayers were made required on that journey.",
+      "evidence": [
+        "Says he travelled by night from the Sacred Mosque to al-Aqsa",
+        "Says he went up through the heavens, guided by Jibril",
+        "Says the daily prayers were made required on that journey"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you about the Night Journey, where Prophet Muhammad ﷺ went, and what Allah made required of the Muslims on that journey.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 11
+        },
+        "shia": {
+          "start": 9,
+          "end": 10
+        }
+      },
+      "claims": [
+        {
+          "text": "The Qur'an says Allah took His servant by night from the Sacred Mosque to the farthest mosque, to show him some of His signs.",
+          "source": {
+            "work": "quran",
+            "locator": "17:1"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "17:1"
+            }
+          ]
+        },
+        {
+          "text": "The Prophet ﷺ tells how he was carried up through the seven heavens with Jibril, meeting earlier prophets, how fifty prayers were first required and how, on the advice of Prophet Musa, this was reduced to five.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3887"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3887"
+            }
+          ]
+        },
+        {
+          "text": "The chapter tells that the journey began from the house of Umm Hani and went to Baytul Maqdis and up through the heavens, and that the ascension in which the daily prayers became compulsory came shortly before the Hijrah.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 22, 'Me'raj - The Heavenly Ascension'"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "safar-learn-about-islam",
+        "neicc-seerah-level-1",
+        "ghamidi-sunday-school-level2",
+        "pakistan-snc-islamiyat",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_bEoXJhV9d1",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the pledges at Aqabah",
+      "description": "The child can tell that men of Yathrib met Prophet Muhammad ﷺ at Aqabah and pledged to him, that one pledge was at night, and that representatives were chosen.",
+      "evidence": [
+        "Says people from Yathrib met the Prophet ﷺ at Aqabah",
+        "Says one of the pledges was at night",
+        "Gives some of the terms of the pledge (worship Allah alone, no stealing, no killing of children)",
+        "Says representatives were chosen"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you who came to Prophet Muhammad ﷺ at Aqabah, what they promised, and why it mattered for the Hijrah.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 8,
+          "end": 11
+        },
+        "shia": {
+          "start": 9,
+          "end": 10
+        }
+      },
+      "claims": [
+        {
+          "text": "Ubada ibn al-Samit, who was at the Aqabah pledge, tells the terms on which he gave allegiance: worship Allah alone, no stealing, no unlawful relations, no killing of children, no slander, and obedience in what is good.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3892"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3892"
+            }
+          ]
+        },
+        {
+          "text": "The chapter tells that twelve men of Yathrib met the Prophet ﷺ at Aqabah in the twelfth year of the mission and pledged terms that include not associating anyone with Allah, not stealing and not killing their children, and that Mus'ab ibn Umayr was sent to teach them.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 24, 'The Agreement of Aqabah'"
+          },
+          "grade": "firm",
+          "refs": []
+        },
+        {
+          "text": "Ka'b ibn Malik tells that he was at the pledge at Aqabah by night, and says he would not trade it for having been at Badr.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3889"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3889"
+            }
+          ]
+        },
+        {
+          "text": "Ubada ibn al-Samit was one of the representatives chosen at the Aqabah pledge.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3893"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3893"
+            }
+          ]
+        },
+        {
+          "text": "The chapter tells that a larger group from Yathrib, including two women, pledged to the Prophet ﷺ secretly at night near Mina, promising to defend him as they would their own families, and that twelve representatives were chosen, nine from the Khazraj and three from the Aws.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 24, 'The Agreement of Aqabah'"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "pakistan-snc-islamiyat",
+        "ghamidi-sunday-school-level2",
+        "weekend-learning-publishers",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_XFjBjDV8ka",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells the Hijrah journey in order",
+      "description": "The child can tell, in order, that Quraysh plotted against Prophet Muhammad ﷺ, that he left Makkah with Abu Bakr and hid in a cave on Mount Thawr where he told Abu Bakr not to grieve, that those who came after them could not harm them, and that they went on towards Madinah with a guide.",
+      "evidence": [
+        "Says Quraysh plotted against him",
+        "Says he and Abu Bakr hid in the cave on Mount Thawr, and what he told Abu Bakr there",
+        "Says those who came after them could not harm them",
+        "Says he went on towards Madinah with a guide and tells one thing that happened on the way",
+        "Tells these parts in order"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you the Hijrah from the plot in Makkah to the road to Madinah, in order.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 6,
+          "end": 11
+        },
+        "shia": {
+          "start": 9,
+          "end": 10
+        }
+      },
+      "claims": [
+        {
+          "text": "The Qur'an tells that the unbelievers plotted to imprison him, kill him or drive him out, and that Allah's plan prevailed.",
+          "source": {
+            "work": "quran",
+            "locator": "8:30"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "8:30"
+            }
+          ]
+        },
+        {
+          "text": "The Qur'an tells that Prophet Muhammad ﷺ, driven out, was one of two in the cave and told his companion not to grieve because Allah was with them.",
+          "source": {
+            "work": "quran",
+            "locator": "9:40"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "9:40"
+            }
+          ]
+        },
+        {
+          "text": "Aisha tells that when he was allowed to emigrate he and Abu Bakr stayed three nights in a cave on Mount Thawr, and that a hired guide led them on from there.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3905"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3905"
+            }
+          ]
+        },
+        {
+          "text": "In the cave Abu Bakr feared that a pursuer looking down would see them, and the Prophet ﷺ reassured him by speaking of Allah as being with them.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3653"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3653"
+            }
+          ]
+        },
+        {
+          "text": "The chapter tells that Quraysh blocked the roads and sought trackers, that the Prophet ﷺ and Abu Bakr were in the cave of Thawr, that a tracker reached the cave but turned back after seeing a web at its mouth, and that the search was given up after three days.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 25, 'The Event of Migration'"
+          },
+          "grade": "narrated",
+          "refs": []
+        },
+        {
+          "text": "Suraqa ibn Malik, chasing the Prophet ﷺ and Abu Bakr for the reward Quraysh offered, had his horse stumble and sink more than once, then called on them to stop and asked for a written statement of safety, which was given.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3906"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3906"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "ghamidi-sunday-school-level2",
+        "pakistan-snc-islamiyat",
+        "neicc-seerah-level-1",
+        "weekend-learning-publishers",
+        "singapore-muis-alive",
+        "indonesia-pai-2022",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_buqxX2AcSe",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells the arrival at Quba and Madinah",
+      "description": "The child can tell that the Prophet ﷺ came first to Quba, where a masjid was founded, and then to Madinah, where a masjid was built for him.",
+      "evidence": [
+        "Says he reached Quba first, on a Monday in Rabi al-Awwal",
+        "Says a masjid was founded at Quba on taqwa from the first day",
+        "Says he then went on to Madinah and a masjid was built there"
+      ],
+      "assessmentPrompt": "Ask {{name}} where Prophet Muhammad ﷺ stopped first when he reached Madinah, and what was built there.",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 10,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 10
+        },
+        "shia": {
+          "start": 9,
+          "end": 10
+        }
+      },
+      "claims": [
+        {
+          "text": "The Qur'an speaks of a mosque founded on taqwa from the first day as worthier of his standing in prayer.",
+          "source": {
+            "work": "quran",
+            "locator": "9:108"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "9:108"
+            }
+          ]
+        },
+        {
+          "text": "Urwa tells that the Muslims of Madinah waited daily for him, that he arrived on a Monday in Rabi al-Awwal, stayed with Banu Amr ibn Awf for ten nights where a mosque was founded on piety, and then went on to Madinah.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3906"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3906"
+            }
+          ]
+        },
+        {
+          "text": "The chapter places the arrival at Quba on a Monday, the twelfth of Rabi al-Awwal, says he stayed there till the end of the week, and says he laid the foundation of a mosque for Banu Awf.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 25, 'Arrival in the Village of Quba'"
+          },
+          "grade": "firm",
+          "refs": []
+        },
+        {
+          "text": "The report says that in Madinah the owners of the land, two orphan boys, offered it as a gift and he built a mosque there.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3906"
+          },
+          "grade": "varies",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3906"
+            }
+          ]
+        },
+        {
+          "text": "The chapter tells that the land where the Prophet's ﷺ camel stopped was bought for ten dinars and that everyone helped to build the mosque.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 26, 'The Events of the First Year of Migration'"
+          },
+          "grade": "varies",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "ghamidi-sunday-school-level2",
+        "safar-learn-about-islam",
+        "pakistan-snc-islamiyat",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_XhtW2Eqqgg",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells the brotherhood of the Muhajirin and Ansar",
+      "description": "The child can tell that the Prophet ﷺ paired the Muhajirin, who had left Makkah, with the Ansar of Madinah as brothers, and what the Qur'an says of the Ansar's love for those who came.",
+      "evidence": [
+        "Says who the Muhajirin and the Ansar were",
+        "Says the Prophet ﷺ paired them as brothers",
+        "Says what the Qur'an says of the Ansar's love for those who came"
+      ],
+      "assessmentPrompt": "Ask {{name}} who the Muhajirin and the Ansar were, and what the Prophet ﷺ did to join them together.",
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "base",
+      "agesByTradition": {
+        "sunni": {
+          "start": 10,
+          "end": 10
+        },
+        "shia": {
+          "start": 9,
+          "end": 11
+        }
+      },
+      "claims": [
+        {
+          "text": "The Qur'an says of the people settled in Madinah before the emigrants that they love those who came to them and prefer them to themselves even in need.",
+          "source": {
+            "work": "quran",
+            "locator": "59:9"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "59:9"
+            }
+          ]
+        },
+        {
+          "text": "After the emigrants reached Madinah the Prophet ﷺ made a bond of brotherhood between Abd al-Rahman ibn Awf and the Helper Sad ibn al-Rabi.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3780"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3780"
+            }
+          ]
+        },
+        {
+          "text": "The chapter tells that the Prophet ﷺ made brothers of about three hundred Muhajirin and Ansar, to end rivalries among the Muslims of Madinah.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 26, 'The Events of the First Year of Migration'"
+          },
+          "grade": "firm",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "pakistan-snc-islamiyat",
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_wLwkbGiZ-6",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the Year of the Elephant",
+      "description": "The child can tell, from the Qur'an, how the companions of the elephant plotted, how Allah sent birds with stones against them, and how they were left like eaten straw.",
+      "evidence": [
+        "Says the surah speaks of the companions of the elephant",
+        "Says Allah sent flocks of birds with stones of baked clay",
+        "Says the plan of the companions of the elephant came to nothing"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you what happened to the companions of the elephant, as the surah says.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "The Qur'an says Allah made the plan of the companions of the elephant fail, sent flocks of birds against them with stones of baked clay, and left them like eaten straw.",
+          "source": {
+            "work": "quran",
+            "locator": "105:1-5"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "105:1-5"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland",
+        "kenya-kicd-ire",
+        "ghamidi-sunday-school-level2"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_u0s0d_l494",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells how he was known as the trustworthy",
+      "description": "The child can tell that Prophet Muhammad ﷺ was known among his people as the trustworthy, and can give the story of the Black Stone in which they called him that.",
+      "evidence": [
+        "Says Quraysh called him the trustworthy",
+        "Tells the Black Stone story: the clans quarrelled, then agreed to accept his answer",
+        "Says he had the cloak lifted by every clan and set the stone with his own hand"
+      ],
+      "assessmentPrompt": "Ask {{name}} what Quraysh called Prophet Muhammad ﷺ before he was a prophet and the story of the Black Stone.",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "He was known among his people as the trustworthy.",
+          "source": {
+            "work": "ibn-ishaq",
+            "locator": "Guillaume p. 81"
+          },
+          "grade": "narrated",
+          "refs": []
+        },
+        {
+          "text": "When the clans disputed who should set the Black Stone, they were ready to fight, then accepted the trustworthy one; a cloak was lifted by every clan and he set the stone with his own hand.",
+          "source": {
+            "work": "ibn-ishaq",
+            "locator": "Guillaume p. 86"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "talimi-board-kzn",
+        "icm-weekend-school-maryland",
+        "ghamidi-sunday-school-level2",
+        "pakistan-snc-islamiyat"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_jpIJ3gGapu",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells how the Ka'bah was rebuilt",
+      "description": "The child can tell that Quraysh rebuilt the Ka'bah before Islam, that the clans quarrelled over who would set the Black Stone, and how it was settled.",
+      "evidence": [
+        "Says Quraysh rebuilt the Ka'bah",
+        "Says the clans quarrelled over the Black Stone",
+        "Says how Prophet Muhammad ﷺ settled it"
+      ],
+      "assessmentPrompt": "Ask {{name}} who rebuilt the Ka'bah before Islam and how the quarrel over the Black Stone ended.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Quraysh rebuilt the Ka'bah; the clans came near to fighting over who would set the Black Stone and settled it through the trustworthy one with a cloak.",
+          "source": {
+            "work": "ibn-ishaq",
+            "locator": "Guillaume pp. 84-86"
+          },
+          "grade": "narrated",
+          "refs": []
+        },
+        {
+          "text": "Aisha tells that Quraysh, in building, left the Ka'bah smaller than the foundations of Prophet Ibrahim.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 1585"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "1585"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "ghamidi-sunday-school-level2",
+        "neicc-seerah-level-1"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_XqFNFpLzEB",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells how Umar accepted Islam",
+      "description": "The child can tell that Umar ibn al-Khattab accepted Islam, that his people threatened him, and that a man gave him protection.",
+      "evidence": [
+        "Names Umar ibn al-Khattab",
+        "Says his people threatened him after he accepted Islam",
+        "Says a man gave him protection and the crowd left",
+        "Says the Muslims became stronger after he accepted Islam"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you what happened when Umar accepted Islam.",
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "Umar tells that his people were going to kill him for accepting Islam, and al-As ibn Wail gave him protection and sent the crowd away.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3864"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3864"
+            }
+          ]
+        },
+        {
+          "text": "Abdullah ibn Masud says the Muslims became strong after Umar accepted Islam.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3863"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3863"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "safar-learn-about-islam",
+        "talimi-board-kzn",
+        "neicc-seerah-level-1"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_faAxKERKf4",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of the journey to Ta'if",
+      "description": "The child can tell that Prophet Muhammad ﷺ went to Ta'if after Abu Talib (as) died, was turned away and reviled, and how he answered the angel of the mountains.",
+      "evidence": [
+        "Says he went to Ta'if",
+        "Says the people turned him away",
+        "Says he refused the angel's offer and hoped their children would worship Allah alone"
+      ],
+      "assessmentPrompt": "Ask {{name}} to tell you what happened to Prophet Muhammad ﷺ at Ta'if.",
+      "ageRangeStart": 8,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "sunni",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "After Abu Talib (as) died he went to Ta'if alone, the Thaqif leaders turned him away, and he took refuge in a garden of Utba and Shayba, whose Christian slave Addas brought him grapes.",
+          "source": {
+            "work": "ibn-ishaq",
+            "locator": "Ibn Hisham section 31 (Guillaume), the journey to al-Ta'if"
+          },
+          "grade": "narrated",
+          "refs": []
+        },
+        {
+          "text": "The Prophet ﷺ told Aisha that the hardest day he had known after Uhud was when Ibn Abd Yalil turned his message away; Jibril and the angel of the mountains offered to bring down the mountains on them and he declined, hoping their children would worship Allah alone. The report names the place as Aqabah and Qarn al-Tha'alib, not Ta'if.",
+          "source": {
+            "work": "bukhari",
+            "locator": "no. 3231"
+          },
+          "grade": "narrated",
+          "refs": [
+            {
+              "kind": "hadith",
+              "work": "bukhari",
+              "number": "3231"
+            }
+          ]
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "an-nasihah-syllabus-chart",
+        "talimi-board-kzn",
+        "ghamidi-sunday-school-level2"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_4a5B-6AhvZ",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of Abu Lahab",
+      "description": "The child can say that Abu Lahab was an uncle of Prophet Muhammad ﷺ who stood against him, and that a surah of the Qur'an speaks of him.",
+      "evidence": [
+        "Says Abu Lahab was the Prophet's ﷺ uncle",
+        "Says he opposed the Prophet ﷺ openly",
+        "Names the surah that speaks of him"
+      ],
+      "assessmentPrompt": "Ask {{name}} who Abu Lahab was and what he did.",
+      "ageRangeStart": 7,
+      "ageRangeEnd": 7,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "The Qur'an says the hands of Abu Lahab are ruined, his wealth will not help him, and his wife, the carrier of firewood, is named with him.",
+          "source": {
+            "work": "quran",
+            "locator": "111:1-5"
+          },
+          "grade": "firm",
+          "refs": [
+            {
+              "kind": "quran",
+              "ref": "111:1-5"
+            }
+          ]
+        },
+        {
+          "text": "The chapter says the Prophet's ﷺ uncle Abu Lahab opposed him in public at the Hajj season, which weakened the effect of his message.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 23, 'Journey to Ta`if', section 'Invitation To The Heads Of The Tribes During Haj Season'"
+          },
+          "grade": "narrated",
+          "refs": []
+        },
+        {
+          "text": "The chapter says Abu Lahab was especially active in raising prices to hurt Banu Hashim during the boycott.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 20, 'Economic Blockade'"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": null,
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    },
+    {
+      "id": "bt_opwNnrX9SF",
+      "type": "CONCEPTUAL",
+      "subject": "History",
+      "domain": "Seerah",
+      "name": "Tells of Imam Ali (as) as the brother of Prophet Muhammad ﷺ",
+      "description": "The child can tell that in Madinah the Prophet ﷺ took Imam Ali (as) as his own brother, and that Imam Ali (as) slept in the Prophet's ﷺ bed on the night of the Hijrah.",
+      "evidence": [
+        "Says the Prophet ﷺ paired Muhajirin and Ansar as brothers",
+        "Says Imam Ali (as) was taken by the Prophet ﷺ as his brother",
+        "Says Imam Ali (as) slept in the Prophet's ﷺ bed the night he left Makkah"
+      ],
+      "assessmentPrompt": "Ask {{name}} what Prophet Muhammad ﷺ said to Imam Ali (as) when the brotherhood was made, and what Imam Ali (as) did on the night of the Hijrah.",
+      "ageRangeStart": 11,
+      "ageRangeEnd": 11,
+      "standards": [],
+      "centrality": null,
+      "graph": "shia",
+      "agesByTradition": null,
+      "claims": [
+        {
+          "text": "The chapter says that when the Prophet ﷺ paired Muhajirin and Ansar, Imam Ali (as) said he had been given no brother, and the Prophet ﷺ said he was his brother in this world and the next.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 26, 'The Events of the First Year of Migration'"
+          },
+          "grade": "narrated",
+          "refs": []
+        },
+        {
+          "text": "The chapter tells that the Prophet ﷺ told Imam Ali (as) to sleep in his bed so that Quraysh would think he was at home.",
+          "source": {
+            "work": "message",
+            "locator": "ch. 25, 'The Event of Migration'"
+          },
+          "grade": "narrated",
+          "refs": []
+        },
+        {
+          "text": "The Prophet ﷺ would not go on to Madinah from Quba until Imam Ali (as) came.",
+          "source": {
+            "work": "ilam",
+            "locator": "vol. 1, p. 153"
+          },
+          "grade": "narrated",
+          "refs": []
+        }
+      ],
+      "difference": "Subhani ch. 26 records the brotherhood words to Imam Ali (as) and notes that Ibn Kathir doubted them. The Sunni works read here (Bukhari 3780, 2048) tell the pairing without those words, so this topic is placed in the Shia graph.",
+      "counterpart": null,
+      "drawnFrom": [
+        "wf-tarbiyah",
+        "sim-stanmore-teachers-notes-2017"
+      ],
+      "draftSince": null,
+      "reviews": {}
+    }
+  ]
+}
