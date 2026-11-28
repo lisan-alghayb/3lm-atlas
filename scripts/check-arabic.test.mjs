@@ -166,3 +166,19 @@ test('Arabic-script published/ar/{guides,exports} allow multi-word prose while f
     rmSync(dir, { recursive: true, force: true })
   }
 })
+
+test('Arabic-script README.<lang>.md allows multi-word prose while flagging sacred-quote markers', () => {
+  const dir = mkdtempSync(join(tmpdir(), '3lm-ar-readme-'))
+  try {
+    writeFileSync(join(dir, 'README.ar.md'), `${BA} ${TA} ${THA}\n`)
+    writeFileSync(join(dir, 'README.md'), `${BA} ${TA} ${THA}\n`)
+    const confirm = scanDirectory(dir).filter((r) => r.kind === 'confirm')
+    assert.deepEqual(confirm.map((r) => r.file), ['README.md'])
+
+    writeFileSync(join(dir, 'README.ar.md'), `\uFD3E${BA}\uFD3F\n`)
+    const flagged = scanDirectory(dir).filter((r) => r.kind === 'confirm' && r.file === 'README.ar.md')
+    assert.equal(flagged.length, 2)
+  } finally {
+    rmSync(dir, { recursive: true, force: true })
+  }
+})

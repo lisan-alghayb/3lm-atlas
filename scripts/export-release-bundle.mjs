@@ -11,6 +11,7 @@ import { scanDirectory } from './check-arabic.mjs'
 
 const ROOT_FILES_ALLOWLIST = [
   'README.md',
+  'README.ar.md',
   'CHARTER.md',
   'GOVERNANCE.md',
   'COMMERCIAL.md',

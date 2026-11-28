@@ -116,6 +116,8 @@ function isArabicScriptTarget(relFile, arabCodes) {
   if (m2 && arabCodes.has(m2[1])) return true
   const m3 = /^review\/taxonomy-content\.([^/.]+)\.json$/.exec(relFile)
   if (m3 && arabCodes.has(m3[1])) return true
+  const m4 = /^README\.([^/.]+)\.md$/.exec(relFile)
+  if (m4 && arabCodes.has(m4[1])) return true
   return false
 }
 
