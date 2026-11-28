@@ -40,7 +40,7 @@ Worship strands in a tradition's graph name the authority they follow: Hanafi fo
 
 ## 7. Language
 
-English comes first.
+English & Arabic are prioritized.
 
 ## 8. Changing this charter
 

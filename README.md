@@ -1,6 +1,8 @@
 # 3lm Atlas  
 ## The Open Islamic Curriculum Standard (Ages 6 to 12)
 
+**[العربية ←](#العربية)**
+
 An open curriculum map and alignment standard for Islamic schools, weekend madaris, homeschools, and education builders. *3lm* is pronounced "ilm" (عِلم), meaning knowledge.
 
 3lm Atlas maps what children learn from age 6 to age 12 across six core subjects, with explicit prerequisite links between topics. Teachers and parents use it to see what to teach next and check mastery in plain English. Schools use it to benchmark their syllabus against international peers. Developers read it as clean, versioned JSON. It records what each tradition teaches and never issues religious rulings.
@@ -98,3 +100,80 @@ The name and logo are not covered by these licences. See [TRADEMARKS.md](TRADEMA
 ## Contributing
 
 Corrections and additions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the step-by-step [Tutorials](docs/tutorials/README.md) (for adding topics, links, subjects, traditions, authorities, or languages). Contributors sign a [contributor agreement](CLA.md) and follow the [code of conduct](CODE_OF_CONDUCT.md). To report a problem privately, see [SECURITY.md](SECURITY.md).
+
+---
+
+## العربية
+
+<div dir="rtl" lang="ar">
+
+### أطلس علم: المعيار المفتوح للمنهج الإسلامي (من سن 6 إلى 12)
+
+أطلس علم خريطة منهجية مفتوحة ومعيار للمواءمة بين المناهج، موجَّه إلى المدارس الإسلامية، ومدارس نهاية الأسبوع، والتعليم المنزلي، ومطوّري المحتوى التعليمي. وكلمة *3lm* تُنطق «عِلم».
+
+يرسم الأطلس ما يتعلمه الطفل من سن السادسة إلى سن الثانية عشرة في ست مواد أساسية، مع روابط صريحة تبيّن ما يلزم تعلّمه قبل كل موضوع. يستعمله المعلمون وأولياء الأمور لمعرفة ما يُدرَّس بعد ذلك والتحقق من الإتقان بلغة واضحة، وتستعمله المدارس لمقارنة مناهجها بنظيراتها حول العالم، ويقرؤه المطوّرون ملفات JSON منظمة ومرقّمة الإصدارات. وهو يسجّل ما يدرّسه كل تقليد، ولا يُصدر أي فتوى أو حكم شرعي.
+
+استكشف الأطلس بصريًا ← [bearwitness.fyi/curriculum](https://bearwitness.fyi/curriculum)
+
+### مبني على الممارسة العالمية وجاهز للاعتماد اليوم
+
+- **54 منهجًا دراسيًا في أكثر من اثنتي عشرة دولة،** منها معايير وزارية وطنية، إلى جانب شبكات مدارس وناشرين من أهل السنة والجماعة والشيعة الإمامية الإثني عشرية.
+- **مواءمات مع الكتب المدرسية،** إذ يقابل أكثر من 80% من الموضوعات (عدا مواد اللغة) سلاسل مدرسية واسعة الانتشار: **Safar Publications** و**An Nasihah** عند أهل السنة، و**World Federation MCE Tarbiyah** و**Al-Kisa Steps to Perfection** عند الشيعة الإثني عشرية.
+- **لا تحتاج المدارس إلى أي أدوات برمجية،** فالأدلة المطبوعة تُفتح في أي متصفح، وجداول المدى والتتابع تُفتح مباشرة في Excel أو Google Sheets.
+- **توثيق من المصادر الكلاسيكية دون إدراج النصوص المقدسة،** فكل معلومة في التاريخ والحديث تُحال إلى مصنَّف كلاسيكي وموضعه مع درجة موثوقية صريحة، دون كتابة نصوص الآيات أو الأحاديث في البيانات.
+- **مجاني للمدارس،** فالمدارس غير الربحية والمساجد والأسر تعتمده وتطبعه مجانًا.
+
+### المواد الأساسية الست
+
+1. اللغة العربية
+2. التاريخ
+3. القرآن والحديث
+4. العقائد
+5. العبادات والأحكام
+6. الأخلاق والآداب
+
+تشترك جميع التقاليد في هذه المواد الست.
+
+### الأعمار المشمولة حاليًا: من 6 إلى 12
+
+تنقسم الأعمار إلى ثلاث فئات: من 6 إلى 7، ومن 8 إلى 9، ومن 10 إلى 12.
+
+### قاعدة مشتركة ومخططان
+
+هناك قاعدة مشتركة تضم ما يدرّسه التقليدان كلاهما، ويقوم عليها مخططان: أحدهما لأهل السنة والآخر للشيعة. ويضم كل مخطط القاعدة المشتركة مع البنود الخاصة بتقليده.
+
+لا توجد رواية واحدة مدموجة؛ فحيث يختلف التقليدان يذكر كل مخطط ما يدرّسه تقليده، دون ترجيح أو خلط خفي.
+
+وتذكر أبواب العبادات في كل مخطط المرجعية الفقهية التي تتبعها: المذهب الحنفي حاليًا في مخطط أهل السنة، وفتاوى آية الله السيستاني في مخطط الشيعة.
+
+### معاني حالات المراجعة
+
+- `accepted` (معتمد): راجعه واعتمده مراجع من كل تقليد ينتمي إليه البند.
+- `partially-accepted` (معتمد جزئيًا): اعتمده مراجع من تقليد واحد على الأقل، ويذكر الحقل `awaitingReviewFrom` التقاليد التي لم تراجعه بعد.
+- `draft, not yet reviewed` (مسودة لم تراجع بعد): لم يراجعه أحد بعد، ويُنشر بوصفه مسودة مع بيان ذلك على كل بند.
+
+المراجعون علماء من كل تقليد، ويُسجَّلون بصفاتهم لا بأسمائهم. وتفاصيل آلية المراجعة في [GOVERNANCE.md](GOVERNANCE.md).
+
+### الملفات العربية
+
+- `published/ar/sunni.json` و`published/ar/shia.json`: المخططان الكاملان بالعربية الفصحى.
+- `published/ar/guides/sunni.html` و`published/ar/guides/shia.html`: أدلة مطبوعة تعمل دون اتصال بالإنترنت، من اليمين إلى اليسار، مع أدوات تصفية للمعلمين والإدارات وأولياء الأمور.
+- `published/ar/exports/*.csv`: جداول المدى والتتابع والمواءمات بالعربية، جاهزة لبرامج Excel وGoogle Sheets وNumbers وLibreOffice.
+
+وللاطلاع على خطوات تقييم الأطلس في مدرستك، اقرأ [دليل تجربة المدارس والمدارس القرآنية](docs/pilot-onboarding.md) (بالإنجليزية).
+
+### طريقة الإسناد
+
+عند استعمال أطلس علم، اكتب هذا السطر في موضع ظاهر:
+
+> 3lm Atlas · https://bearwitness.fyi · CC BY-NC-SA 4.0
+
+### الترخيص
+
+البيانات والوثائق والنصوص مرخّصة بموجب [CC BY-NC-SA 4.0](LICENSE). والاستعمال مجاني لغير الأغراض التجارية: لأولياء الأمور والمساجد والمدارس والمعلمين الذين يدرّسون منه. أما بيع منتج مبني عليه، أو استعماله في تطبيق أو منتج مدفوع، فيحتاج إلى ترخيص تجاري؛ انظر [COMMERCIAL.md](COMMERCIAL.md). ويجوز للناشرين والتطبيقات التجارية الإشارة إلى معرّفات موضوعات الأطلس وبيانات المواءمة دون رسوم.
+
+### المساهمة
+
+نرحّب بالتصحيحات والإضافات. اقرأ [CONTRIBUTING.md](CONTRIBUTING.md) و[الدروس التطبيقية](docs/tutorials/README.md) (بالإنجليزية).
+
+</div>
